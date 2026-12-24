@@ -1,0 +1,50 @@
+# 12 · ADC en OLED
+
+[English](README.md)
+
+Mide el voltaje de la entrada **A0** diez veces por segundo y lo muestra en una pantalla OLED, con una barra, y en el display (`1.650`). Enseña **I2C**: dos cables para hablar con varios circuitos.
+
+## Qué necesitas
+
+- Una pantalla OLED **SSD1306 I2C de 128×64** en el header I2C (VCC a 3V3, GND, SCL, SDA).
+- Algo que medir en **A0**: un potenciómetro entre 3V3 y GND, o un cable a 3V3 o GND. **No pases de 3,3 V.**
+
+## Bloques
+
+- `i2c.vhd`: maestro I2C, usado dos veces.
+- `ads1115.vhd`: pide la medida al ADC.
+- `bin_bcd.vhd`: milivoltios a dígitos.
+- `oled.vhd` y `pantalla.vhd`: envían y dibujan la imagen.
+- `display.vhd`, `deco7seg.vhd`, `divisor.vhd`: los del contador.
+- `adc_oled.vhd`: une los bloques.
+
+## Pines
+
+| Señal | En la placa | Pin | Voltaje |
+|---|---|---|---|
+| `clk` | 27 MHz | 52 | 3.3 V |
+| `adc_scl` | ADS1115 | 57 | 3.3 V |
+| `adc_sda` | ADS1115 | 56 | 3.3 V |
+| `oled_scl` | Header I2C SCL | 55 | 3.3 V |
+| `oled_sda` | Header I2C SDA | 54 | 3.3 V |
+| `seg[0]` | A | 84 | 1.8 V |
+| `seg[1]` | B | 82 | 1.8 V |
+| `seg[2]` | C | 80 | 1.8 V |
+| `seg[3]` | D | 77 | 3.3 V |
+| `seg[4]` | E | 76 | 3.3 V |
+| `seg[5]` | F | 83 | 1.8 V |
+| `seg[6]` | G | 81 | 1.8 V |
+| `seg[7]` | punto | 79 | 1.8 V |
+| `dig[0]` | DIG1 | 85 | 1.8 V |
+| `dig[1]` | DIG2 | 86 | 1.8 V |
+| `dig[2]` | DIG3 | 3 | 1.8 V |
+| `dig[3]` | DIG4 | 4 | 1.8 V |
+
+## Cómo usarlo
+
+1. Conecta la OLED y la entrada A0 con la placa apagada.
+2. Abre esta carpeta en VS Code con **FPGAeduDesign HDL Workbench** y pulsa **Build and Program**.
+
+## Prueba tú
+
+Cambia `x"C2"` por `x"D2"` en `ads1115.vhd` para medir **A1**.
