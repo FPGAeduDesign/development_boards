@@ -1,0 +1,27 @@
+{
+    "name": "hdmi_barras",
+    "language": "vhdl",
+    "board": "explorer-edge-9k-v1",
+    "top": "hdmi_barras",
+    "includedFiles": [
+        "src/tmds.vhd",
+        "src/video.vhd",
+        "src/barras.vhd",
+        "src/reloj.vhd",
+        "src/serial.vhd",
+        "src/hdmi_barras.vhd"
+    ],
+    "constraintsFile": "pins.cst",
+    "programMode": "ram",
+    "testBenches": [
+        "sim/tb_hdmi_barras.vhd"
+    ],
+    "ghdlOptions": [
+        "--std=08"
+    ],
+    "vhdlFrontend": "auto",
+    "simulation": {
+        "top": "tb_hdmi_barras",
+        "stopTime": "20us"
+    }
+}
