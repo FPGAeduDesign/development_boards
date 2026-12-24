@@ -1,0 +1,25 @@
+{
+    "name": "rgb_pwm",
+    "language": "vhdl",
+    "board": "explorer-edge-9k-v1",
+    "top": "rgb_pwm",
+    "includedFiles": [
+        "src/placa.vhd",
+        "src/pwm.vhd",
+        "src/rampa.vhd",
+        "src/rgb_pwm.vhd"
+    ],
+    "constraintsFile": "pins.cst",
+    "programMode": "ram",
+    "testBenches": [
+        "sim/tb_rgb_pwm.vhd"
+    ],
+    "ghdlOptions": [
+        "--std=08"
+    ],
+    "vhdlFrontend": "auto",
+    "simulation": {
+        "top": "tb_rgb_pwm",
+        "stopTime": "3ms"
+    }
+}

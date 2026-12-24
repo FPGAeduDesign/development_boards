@@ -1,0 +1,14 @@
+// Explorer Edge-9k V1.0 · reloj, SW1 (pull-down) y LED RGB
+
+IO_LOC  "clk" 52;
+IO_PORT "clk" IO_TYPE=LVCMOS33;
+IO_LOC  "rst" 49;
+IO_PORT "rst" IO_TYPE=LVCMOS33 PULL_MODE=DOWN;
+
+// El rojo está en un banco de 1,8 V; verde y azul, en uno de 3,3 V
+IO_LOC  "rgb[0]" 16;
+IO_PORT "rgb[0]" IO_TYPE=LVCMOS18;
+IO_LOC  "rgb[1]" 18;
+IO_PORT "rgb[1]" IO_TYPE=LVCMOS33;
+IO_LOC  "rgb[2]" 17;
+IO_PORT "rgb[2]" IO_TYPE=LVCMOS33;

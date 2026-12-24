@@ -1,0 +1,30 @@
+-- 02 · Banco de pruebas: las cuatro filas de la tabla de verdad
+
+library ieee;
+use ieee.std_logic_1164.all;
+
+entity tb_compuertas is
+end entity;
+
+architecture sim of tb_compuertas is
+    signal a, b : std_logic := '0';
+    signal led  : std_logic_vector(7 downto 0);
+begin
+    uut : entity work.compuertas port map (a => a, b => b, led => led);
+
+    comprobar : process
+        type tabla is array (0 to 3) of std_logic_vector(7 downto 0);
+        -- orden de los bits: LD8 .. LD1
+        constant esperado : tabla := ("11111000", "10001110", "01001110", "00100011");
+        constant entradas : tabla := ("00000000", "00000001", "00000010", "00000011");  -- b a
+    begin
+        for i in 0 to 3 loop
+            a <= entradas(i)(0);
+            b <= entradas(i)(1);
+            wait for 10 ns;
+            assert led = esperado(i) report "Falla la fila " & integer'image(i) severity failure;
+        end loop;
+        report "Prueba terminada";
+        wait;
+    end process;
+end architecture;

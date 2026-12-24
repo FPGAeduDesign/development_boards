@@ -1,0 +1,6 @@
+// Explorer Edge-9k V1.0 · reloj y LD1
+
+IO_LOC  "clk" 52;
+IO_PORT "clk" IO_TYPE=LVCMOS33;
+IO_LOC  "led" 47;
+IO_PORT "led" IO_TYPE=LVCMOS33;

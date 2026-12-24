@@ -69,3 +69,8 @@ Thumbs.db
 .vscode/
 .idea/
 *.sublime-*
+
+# Proyectos de la extensión FPGAeduDesign: sí se versionan
+!*.fpgaedudesign.json
+!catalog.json
+!**/sim/tb_*.vhd

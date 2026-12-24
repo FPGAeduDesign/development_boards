@@ -1,0 +1,22 @@
+{
+    "name": "compuertas",
+    "language": "vhdl",
+    "board": "explorer-edge-9k-v1",
+    "top": "compuertas",
+    "includedFiles": [
+        "src/compuertas.vhd"
+    ],
+    "constraintsFile": "pins.cst",
+    "programMode": "ram",
+    "testBenches": [
+        "sim/tb_compuertas.vhd"
+    ],
+    "ghdlOptions": [
+        "--std=08"
+    ],
+    "vhdlFrontend": "auto",
+    "simulation": {
+        "top": "tb_compuertas",
+        "stopTime": "100ns"
+    }
+}
