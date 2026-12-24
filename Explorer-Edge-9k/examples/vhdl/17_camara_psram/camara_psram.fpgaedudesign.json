@@ -1,0 +1,35 @@
+{
+    "name": "camara_psram",
+    "language": "vhdl",
+    "board": "explorer-edge-9k-v1",
+    "top": "camara_psram",
+    "includedFiles": [
+        "src/placa.vhd",
+        "src/ov2640_tabla.vhd",
+        "src/i2c.vhd",
+        "src/ov2640.vhd",
+        "src/psram.vhd",
+        "src/linea.vhd",
+        "src/captura.vhd",
+        "src/cuadros.vhd",
+        "src/tmds.vhd",
+        "src/video.vhd",
+        "src/reloj.vhd",
+        "src/serial.vhd",
+        "src/camara_psram.vhd"
+    ],
+    "constraintsFile": "pins.cst",
+    "programMode": "ram",
+    "testBenches": [
+        "sim/modelo_psram.vhd",
+        "sim/tb_camara_psram.vhd"
+    ],
+    "ghdlOptions": [
+        "--std=08"
+    ],
+    "vhdlFrontend": "auto",
+    "simulation": {
+        "top": "tb_camara_psram",
+        "stopTime": "20ms"
+    }
+}
