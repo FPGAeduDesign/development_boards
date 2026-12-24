@@ -1,0 +1,28 @@
+{
+    "name": "flash_spi",
+    "language": "vhdl",
+    "board": "explorer-edge-9k-v1",
+    "top": "flash_spi",
+    "includedFiles": [
+        "src/placa.vhd",
+        "src/divisor.vhd",
+        "src/deco7seg.vhd",
+        "src/display.vhd",
+        "src/spi.vhd",
+        "src/lector.vhd",
+        "src/flash_spi.vhd"
+    ],
+    "constraintsFile": "pins.cst",
+    "programMode": "ram",
+    "testBenches": [
+        "sim/tb_flash_spi.vhd"
+    ],
+    "ghdlOptions": [
+        "--std=08"
+    ],
+    "vhdlFrontend": "auto",
+    "simulation": {
+        "top": "tb_flash_spi",
+        "stopTime": "30us"
+    }
+}
