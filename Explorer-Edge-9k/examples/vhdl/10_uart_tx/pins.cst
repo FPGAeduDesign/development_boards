@@ -1,0 +1,6 @@
+// Explorer Edge-9k V1.0 · reloj y UART hacia la PC
+
+IO_LOC  "clk" 52;
+IO_PORT "clk" IO_TYPE=LVCMOS33;
+IO_LOC  "tx" 51;
+IO_PORT "tx" IO_TYPE=LVCMOS33;
