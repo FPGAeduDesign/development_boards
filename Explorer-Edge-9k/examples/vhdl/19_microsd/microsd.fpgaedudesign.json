@@ -1,0 +1,32 @@
+{
+    "name": "microsd",
+    "language": "vhdl",
+    "board": "explorer-edge-9k-v1",
+    "top": "microsd",
+    "includedFiles": [
+        "src/placa.vhd",
+        "src/divisor.vhd",
+        "src/deco7seg.vhd",
+        "src/display.vhd",
+        "src/antirrebote.vhd",
+        "src/transmisor.vhd",
+        "src/spi.vhd",
+        "src/sd.vhd",
+        "src/volcado.vhd",
+        "src/microsd.vhd"
+    ],
+    "constraintsFile": "pins.cst",
+    "programMode": "ram",
+    "testBenches": [
+        "sim/modelo_sd.vhd",
+        "sim/tb_microsd.vhd"
+    ],
+    "ghdlOptions": [
+        "--std=08"
+    ],
+    "vhdlFrontend": "auto",
+    "simulation": {
+        "top": "tb_microsd",
+        "stopTime": "300us"
+    }
+}
