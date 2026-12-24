@@ -1,0 +1,51 @@
+# 15 · OV2640 camera on a monitor
+
+[Español](README.es.md)
+
+Shows on the monitor what the camera sees. The camera delivers 320×240 at 34 frames per second; the FPGA keeps 1 of every 2 pixels (**160×120 in color**) and scales it back to 640×480, so it looks blocky. It teaches sensor setup, block memory and joining **two clocks**.
+
+## What you need
+
+- **OV2640** camera with a 24-pin connector, in the DVP connector (plug it with the board off).
+- HDMI monitor and cable.
+
+## Blocks
+
+- `ov2640.vhd` + `ov2640_tabla.vhd` + `i2c.vhd`: set up the camera.
+- `captura.vhd`: receives the pixels.
+- `memoria.vhd`: one frame; the camera writes and the screen reads.
+- `video.vhd`, `tmds.vhd`, `serial.vhd`, `reloj.vhd`: the HDMI output of example 14.
+- `camara_hdmi.vhd`: connects the blocks.
+
+## Pins
+
+| Signal | On the board | Pin | Voltage |
+|---|---|---|---|
+| `clk` | 27 MHz | 52 | 3.3 V |
+| `sw` | DIP 1 | 11 | 1.8 V |
+| `cam_xclk` | XCLK | 33 | 3.3 V |
+| `cam_pclk` | PCLK | 30 | 3.3 V |
+| `cam_vsync` / `cam_href` | VSYNC / HREF | 36 / 35 | 3.3 V |
+| `cam_scl` / `cam_sda` | SIO_CLK / SIO_DAT | 37 / 38 | 3.3 V |
+| `cam_data[0..7]` | PDATA2..PDATA9 | 28,26,25,27,29,31,32,34 | 3.3 V |
+| `tmds_*` | HDMI | 68–75 | 3.3 V |
+
+## Something you will notice
+
+When something moves fast (your hand, for example) it looks **cut or shifted along a band**. This is *tearing*: the camera writes the new frame into memory while the screen is still reading it, so one picture holds two different moments.
+
+Two or three **frame buffers** avoid it (one is written while another is shown). They do not fit here: one frame already uses 19 of the 26 RAM blocks of the chip.
+
+## Limitations
+
+- The real picture is **160×120** scaled up: it looks blocky.
+- Fast movement causes tearing.
+- It cannot take photos or record video: live view only.
+
+## How to use it
+
+1. Open this folder in VS Code with **FPGAeduDesign HDL Workbench** and press **Build and Program**.
+2. Wait a second: the camera sets itself up.
+3. If colors look very wrong, raise **DIP 1**.
+
+The camera registers come from Sipeed's `camera_hdmi` example (TangNano-4K-example).

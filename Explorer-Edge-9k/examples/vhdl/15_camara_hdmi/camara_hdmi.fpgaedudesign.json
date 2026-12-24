@@ -1,0 +1,33 @@
+{
+    "name": "camara_hdmi",
+    "language": "vhdl",
+    "board": "explorer-edge-9k-v1",
+    "top": "camara_hdmi",
+    "includedFiles": [
+        "src/placa.vhd",
+        "src/ov2640_tabla.vhd",
+        "src/i2c.vhd",
+        "src/ov2640.vhd",
+        "src/captura.vhd",
+        "src/memoria.vhd",
+        "src/tmds.vhd",
+        "src/video.vhd",
+        "src/reloj.vhd",
+        "src/serial.vhd",
+        "src/camara_hdmi.vhd"
+    ],
+    "constraintsFile": "pins.cst",
+    "programMode": "ram",
+    "testBenches": [
+        "sim/esclavo_i2c.vhd",
+        "sim/tb_camara_hdmi.vhd"
+    ],
+    "ghdlOptions": [
+        "--std=08"
+    ],
+    "vhdlFrontend": "auto",
+    "simulation": {
+        "top": "tb_camara_hdmi",
+        "stopTime": "3ms"
+    }
+}
