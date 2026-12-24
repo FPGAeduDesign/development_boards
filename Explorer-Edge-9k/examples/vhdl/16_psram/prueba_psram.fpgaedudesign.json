@@ -1,0 +1,29 @@
+{
+    "name": "prueba_psram",
+    "language": "vhdl",
+    "board": "explorer-edge-9k-v1",
+    "top": "prueba_psram",
+    "includedFiles": [
+        "src/placa.vhd",
+        "src/divisor.vhd",
+        "src/deco7seg.vhd",
+        "src/display.vhd",
+        "src/psram.vhd",
+        "src/probador.vhd",
+        "src/prueba_psram.vhd"
+    ],
+    "constraintsFile": "pins.cst",
+    "programMode": "ram",
+    "testBenches": [
+        "sim/modelo_psram.vhd",
+        "sim/tb_prueba_psram.vhd"
+    ],
+    "ghdlOptions": [
+        "--std=08"
+    ],
+    "vhdlFrontend": "auto",
+    "simulation": {
+        "top": "tb_prueba_psram",
+        "stopTime": "12ms"
+    }
+}
