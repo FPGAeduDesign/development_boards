@@ -1,0 +1,35 @@
+{
+    "name": "camara_720p",
+    "language": "vhdl",
+    "board": "explorer-edge-9k-v1",
+    "top": "camara_720p",
+    "includedFiles": [
+        "src/placa.vhd",
+        "src/ov2640_tabla.vhd",
+        "src/i2c.vhd",
+        "src/ov2640.vhd",
+        "src/psram.vhd",
+        "src/linea.vhd",
+        "src/captura.vhd",
+        "src/cuadros.vhd",
+        "src/escala.vhd",
+        "src/tmds.vhd",
+        "src/video.vhd",
+        "src/reloj.vhd",
+        "src/serial.vhd",
+        "src/camara_720p.vhd"
+    ],
+    "constraintsFile": "pins.cst",
+    "programMode": "ram",
+    "testBenches": [
+        "sim/tb_camara_720p.vhd"
+    ],
+    "ghdlOptions": [
+        "--std=08"
+    ],
+    "vhdlFrontend": "auto",
+    "simulation": {
+        "top": "tb_camara_720p",
+        "stopTime": "30ms"
+    }
+}
