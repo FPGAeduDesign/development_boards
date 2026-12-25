@@ -58,7 +58,7 @@ Generado con la vista RTL de la extensión FPGAeduDesign HDL Workbench.
 
 ## Máquinas de estados
 
-Exportadas con la vista FSM de la extensión. El estado inicial tiene el borde grueso; las condiciones largas aparecen abreviadas y completas en la tabla de la vista.
+Exportadas con la vista FSM de la extensión. El estado inicial tiene el borde grueso; «en otro caso» indica que la máquina permanece en el estado; las condiciones muy largas se abrevian y están completas en la tabla de la vista.
 
 `lector.vhd` · `estado`
 

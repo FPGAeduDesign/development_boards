@@ -53,7 +53,7 @@ Generated with the RTL view of the FPGAeduDesign HDL Workbench extension.
 
 ## State machines
 
-Exported from the extension's FSM view. The initial state has a thick border; long conditions are abbreviated here and shown in full in the view's table.
+Exported from the extension's FSM view. The initial state has a thick border; “en otro caso” (otherwise) means the machine stays in that state; very long conditions are cut here and shown in full in the view's table.
 
 `cuadros.vhd` · `estado`
 
