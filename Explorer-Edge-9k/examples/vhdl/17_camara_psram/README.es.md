@@ -2,6 +2,8 @@
 
 [English](README.md)
 
+![Vista previa](docs/preview.png)
+
 La misma cámara del ejemplo 15, ahora a **320×240** reales (el doble de detalle) y **sin tearing**, usando la PSRAM de 8 MB del chip.
 
 ## Cómo se quita el tearing
@@ -49,3 +51,25 @@ Hay **tres cuadros** en la memoria: la cámara escribe en uno, el monitor muestr
 - Solo muestra en vivo: no guarda fotos ni video.
 
 Créditos: el controlador de PSRAM viene de [psram_controller](https://github.com/takayuki-nagata/psram_controller) de Takayuki Nagata (MIT) y los registros de la cámara, del ejemplo `camera_hdmi` de Sipeed.
+
+## Diagrama estructural
+
+Generado con la vista RTL de la extensión FPGAeduDesign HDL Workbench.
+
+[![Diagrama estructural](docs/estructura.png)](docs/estructura.svg)
+
+## Máquinas de estados
+
+Exportadas con la vista FSM de la extensión. El estado inicial tiene el borde grueso; las condiciones largas aparecen abreviadas y completas en la tabla de la vista.
+
+`cuadros.vhd` · `estado`
+
+[![Máquina de estados cuadros.estado](docs/fsm_cuadros_estado.png)](docs/fsm_cuadros_estado.svg)
+
+`ov2640.vhd` · `estado`
+
+[![Máquina de estados ov2640.estado](docs/fsm_ov2640_estado.png)](docs/fsm_ov2640_estado.svg)
+
+`psram.vhd` · `estado`
+
+[![Máquina de estados psram.estado](docs/fsm_psram_estado.png)](docs/fsm_psram_estado.svg)

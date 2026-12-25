@@ -2,6 +2,8 @@
 
 [Español](README.es.md)
 
+![Preview (in Spanish)](docs/preview.png)
+
 What you type in the serial monitor reaches the board: each **digit** appears on the display and pushes the previous ones (type `2026`). The board echoes every key. It teaches serial **reception**: detect the start bit and sample each bit in the middle.
 
 ## Blocks
@@ -47,3 +49,9 @@ On V1.0, LD5 and LD6 share the UART lines: seeing them lit or flickering is expe
 ## Try it
 
 Make the `c` key clear the display.
+
+## Structural diagram
+
+Generated with the RTL view of the FPGAeduDesign HDL Workbench extension.
+
+[![Structural diagram](docs/estructura.png)](docs/estructura.svg)

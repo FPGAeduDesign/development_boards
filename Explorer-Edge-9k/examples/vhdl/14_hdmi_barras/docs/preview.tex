@@ -1,0 +1,40 @@
+\documentclass[border=10mm,varwidth=17cm]{standalone}
+\input{../../../previews/minimalista.tex}
+\begin{document}
+\begin{minipage}{16cm}
+\cabecera{14}{HDMI: barras de color}
+\begin{lamina}
+\begin{tikzpicture}[font=\small]
+\monitor{0}{0}{8}{4.5}
+\foreach \c [count=\i from 0] in {white,yellow,cyan,green,magenta,red,blue,black} \fill[\c] (\i,0) rectangle (\i+1,4.5);
+\end{tikzpicture}
+\leyenda{Ocho barras en 640$\times$480 a 60 Hz.}
+\end{lamina}
+\begin{lamina}
+\begin{tikzpicture}[font=\small]
+\node[paso](a){píxel\\RGB 8 bits}; \node[paso,right=10mm of a](b){TMDS\\10 bits}; \node[paso,right=10mm of b](c){serie\\252 Mbit/s}; \node[paso,right=10mm of c](d){par\\diferencial};
+ \draw[->](a)--(b);\draw[->](b)--(c);\draw[->](c)--(d);
+\end{tikzpicture}
+\leyenda{El camino de cada color hasta el cable.}
+\end{lamina}
+\begin{lamina}
+\begin{tikzpicture}[font=\small]
+\node[paso, minimum width=28mm] (b0) at (0.0,0.0) {PLL (reloj)};
+\node[paso, minimum width=28mm] (b1) at (3.8,0.0) {video};
+\draw[->] (b0)--(b1);
+\node[paso, minimum width=28mm] (b2) at (7.6,0.0) {barras};
+\draw[->] (b1)--(b2);
+\node[paso, minimum width=28mm] (b3) at (11.4,0.0) {TMDS y serie};
+\draw[->] (b2)--(b3);
+\end{tikzpicture}
+\leyenda{Diagrama de bloques.}
+\end{lamina}
+\begin{lamina}
+\small \begin{tabular}[t]{ll}\toprule Señal & Pin\\\midrule
+\texttt{clk} & 52\\
+\texttt{tmds\_clk\_p} & 69\\
+\texttt{tmds\_data\_p[0..2]} & 71, 73, 75\\\bottomrule\end{tabular}
+\leyenda{Pines del diseño (\texttt{pins.cst}).}
+\end{lamina}
+\end{minipage}
+\end{document}

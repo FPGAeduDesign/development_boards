@@ -2,6 +2,8 @@
 
 [English](README.md)
 
+![Vista previa](docs/preview.png)
+
 Mide el voltaje de la entrada **A0** diez veces por segundo y lo muestra en una pantalla OLED, con una barra, y en el display (`1.650`). Enseña **I2C**: dos cables para hablar con varios circuitos.
 
 ## Qué necesitas
@@ -48,3 +50,21 @@ Mide el voltaje de la entrada **A0** diez veces por segundo y lo muestra en una 
 ## Prueba tú
 
 Cambia `x"C2"` por `x"D2"` en `ads1115.vhd` para medir **A1**.
+
+## Diagrama estructural
+
+Generado con la vista RTL de la extensión FPGAeduDesign HDL Workbench.
+
+[![Diagrama estructural](docs/estructura.png)](docs/estructura.svg)
+
+## Máquinas de estados
+
+Exportadas con la vista FSM de la extensión. El estado inicial tiene el borde grueso; las condiciones largas aparecen abreviadas y completas en la tabla de la vista.
+
+`oled.vhd` · `bloque`
+
+[![Máquina de estados oled.bloque](docs/fsm_oled_bloque.png)](docs/fsm_oled_bloque.svg)
+
+`oled.vhd` · `estado`
+
+[![Máquina de estados oled.estado](docs/fsm_oled_estado.png)](docs/fsm_oled_estado.svg)

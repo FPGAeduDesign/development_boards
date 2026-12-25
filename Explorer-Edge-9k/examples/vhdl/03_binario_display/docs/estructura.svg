@@ -1,0 +1,141 @@
+<svg class="rtl-classic" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:s="https://github.com/nturley/netlistsvg" width="476" height="193">
+  <style>.rtl-classic {stroke:#424642;fill:none;stroke-width:1.2;}
+    .rtl-classic text {fill:#303033!important;stroke:none!important;font:11px monospace;}
+    .rtl-classic .nodelabel {text-anchor:middle;}
+    .rtl-classic .inputPortLabel {text-anchor:end;}
+    .rtl-classic .rtl-terminal-dot {opacity:0;pointer-events:none;}
+    .rtl-classic .rtl-pin-hit {pointer-events:all;}
+    .rtl-classic .splitjoinBody {fill:#424642;}
+    .rtl-classic [data-kind="logic"]>path,.rtl-classic [data-kind="logic"]>rect,.rtl-classic [data-kind="logic"]>circle {fill:#efb9a9;}
+    .rtl-classic [data-kind="logic"]>.gate-outline {fill:none;}
+    .rtl-classic [data-kind="logic"]>.gate-inversion {fill:transparent;}
+    .rtl-classic [data-kind="register"]>rect {fill:#f3d991;}
+    .rtl-classic [data-kind="port"]>path {fill:#b7d8ce;}
+    .rtl-classic [data-kind="constant"]>rect {fill:#d4c2eb;}
+    .rtl-classic [data-kind="module"]>rect {fill:#f3f3f3;}.rtl-classic [data-kind="instance"]>rect{fill:#eaf4fb;stroke:#0077b6;stroke-width:2}.rtl-classic [data-kind="fsm"]>rect{fill:#f3ecfa;stroke:#7950a0;stroke-width:2}.rtl-classic .instance-caption{fill:#1f2328;font-size:11px}</style>
+  <g s:type="generic" data-kind="instance" transform="translate(221,69)" s:width="148" s:height="96" id="cell_u_deco">
+    <text x="74" y="-9" class="nodelabel cell_u_deco" s:attribute="ref">deco7seg</text>
+    <rect width="148" height="66" rx="4" s:generic="body" class="cell_u_deco"/>
+    <text x="74" y="17" text-anchor="middle" class="instance-caption" s:attribute="instanceLabel">u_deco</text>
+    <g transform="translate(0,42)" s:x="0" s:y="42" s:pid="in0" id="port_u_deco~num">
+      <text x="-3" y="-4" class="inputPortLabel cell_u_deco">num</text>
+    </g>
+    <g transform="translate(148,42)" s:x="148" s:y="42" s:pid="out0" id="port_u_deco~seg">
+      <text x="5" y="-4" style="fill:#000; stroke:none" class="cell_u_deco">seg</text>
+    </g>
+  </g>
+  <g s:type="inputExt" data-kind="port" transform="translate(12,101.5)" s:width="30" s:height="20" id="cell_sw" data-rtl-bits="2,3,4,5">
+    <text x="15" y="-4" class="nodelabel cell_sw" s:attribute="ref">sw</text>
+    <s:alias val="$_inputExt_"/>
+    <path d="M0,0 L0,20 L15,20 L30,10 L15,0 Z" class="cell_sw"/>
+    <g s:x="28" s:y="10" s:pid="Y" data-rtl-pin-bits="2,3,4,5"/>
+  </g>
+  <g s:type="outputExt" data-kind="port" transform="translate(434,101.5)" s:width="30" s:height="20" id="cell_seg" data-rtl-bits="6,7,8,9,10,11,12,13">
+    <text x="15" y="-4" class="nodelabel cell_seg" s:attribute="ref">seg</text>
+    <s:alias val="$_outputExt_"/>
+    <path d="M30,0 L30,20 L15,20 L0,10 L15,0 Z" class="cell_seg"/>
+    <g s:x="0" s:y="10" s:pid="A" data-rtl-pin-bits="6,7,8,9,10,11,12,13"/>
+  </g>
+  <g s:type="outputExt" data-kind="port" transform="translate(87,22)" s:width="30" s:height="20" id="cell_dig" data-rtl-bits="14,15,16,17">
+    <text x="15" y="-4" class="nodelabel cell_dig" s:attribute="ref">dig</text>
+    <s:alias val="$_outputExt_"/>
+    <path d="M30,0 L30,20 L15,20 L0,10 L15,0 Z" class="cell_dig"/>
+    <g s:x="0" s:y="10" s:pid="A" data-rtl-pin-bits="14,15,16,17"/>
+  </g>
+  <g s:type="constant" data-kind="constant" transform="translate(12,22)" s:width="30" s:height="20" id="cell_1000" data-rtl-bits="14,15,16,17">
+    <text x="15" y="-4" class="nodelabel cell_1000" s:attribute="ref">0x8</text>
+    <s:alias val="$_constant_"/>
+    <rect width="30" height="20" class="cell_1000"/>
+    <g s:x="30" s:y="10" s:pid="Y" data-rtl-pin-bits="14,15,16,17"/>
+  </g>
+  <g s:type="join" data-kind="module" transform="translate(151,91)" s:width="4" s:height="40" id="cell_$join$,5,4,3,2,">
+    <rect width="5" height="80" class="splitjoinBody" s:generic="body"/>
+    <s:alias val="$_join_"/>
+    <g s:x="5" s:y="20" s:pid="out"/>
+    <g transform="translate(0,10)" s:x="0" s:y="10" s:pid="in0">
+      <text x="-3" y="-4" class="inputPortLabel">0</text>
+    </g>
+    <g transform="translate(0,30)" s:x="0" s:y="10" s:pid="in0">
+      <text x="-3" y="-4" class="inputPortLabel">1</text>
+    </g>
+    <g transform="translate(0,50)" s:x="0" s:y="10" s:pid="in0">
+      <text x="-3" y="-4" class="inputPortLabel">2</text>
+    </g>
+    <g transform="translate(0,70)" s:x="0" s:y="10" s:pid="in0">
+      <text x="-3" y="-4" class="inputPortLabel">3</text>
+    </g>
+  </g>
+  <g s:type="split" data-kind="module" transform="translate(87,91)" s:width="5" s:height="40" id="cell_$split$,2,3,4,5,">
+    <rect width="5" height="80" class="splitjoinBody" s:generic="body"/>
+    <s:alias val="$_split_"/>
+    <g s:x="0" s:y="20" s:pid="in"/>
+    <g transform="translate(4,10)" s:x="4" s:y="10" s:pid="out0">
+      <text x="5" y="-4">3</text>
+    </g>
+    <g transform="translate(4,30)" s:x="4" s:y="10" s:pid="out0">
+      <text x="5" y="-4">2</text>
+    </g>
+    <g transform="translate(4,50)" s:x="4" s:y="10" s:pid="out0">
+      <text x="5" y="-4">1</text>
+    </g>
+    <g transform="translate(4,70)" s:x="4" s:y="10" s:pid="out0">
+      <text x="5" y="-4">0</text>
+    </g>
+  </g>
+  <line x1="157" x2="221" y1="111.5" y2="111.5" class="net_5,4,3,2" data-rtl-net="5,4,3,2" data-rtl-label="num · 4 bits"/>
+  <line x1="370" x2="434" y1="111.5" y2="111.5" class="net_6,7,8,9,10,11,12,13" data-rtl-net="6,7,8,9,10,11,12,13" data-rtl-label="seg · 8 bits"/>
+  <line x1="42" x2="87" y1="32" y2="32" class="net_14,15,16,17" data-rtl-net="14,15,16,17" data-rtl-label="Señal interna · 4 bits"/>
+  <line x1="92" x2="151" y1="101.5" y2="101.5" class="net_5" data-rtl-net="5" data-rtl-label="num[0] · 1 bit"/>
+  <line x1="92" x2="151" y1="121.5" y2="121.5" class="net_4" data-rtl-net="4" data-rtl-label="num[1] · 1 bit"/>
+  <line x1="92" x2="151" y1="141.5" y2="141.5" class="net_3" data-rtl-net="3" data-rtl-label="num[2] · 1 bit"/>
+  <line x1="92" x2="109" y1="161.5" y2="161.5" class="net_2" data-rtl-net="2" data-rtl-label="num[3] · 1 bit"/>
+  <line x1="109" x2="109" y1="161.5" y2="181" class="net_2" data-rtl-net="2" data-rtl-label="num[3] · 1 bit"/>
+  <line x1="109" x2="151.5" y1="181" y2="181" class="net_2" data-rtl-net="2" data-rtl-label="num[3] · 1 bit"/>
+  <line x1="151.5" x2="151.5" y1="181" y2="162" class="net_2" data-rtl-net="2" data-rtl-label="num[3] · 1 bit"/>
+  <line x1="40" x2="87" y1="111.5" y2="111.5" class="net_2,3,4,5" data-rtl-net="2,3,4,5" data-rtl-label="sw · 4 bits"/>
+  <g class="rtl-bus-mark" data-width="4">
+    <path d="M48 115.5 L56 107.5" fill="none" stroke="#424642"/>
+    <text x="57" y="105.5" class="rtl-bus-width">4</text>
+    <title>4 bits</title>
+  </g>
+  <g class="rtl-bus-mark" data-width="8">
+    <path d="M418 115.5 L426 107.5" fill="none" stroke="#424642"/>
+    <text x="427" y="105.5" class="rtl-bus-width">8</text>
+    <title>8 bits</title>
+  </g>
+  <g data-ui-only="" data-rtl-net="5,4,3,2" data-rtl-label="num · 4 bits" data-rtl-flow="entrada sw → u_deco.num" class="rtl-net-hit" role="button" tabindex="0" aria-label="Seguir num · 4 bits. Ctrl+Enter: ver HDL">
+    <title>num · 4 bits · Ctrl/Cmd+clic: ver HDL</title>
+    <line x1="157" x2="221" y1="111.5" y2="111.5" stroke="transparent" stroke-width="10" stroke-opacity="0" vector-effect="non-scaling-stroke" pointer-events="stroke"/>
+  </g>
+  <g data-ui-only="" data-rtl-net="6,7,8,9,10,11,12,13" data-rtl-label="seg · 8 bits" data-rtl-flow="u_deco.seg → salida seg" class="rtl-net-hit" role="button" tabindex="0" aria-label="Seguir seg · 8 bits. Ctrl+Enter: ver HDL">
+    <title>seg · 8 bits · Ctrl/Cmd+clic: ver HDL</title>
+    <line x1="370" x2="434" y1="111.5" y2="111.5" stroke="transparent" stroke-width="10" stroke-opacity="0" vector-effect="non-scaling-stroke" pointer-events="stroke"/>
+  </g>
+  <g data-ui-only="" data-rtl-net="14,15,16,17" data-rtl-label="Señal interna · 4 bits" data-rtl-flow="" class="rtl-net-hit" role="button" tabindex="0" aria-label="Seguir Señal interna · 4 bits. Ctrl+Enter: ver HDL">
+    <title>Señal interna · 4 bits · Ctrl/Cmd+clic: ver HDL</title>
+    <line x1="42" x2="87" y1="32" y2="32" stroke="transparent" stroke-width="10" stroke-opacity="0" vector-effect="non-scaling-stroke" pointer-events="stroke"/>
+  </g>
+  <g data-ui-only="" data-rtl-net="5" data-rtl-label="num[0] · 1 bit" data-rtl-flow="entrada sw → u_deco.num" class="rtl-net-hit" role="button" tabindex="0" aria-label="Seguir num[0] · 1 bit. Ctrl+Enter: ver HDL">
+    <title>num[0] · 1 bit · Ctrl/Cmd+clic: ver HDL</title>
+    <line x1="92" x2="151" y1="101.5" y2="101.5" stroke="transparent" stroke-width="10" stroke-opacity="0" vector-effect="non-scaling-stroke" pointer-events="stroke"/>
+  </g>
+  <g data-ui-only="" data-rtl-net="4" data-rtl-label="num[1] · 1 bit" data-rtl-flow="entrada sw → u_deco.num" class="rtl-net-hit" role="button" tabindex="0" aria-label="Seguir num[1] · 1 bit. Ctrl+Enter: ver HDL">
+    <title>num[1] · 1 bit · Ctrl/Cmd+clic: ver HDL</title>
+    <line x1="92" x2="151" y1="121.5" y2="121.5" stroke="transparent" stroke-width="10" stroke-opacity="0" vector-effect="non-scaling-stroke" pointer-events="stroke"/>
+  </g>
+  <g data-ui-only="" data-rtl-net="3" data-rtl-label="num[2] · 1 bit" data-rtl-flow="entrada sw → u_deco.num" class="rtl-net-hit" role="button" tabindex="0" aria-label="Seguir num[2] · 1 bit. Ctrl+Enter: ver HDL">
+    <title>num[2] · 1 bit · Ctrl/Cmd+clic: ver HDL</title>
+    <line x1="92" x2="151" y1="141.5" y2="141.5" stroke="transparent" stroke-width="10" stroke-opacity="0" vector-effect="non-scaling-stroke" pointer-events="stroke"/>
+  </g>
+  <g data-ui-only="" data-rtl-net="2" data-rtl-label="num[3] · 1 bit" data-rtl-flow="entrada sw → u_deco.num" class="rtl-net-hit" role="button" tabindex="0" aria-label="Seguir num[3] · 1 bit. Ctrl+Enter: ver HDL">
+    <title>num[3] · 1 bit · Ctrl/Cmd+clic: ver HDL</title>
+    <line x1="92" x2="109" y1="161.5" y2="161.5" stroke="transparent" stroke-width="10" stroke-opacity="0" vector-effect="non-scaling-stroke" pointer-events="stroke"/>
+    <line x1="109" x2="109" y1="161.5" y2="181" stroke="transparent" stroke-width="10" stroke-opacity="0" vector-effect="non-scaling-stroke" pointer-events="stroke"/>
+    <line x1="109" x2="151.5" y1="181" y2="181" stroke="transparent" stroke-width="10" stroke-opacity="0" vector-effect="non-scaling-stroke" pointer-events="stroke"/>
+    <line x1="151.5" x2="151.5" y1="181" y2="162" stroke="transparent" stroke-width="10" stroke-opacity="0" vector-effect="non-scaling-stroke" pointer-events="stroke"/>
+  </g>
+  <g data-ui-only="" data-rtl-net="2,3,4,5" data-rtl-label="sw · 4 bits" data-rtl-flow="entrada sw → u_deco.num" class="rtl-net-hit" role="button" tabindex="0" aria-label="Seguir sw · 4 bits. Ctrl+Enter: ver HDL">
+    <title>sw · 4 bits · Ctrl/Cmd+clic: ver HDL</title>
+    <line x1="40" x2="87" y1="111.5" y2="111.5" stroke="transparent" stroke-width="10" stroke-opacity="0" vector-effect="non-scaling-stroke" pointer-events="stroke"/>
+  </g>
+</svg>

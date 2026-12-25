@@ -1,0 +1,50 @@
+\documentclass[border=10mm,varwidth=17cm]{standalone}
+\input{../../../previews/minimalista.tex}
+\begin{document}
+\begin{minipage}{16cm}
+\cabecera{12}{ADC en una pantalla OLED}
+\begin{lamina}
+\begin{tikzpicture}[font=\small]
+\fill[black!90, rounded corners=3pt] (0,0) rectangle (5.2,2.6);
+\node[text=cyan!50, font=\ttfamily\Large] at (2.6,1.7) {1.650 V};
+\draw[cyan!50] (0.5,0.5) rectangle (4.7,0.95); \fill[cyan!50] (0.55,0.55) rectangle (2.6,0.9);
+\node[font=\scriptsize] at (2.6,-0.35) {OLED SSD1306 (ilustración)};
+\node[bare7seg, circuitikz/seven seg/value=1, circuitikz/seven seg/dot=on, circuitikz/seven seg/box=off] at (7.3,1.3) {};
+\foreach \v [count=\i] in {6,5,0} \node[bare7seg, circuitikz/seven seg/value=\v, circuitikz/seven seg/dot=none, circuitikz/seven seg/box=off] at (7.3+0.68*\i,1.3) {};
+\end{tikzpicture}
+\leyenda{El voltaje de A0 sale en la OLED y en el display.}
+\end{lamina}
+\begin{lamina}
+\begin{circuitikz}[font=\small]
+\draw (0,2.6) node[vcc]{3V3} to[pR, name=p] (0,0) node[ground]{};
+\node[paso] (a) at (3.2,1.3) {ADS1115\\ADC};  \draw[->] (p.wiper) -- node[above,font=\scriptsize]{A0} (a);
+\node[paso] (f) at (7.2,1.3) {FPGA}; \node[paso] (o) at (11,1.3) {OLED};
+\draw[<->] (a)--node[above,font=\scriptsize]{I2C}(f); \draw[->] (f)--node[above,font=\scriptsize]{I2C}(o);
+\end{circuitikz}
+\leyenda{Qué conectar. No pases de 3,3 V en A0.}
+\end{lamina}
+\begin{lamina}
+\begin{tikzpicture}[font=\small]
+\node[paso, minimum width=28mm] (b0) at (0.0,0.0) {ads1115\\+ i2c};
+\node[paso, minimum width=28mm] (b1) at (3.8,0.0) {bin\_bcd};
+\draw[->] (b0)--(b1);
+\node[paso, minimum width=28mm] (b2) at (7.6,0.0) {pantalla\\+ i2c};
+\draw[->] (b1)--(b2);
+\node[paso, minimum width=28mm] (b3) at (11.4,0.0) {OLED y display};
+\draw[->] (b2)--(b3);
+\end{tikzpicture}
+\leyenda{Diagrama de bloques.}
+\end{lamina}
+\begin{lamina}
+\small \begin{tabular}[t]{ll}\toprule Señal & Pin\\\midrule
+\texttt{clk} & 52\\
+\texttt{seg[0..7]} & 84, 82, 80, 77, 76, 83, 81, 79\\
+\texttt{dig[0..3]} & 85, 86, 3, 4\\
+\texttt{adc\_scl} & 57\\\bottomrule\end{tabular}\qquad \begin{tabular}[t]{ll}\toprule Señal & Pin\\\midrule
+\texttt{adc\_sda} & 56\\
+\texttt{oled\_scl} & 55\\
+\texttt{oled\_sda} & 54\\\bottomrule\end{tabular}
+\leyenda{Pines del diseño (\texttt{pins.cst}).}
+\end{lamina}
+\end{minipage}
+\end{document}

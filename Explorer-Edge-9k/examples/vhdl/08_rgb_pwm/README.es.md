@@ -2,6 +2,8 @@
 
 [English](README.md)
 
+![Vista previa](docs/preview.png)
+
 El LED RGB sube de apagado a máximo brillo en rojo, luego en verde y luego en azul, un segundo cada uno. Enseña **PWM**: el brillo depende de cuánto tiempo está encendida la salida en cada periodo.
 
 ## Bloques
@@ -32,3 +34,9 @@ En la V1.0, SW1 comparte línea con LD3: es normal que LD3 se encienda al presio
 ## Prueba tú
 
 Haz que dos colores se enciendan a la vez para obtener amarillo, cian o magenta.
+
+## Diagrama estructural
+
+Generado con la vista RTL de la extensión FPGAeduDesign HDL Workbench.
+
+[![Diagrama estructural](docs/estructura.png)](docs/estructura.svg)

@@ -1,0 +1,400 @@
+<svg class="rtl-classic" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:s="https://github.com/nturley/netlistsvg" width="1466" height="453.5">
+  <style>.rtl-classic {stroke:#424642;fill:none;stroke-width:1.2;}
+    .rtl-classic text {fill:#303033!important;stroke:none!important;font:11px monospace;}
+    .rtl-classic .nodelabel {text-anchor:middle;}
+    .rtl-classic .inputPortLabel {text-anchor:end;}
+    .rtl-classic .rtl-terminal-dot {opacity:0;pointer-events:none;}
+    .rtl-classic .rtl-pin-hit {pointer-events:all;}
+    .rtl-classic .splitjoinBody {fill:#424642;}
+    .rtl-classic [data-kind="logic"]>path,.rtl-classic [data-kind="logic"]>rect,.rtl-classic [data-kind="logic"]>circle {fill:#efb9a9;}
+    .rtl-classic [data-kind="logic"]>.gate-outline {fill:none;}
+    .rtl-classic [data-kind="logic"]>.gate-inversion {fill:transparent;}
+    .rtl-classic [data-kind="register"]>rect {fill:#f3d991;}
+    .rtl-classic [data-kind="port"]>path {fill:#b7d8ce;}
+    .rtl-classic [data-kind="constant"]>rect {fill:#d4c2eb;}
+    .rtl-classic [data-kind="module"]>rect {fill:#f3f3f3;}.rtl-classic [data-kind="instance"]>rect{fill:#eaf4fb;stroke:#0077b6;stroke-width:2}.rtl-classic [data-kind="fsm"]>rect{fill:#f3ecfa;stroke:#7950a0;stroke-width:2}.rtl-classic .instance-caption{fill:#1f2328;font-size:11px}</style>
+  <g s:type="or" data-kind="logic" transform="translate(956,196.5)" s:width="30" s:height="25" id="cell_$or$/tmp/fpgaedu-ghdl-5iNxgj/converted.v:2250$957" data-rtl-bits="19,15,14">
+    <s:alias val="$or"/>
+    <s:alias val="$logic_or"/>
+    <s:alias val="$_OR_"/>
+    <path d="M0,0 C13,0 24,4 30,12.5 C24,21 13,25 0,25 Q9,12.5 0,0 Z" class="cell_$or$/tmp/fpgaedu-ghdl-5iNxgj/converted.v:2250$957"/>
+    <g s:x="3" s:y="5" s:pid="A" data-rtl-pin-bits="19"/>
+    <g s:x="3" s:y="20" s:pid="B" data-rtl-pin-bits="15"/>
+    <g s:x="30" s:y="12.5" s:pid="Y" data-rtl-pin-bits="14"/>
+  </g>
+  <g s:type="generic" data-kind="instance" transform="translate(106,227.5)" s:width="148" s:height="96" id="cell_u_adc">
+    <text x="74" y="-9" class="nodelabel cell_u_adc" s:attribute="ref">ads1115</text>
+    <rect width="148" height="96" rx="4" s:generic="body" class="cell_u_adc"/>
+    <text x="74" y="17" text-anchor="middle" class="instance-caption" s:attribute="instanceLabel">u_adc</text>
+    <g transform="translate(0,42)" s:x="0" s:y="42" s:pid="in0" id="port_u_adc~clk">
+      <text x="-3" y="-4" class="inputPortLabel cell_u_adc">clk</text>
+    </g>
+    <g transform="translate(148,42)" s:x="148" s:y="42" s:pid="out0" id="port_u_adc~mv">
+      <text x="5" y="-4" style="fill:#000; stroke:none" class="cell_u_adc">mv</text>
+    </g>
+    <g transform="translate(148,72)" s:x="148" s:y="42" s:pid="out0" id="port_u_adc~nuevo">
+      <text x="5" y="-4" style="fill:#000; stroke:none" class="cell_u_adc">nuevo</text>
+    </g>
+  </g>
+  <g s:type="generic" data-kind="instance" transform="translate(374,167.5)" s:width="148" s:height="96" id="cell_u_bcd">
+    <text x="74" y="-9" class="nodelabel cell_u_bcd" s:attribute="ref">bin_bcd</text>
+    <rect width="148" height="126" rx="4" s:generic="body" class="cell_u_bcd"/>
+    <text x="74" y="17" text-anchor="middle" class="instance-caption" s:attribute="instanceLabel">u_bcd</text>
+    <g transform="translate(0,42)" s:x="0" s:y="42" s:pid="in0" id="port_u_bcd~clk">
+      <text x="-3" y="-4" class="inputPortLabel cell_u_bcd">clk</text>
+    </g>
+    <g transform="translate(0,72)" s:x="0" s:y="42" s:pid="in0" id="port_u_bcd~empezar">
+      <text x="-3" y="-4" class="inputPortLabel cell_u_bcd">empezar</text>
+    </g>
+    <g transform="translate(0,102)" s:x="0" s:y="42" s:pid="in0" id="port_u_bcd~num">
+      <text x="-3" y="-4" class="inputPortLabel cell_u_bcd">num</text>
+    </g>
+    <g transform="translate(148,42)" s:x="148" s:y="42" s:pid="out0" id="port_u_bcd~bcd">
+      <text x="5" y="-4" style="fill:#000; stroke:none" class="cell_u_bcd">bcd</text>
+    </g>
+  </g>
+  <g s:type="generic" data-kind="instance" transform="translate(686,69)" s:width="148" s:height="96" id="cell_u_display">
+    <text x="74" y="-9" class="nodelabel cell_u_display" s:attribute="ref">display</text>
+    <rect width="148" height="186" rx="4" s:generic="body" class="cell_u_display"/>
+    <text x="74" y="17" text-anchor="middle" class="instance-caption" s:attribute="instanceLabel">u_display</text>
+    <g transform="translate(0,42)" s:x="0" s:y="42" s:pid="in0" id="port_u_display~ce">
+      <text x="-3" y="-4" class="inputPortLabel cell_u_display">ce</text>
+    </g>
+    <g transform="translate(0,72)" s:x="0" s:y="42" s:pid="in0" id="port_u_display~clk">
+      <text x="-3" y="-4" class="inputPortLabel cell_u_display">clk</text>
+    </g>
+    <g transform="translate(0,102)" s:x="0" s:y="42" s:pid="in0" id="port_u_display~de">
+      <text x="-3" y="-4" class="inputPortLabel cell_u_display">de</text>
+    </g>
+    <g transform="translate(0,132)" s:x="0" s:y="42" s:pid="in0" id="port_u_display~um">
+      <text x="-3" y="-4" class="inputPortLabel cell_u_display">um</text>
+    </g>
+    <g transform="translate(0,162)" s:x="0" s:y="42" s:pid="in0" id="port_u_display~un">
+      <text x="-3" y="-4" class="inputPortLabel cell_u_display">un</text>
+    </g>
+    <g transform="translate(148,42)" s:x="148" s:y="42" s:pid="out0" id="port_u_display~dig">
+      <text x="5" y="-4" style="fill:#000; stroke:none" class="cell_u_display">dig</text>
+    </g>
+    <g transform="translate(148,72)" s:x="148" s:y="42" s:pid="out0" id="port_u_display~seg">
+      <text x="5" y="-4" style="fill:#000; stroke:none" class="cell_u_display">seg</text>
+    </g>
+  </g>
+  <g s:type="generic" data-kind="instance" transform="translate(1050,335.5)" s:width="148" s:height="96" id="cell_u_oled">
+    <text x="74" y="-9" class="nodelabel cell_u_oled" s:attribute="ref">oled</text>
+    <rect width="148" height="96" rx="4" s:generic="body" class="cell_u_oled"/>
+    <text x="74" y="17" text-anchor="middle" class="instance-caption" s:attribute="instanceLabel">u_oled</text>
+    <g transform="translate(0,42)" s:x="0" s:y="42" s:pid="in0" id="port_u_oled~clk">
+      <text x="-3" y="-4" class="inputPortLabel cell_u_oled">clk</text>
+    </g>
+    <g transform="translate(0,72)" s:x="0" s:y="42" s:pid="in0" id="port_u_oled~px">
+      <text x="-3" y="-4" class="inputPortLabel cell_u_oled">px</text>
+    </g>
+    <g transform="translate(148,42)" s:x="148" s:y="42" s:pid="out0" id="port_u_oled~pag">
+      <text x="5" y="-4" style="fill:#000; stroke:none" class="cell_u_oled">pag</text>
+    </g>
+    <g transform="translate(148,72)" s:x="148" s:y="42" s:pid="out0" id="port_u_oled~x">
+      <text x="5" y="-4" style="fill:#000; stroke:none" class="cell_u_oled">x</text>
+    </g>
+  </g>
+  <g s:type="generic" data-kind="instance" transform="translate(1282,237)" s:width="148" s:height="96" id="cell_u_pantalla">
+    <text x="74" y="-9" class="nodelabel cell_u_pantalla" s:attribute="ref">pantalla</text>
+    <rect width="148" height="156" rx="4" s:generic="body" class="cell_u_pantalla"/>
+    <text x="74" y="17" text-anchor="middle" class="instance-caption" s:attribute="instanceLabel">u_pantalla</text>
+    <g transform="translate(0,42)" s:x="0" s:y="42" s:pid="in0" id="port_u_pantalla~bcd">
+      <text x="-3" y="-4" class="inputPortLabel cell_u_pantalla">bcd</text>
+    </g>
+    <g transform="translate(0,72)" s:x="0" s:y="42" s:pid="in0" id="port_u_pantalla~mv">
+      <text x="-3" y="-4" class="inputPortLabel cell_u_pantalla">mv</text>
+    </g>
+    <g transform="translate(0,102)" s:x="0" s:y="42" s:pid="in0" id="port_u_pantalla~pag">
+      <text x="-3" y="-4" class="inputPortLabel cell_u_pantalla">pag</text>
+    </g>
+    <g transform="translate(0,132)" s:x="0" s:y="42" s:pid="in0" id="port_u_pantalla~x">
+      <text x="-3" y="-4" class="inputPortLabel cell_u_pantalla">x</text>
+    </g>
+    <g transform="translate(148,42)" s:x="148" s:y="42" s:pid="out0" id="port_u_pantalla~px">
+      <text x="5" y="-4" style="fill:#000; stroke:none" class="cell_u_pantalla">px</text>
+    </g>
+  </g>
+  <g s:type="inputExt" data-kind="port" transform="translate(12,131.5)" s:width="30" s:height="20" id="cell_clk" data-rtl-bits="2">
+    <text x="15" y="-4" class="nodelabel cell_clk" s:attribute="ref">clk</text>
+    <s:alias val="$_inputExt_"/>
+    <path d="M0,0 L0,20 L15,20 L30,10 L15,0 Z" class="cell_clk"/>
+    <g s:x="28" s:y="10" s:pid="Y" data-rtl-pin-bits="2"/>
+  </g>
+  <g s:type="outputExt" data-kind="port" transform="translate(12,22)" s:width="30" s:height="20" id="cell_adc_scl">
+    <text x="15" y="-4" class="nodelabel cell_adc_scl" s:attribute="ref">adc_scl</text>
+    <s:alias val="$_outputExt_"/>
+    <path d="M30,0 L30,20 L15,20 L0,10 L15,0 Z" class="cell_adc_scl"/>
+    <g s:x="0" s:y="10" s:pid="A"/>
+  </g>
+  <g s:type="outputExt" data-kind="port" transform="translate(66,22)" s:width="30" s:height="20" id="cell_adc_sda">
+    <text x="15" y="-4" class="nodelabel cell_adc_sda" s:attribute="ref">adc_sda</text>
+    <s:alias val="$_outputExt_"/>
+    <path d="M30,0 L30,20 L15,20 L0,10 L15,0 Z" class="cell_adc_sda"/>
+    <g s:x="0" s:y="10" s:pid="A"/>
+  </g>
+  <g s:type="outputExt" data-kind="port" transform="translate(120,22)" s:width="30" s:height="20" id="cell_oled_scl">
+    <text x="15" y="-4" class="nodelabel cell_oled_scl" s:attribute="ref">oled_scl</text>
+    <s:alias val="$_outputExt_"/>
+    <path d="M30,0 L30,20 L15,20 L0,10 L15,0 Z" class="cell_oled_scl"/>
+    <g s:x="0" s:y="10" s:pid="A"/>
+  </g>
+  <g s:type="outputExt" data-kind="port" transform="translate(180,22)" s:width="30" s:height="20" id="cell_oled_sda">
+    <text x="15" y="-4" class="nodelabel cell_oled_sda" s:attribute="ref">oled_sda</text>
+    <s:alias val="$_outputExt_"/>
+    <path d="M30,0 L30,20 L15,20 L0,10 L15,0 Z" class="cell_oled_sda"/>
+    <g s:x="0" s:y="10" s:pid="A"/>
+  </g>
+  <g s:type="outputExt" data-kind="port" transform="translate(1282,151.5)" s:width="30" s:height="20" id="cell_seg" data-rtl-bits="7,8,9,10,11,12,13,14">
+    <text x="15" y="-4" class="nodelabel cell_seg" s:attribute="ref">seg</text>
+    <s:alias val="$_outputExt_"/>
+    <path d="M30,0 L30,20 L15,20 L0,10 L15,0 Z" class="cell_seg"/>
+    <g s:x="0" s:y="10" s:pid="A" data-rtl-pin-bits="7,8,9,10,11,12,13,14"/>
+  </g>
+  <g s:type="outputExt" data-kind="port" transform="translate(1282,76.5)" s:width="30" s:height="20" id="cell_dig" data-rtl-bits="15,16,17,18">
+    <text x="15" y="-4" class="nodelabel cell_dig" s:attribute="ref">dig</text>
+    <s:alias val="$_outputExt_"/>
+    <path d="M30,0 L30,20 L15,20 L0,10 L15,0 Z" class="cell_dig"/>
+    <g s:x="0" s:y="10" s:pid="A" data-rtl-pin-bits="15,16,17,18"/>
+  </g>
+  <g s:type="join" data-kind="module" transform="translate(1098.3333333333333,141)" s:width="4" s:height="40" id="cell_$join$,7,8,9,10,11,12,13,14,">
+    <rect width="5" height="40" class="splitjoinBody" s:generic="body"/>
+    <s:alias val="$_join_"/>
+    <g s:x="5" s:y="20" s:pid="out"/>
+    <g transform="translate(0,10)" s:x="0" s:y="10" s:pid="in0">
+      <text x="-3" y="-4" class="inputPortLabel">0:6</text>
+    </g>
+    <g transform="translate(0,30)" s:x="0" s:y="10" s:pid="in0">
+      <text x="-3" y="-4" class="inputPortLabel">7</text>
+    </g>
+  </g>
+  <g s:type="split" data-kind="module" transform="translate(899,121)" s:width="5" s:height="40" id="cell_$split$,7,8,9,10,11,12,13,19,">
+    <rect width="5" height="40" class="splitjoinBody" s:generic="body"/>
+    <s:alias val="$_split_"/>
+    <g s:x="0" s:y="20" s:pid="in"/>
+    <g transform="translate(4,10)" s:x="4" s:y="10" s:pid="out0">
+      <text x="5" y="-4">7</text>
+    </g>
+    <g transform="translate(4,30)" s:x="4" s:y="10" s:pid="out0">
+      <text x="5" y="-4">0:6</text>
+    </g>
+  </g>
+  <g s:type="split" data-kind="module" transform="translate(899,206)" s:width="5" s:height="40" id="cell_$split$,15,16,17,18,">
+    <rect width="5" height="20" class="splitjoinBody" s:generic="body"/>
+    <s:alias val="$_split_"/>
+    <g s:x="0" s:y="20" s:pid="in"/>
+    <g transform="translate(4,10)" s:x="4" s:y="10" s:pid="out0">
+      <text x="5" y="-4">0</text>
+    </g>
+  </g>
+  <g s:type="split" data-kind="module" transform="translate(587,189.5)" s:width="5" s:height="40" id="cell_$split$,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,">
+    <rect width="5" height="80" class="splitjoinBody" s:generic="body"/>
+    <s:alias val="$_split_"/>
+    <g s:x="0" s:y="20" s:pid="in"/>
+    <g transform="translate(4,10)" s:x="4" s:y="10" s:pid="out0">
+      <text x="5" y="-4">8:11</text>
+    </g>
+    <g transform="translate(4,30)" s:x="4" s:y="10" s:pid="out0">
+      <text x="5" y="-4">4:7</text>
+    </g>
+    <g transform="translate(4,50)" s:x="4" s:y="10" s:pid="out0">
+      <text x="5" y="-4">12:15</text>
+    </g>
+    <g transform="translate(4,70)" s:x="4" s:y="10" s:pid="out0">
+      <text x="5" y="-4">0:3</text>
+    </g>
+  </g>
+  <line x1="904" x2="921" y1="131.5" y2="131.5" class="net_19" data-rtl-net="19" data-rtl-label="numero[7] · 1 bit"/>
+  <line x1="921" x2="921" y1="131.5" y2="201.5" class="net_19" data-rtl-net="19" data-rtl-label="numero[7] · 1 bit"/>
+  <line x1="921" x2="959" y1="201.5" y2="201.5" class="net_19" data-rtl-net="19" data-rtl-label="numero[7] · 1 bit"/>
+  <line x1="904" x2="959" y1="216.5" y2="216.5" class="net_15" data-rtl-net="15" data-rtl-label="turno[0] · 1 bit"/>
+  <line x1="40" x2="52" y1="141.5" y2="141.5" class="net_2" data-rtl-net="2" data-rtl-label="clk · 1 bit"/>
+  <line x1="52" x2="52" y1="141.5" y2="270" class="net_2" data-rtl-net="2" data-rtl-label="clk · 1 bit"/>
+  <circle cx="52" cy="141.5" r="2" style="fill:#000" class="net_2" data-rtl-net="2" data-rtl-label="clk · 1 bit"/>
+  <circle cx="52" cy="270" r="2" style="fill:#000" class="net_2" data-rtl-net="2" data-rtl-label="clk · 1 bit"/>
+  <line x1="52" x2="106" y1="270" y2="270" class="net_2" data-rtl-net="2" data-rtl-label="clk · 1 bit"/>
+  <line x1="40" x2="296" y1="141.5" y2="141.5" class="net_2" data-rtl-net="2" data-rtl-label="clk · 1 bit"/>
+  <line x1="296" x2="296" y1="141.5" y2="210" class="net_2" data-rtl-net="2" data-rtl-label="clk · 1 bit"/>
+  <circle cx="296" cy="141.5" r="2" style="fill:#000" class="net_2" data-rtl-net="2" data-rtl-label="clk · 1 bit"/>
+  <line x1="296" x2="374" y1="210" y2="210" class="net_2" data-rtl-net="2" data-rtl-label="clk · 1 bit"/>
+  <line x1="40" x2="686" y1="141.5" y2="141.5" class="net_2" data-rtl-net="2" data-rtl-label="clk · 1 bit"/>
+  <line x1="40" x2="52" y1="141.5" y2="141.5" class="net_2" data-rtl-net="2" data-rtl-label="clk · 1 bit"/>
+  <line x1="52" x2="52" y1="141.5" y2="378" class="net_2" data-rtl-net="2" data-rtl-label="clk · 1 bit"/>
+  <line x1="52" x2="1050" y1="378" y2="378" class="net_2" data-rtl-net="2" data-rtl-label="clk · 1 bit"/>
+  <line x1="255" x2="296" y1="300" y2="300" class="net_32" data-rtl-net="32" data-rtl-label="nuevo · 1 bit"/>
+  <line x1="296" x2="296" y1="300" y2="240" class="net_32" data-rtl-net="32" data-rtl-label="nuevo · 1 bit"/>
+  <line x1="296" x2="374" y1="240" y2="240" class="net_32" data-rtl-net="32" data-rtl-label="nuevo · 1 bit"/>
+  <line x1="255" x2="374" y1="270" y2="270" class="net_20,21,22,23,24,25,26,27,28,29,30,31" data-rtl-net="20,21,22,23,24,25,26,27,28,29,30,31" data-rtl-label="mv · 12 bits"/>
+  <line x1="255" x2="306" y1="270" y2="270" class="net_20,21,22,23,24,25,26,27,28,29,30,31" data-rtl-net="20,21,22,23,24,25,26,27,28,29,30,31" data-rtl-label="mv · 12 bits"/>
+  <line x1="306" x2="306" y1="270" y2="309.5" class="net_20,21,22,23,24,25,26,27,28,29,30,31" data-rtl-net="20,21,22,23,24,25,26,27,28,29,30,31" data-rtl-label="mv · 12 bits"/>
+  <circle cx="306" cy="270" r="2" style="fill:#000" class="net_20,21,22,23,24,25,26,27,28,29,30,31" data-rtl-net="20,21,22,23,24,25,26,27,28,29,30,31" data-rtl-label="mv · 12 bits"/>
+  <line x1="306" x2="1282" y1="309.5" y2="309.5" class="net_20,21,22,23,24,25,26,27,28,29,30,31" data-rtl-net="20,21,22,23,24,25,26,27,28,29,30,31" data-rtl-label="mv · 12 bits"/>
+  <line x1="592" x2="627" y1="200" y2="200" class="net_41,42,43,44" data-rtl-net="41,42,43,44" data-rtl-label="ce · 4 bits"/>
+  <line x1="627" x2="627" y1="200" y2="111.5" class="net_41,42,43,44" data-rtl-net="41,42,43,44" data-rtl-label="ce · 4 bits"/>
+  <line x1="627" x2="686" y1="111.5" y2="111.5" class="net_41,42,43,44" data-rtl-net="41,42,43,44" data-rtl-label="ce · 4 bits"/>
+  <line x1="592" x2="637" y1="220" y2="220" class="net_37,38,39,40" data-rtl-net="37,38,39,40" data-rtl-label="de · 4 bits"/>
+  <line x1="637" x2="637" y1="220" y2="171.5" class="net_37,38,39,40" data-rtl-net="37,38,39,40" data-rtl-label="de · 4 bits"/>
+  <line x1="637" x2="686" y1="171.5" y2="171.5" class="net_37,38,39,40" data-rtl-net="37,38,39,40" data-rtl-label="de · 4 bits"/>
+  <line x1="592" x2="647" y1="240" y2="240" class="net_45,46,47,48" data-rtl-net="45,46,47,48" data-rtl-label="um · 4 bits"/>
+  <line x1="647" x2="647" y1="240" y2="201.5" class="net_45,46,47,48" data-rtl-net="45,46,47,48" data-rtl-label="um · 4 bits"/>
+  <line x1="647" x2="686" y1="201.5" y2="201.5" class="net_45,46,47,48" data-rtl-net="45,46,47,48" data-rtl-label="um · 4 bits"/>
+  <line x1="592" x2="657" y1="260" y2="260" class="net_33,34,35,36" data-rtl-net="33,34,35,36" data-rtl-label="un · 4 bits"/>
+  <line x1="657" x2="657" y1="260" y2="231.5" class="net_33,34,35,36" data-rtl-net="33,34,35,36" data-rtl-label="un · 4 bits"/>
+  <line x1="657" x2="686" y1="231.5" y2="231.5" class="net_33,34,35,36" data-rtl-net="33,34,35,36" data-rtl-label="un · 4 bits"/>
+  <line x1="1431" x2="1454" y1="279.5" y2="279.5" class="net_52,53,54,55,56,57,58,59" data-rtl-net="52,53,54,55,56,57,58,59" data-rtl-label="px · 8 bits"/>
+  <line x1="1454" x2="1454" y1="279.5" y2="441.5" class="net_52,53,54,55,56,57,58,59" data-rtl-net="52,53,54,55,56,57,58,59" data-rtl-label="px · 8 bits"/>
+  <line x1="1454" x2="996" y1="441.5" y2="441.5" class="net_52,53,54,55,56,57,58,59" data-rtl-net="52,53,54,55,56,57,58,59" data-rtl-label="px · 8 bits"/>
+  <line x1="996" x2="996" y1="441.5" y2="408" class="net_52,53,54,55,56,57,58,59" data-rtl-net="52,53,54,55,56,57,58,59" data-rtl-label="px · 8 bits"/>
+  <line x1="996" x2="1050" y1="408" y2="408" class="net_52,53,54,55,56,57,58,59" data-rtl-net="52,53,54,55,56,57,58,59" data-rtl-label="px · 8 bits"/>
+  <line x1="523" x2="552" y1="210" y2="210" class="net_33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48" data-rtl-net="33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48" data-rtl-label="bcd · 16 bits"/>
+  <line x1="552" x2="552" y1="210" y2="279.5" class="net_33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48" data-rtl-net="33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48" data-rtl-label="bcd · 16 bits"/>
+  <circle cx="552" cy="210" r="2" style="fill:#000" class="net_33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48" data-rtl-net="33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48" data-rtl-label="bcd · 16 bits"/>
+  <line x1="552" x2="1282" y1="279.5" y2="279.5" class="net_33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48" data-rtl-net="33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48" data-rtl-label="bcd · 16 bits"/>
+  <line x1="523" x2="587" y1="210" y2="210" class="net_33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48" data-rtl-net="33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48" data-rtl-label="bcd · 16 bits"/>
+  <line x1="1199" x2="1228" y1="378" y2="378" class="net_49,50,51" data-rtl-net="49,50,51" data-rtl-label="pag · 3 bits"/>
+  <line x1="1228" x2="1228" y1="378" y2="339.5" class="net_49,50,51" data-rtl-net="49,50,51" data-rtl-label="pag · 3 bits"/>
+  <line x1="1228" x2="1282" y1="339.5" y2="339.5" class="net_49,50,51" data-rtl-net="49,50,51" data-rtl-label="pag · 3 bits"/>
+  <line x1="1199" x2="1238" y1="408" y2="408" class="net_60,61,62,63,64,65,66" data-rtl-net="60,61,62,63,64,65,66" data-rtl-label="x · 7 bits"/>
+  <line x1="1238" x2="1238" y1="408" y2="369.5" class="net_60,61,62,63,64,65,66" data-rtl-net="60,61,62,63,64,65,66" data-rtl-label="x · 7 bits"/>
+  <line x1="1238" x2="1282" y1="369.5" y2="369.5" class="net_60,61,62,63,64,65,66" data-rtl-net="60,61,62,63,64,65,66" data-rtl-label="x · 7 bits"/>
+  <line x1="1104.3333333333333" x2="1282" y1="161.5" y2="161.5" class="net_7,8,9,10,11,12,13,14" data-rtl-net="7,8,9,10,11,12,13,14" data-rtl-label="seg · 8 bits"/>
+  <line x1="835" x2="864" y1="111.5" y2="111.5" class="net_15,16,17,18" data-rtl-net="15,16,17,18" data-rtl-label="turno · 4 bits"/>
+  <line x1="864" x2="864" y1="111.5" y2="86.5" class="net_15,16,17,18" data-rtl-net="15,16,17,18" data-rtl-label="turno · 4 bits"/>
+  <circle cx="864" cy="111.5" r="2" style="fill:#000" class="net_15,16,17,18" data-rtl-net="15,16,17,18" data-rtl-label="turno · 4 bits"/>
+  <line x1="864" x2="1282" y1="86.5" y2="86.5" class="net_15,16,17,18" data-rtl-net="15,16,17,18" data-rtl-label="turno · 4 bits"/>
+  <line x1="835" x2="864" y1="111.5" y2="111.5" class="net_15,16,17,18" data-rtl-net="15,16,17,18" data-rtl-label="turno · 4 bits"/>
+  <line x1="864" x2="864" y1="111.5" y2="239" class="net_15,16,17,18" data-rtl-net="15,16,17,18" data-rtl-label="turno · 4 bits"/>
+  <line x1="864" x2="899.5" y1="239" y2="239" class="net_15,16,17,18" data-rtl-net="15,16,17,18" data-rtl-label="turno · 4 bits"/>
+  <line x1="899.5" x2="899.5" y1="239" y2="227" class="net_15,16,17,18" data-rtl-net="15,16,17,18" data-rtl-label="turno · 4 bits"/>
+  <line x1="904" x2="1098.3333333333333" y1="151.5" y2="151.5" class="net_7,8,9,10,11,12,13" data-rtl-net="7,8,9,10,11,12,13" data-rtl-label="numero[6:0] · 7 bits"/>
+  <line x1="986" x2="996" y1="209" y2="209" class="net_14" data-rtl-net="14" data-rtl-label="seg[7] · 1 bit"/>
+  <line x1="996" x2="996" y1="209" y2="171.5" class="net_14" data-rtl-net="14" data-rtl-label="seg[7] · 1 bit"/>
+  <line x1="996" x2="1098.3333333333333" y1="171.5" y2="171.5" class="net_14" data-rtl-net="14" data-rtl-label="seg[7] · 1 bit"/>
+  <line x1="835" x2="899" y1="141.5" y2="141.5" class="net_7,8,9,10,11,12,13,19" data-rtl-net="7,8,9,10,11,12,13,19" data-rtl-label="numero · 8 bits"/>
+  <g class="rtl-bus-mark" data-width="8">
+    <path d="M1266 165.5 L1274 157.5" fill="none" stroke="#424642"/>
+    <text x="1275" y="155.5" class="rtl-bus-width">8</text>
+    <title>8 bits</title>
+  </g>
+  <g class="rtl-bus-mark" data-width="4">
+    <path d="M1266 90.5 L1274 82.5" fill="none" stroke="#424642"/>
+    <text x="1275" y="80.5" class="rtl-bus-width">4</text>
+    <title>4 bits</title>
+  </g>
+  <g data-ui-only="" data-rtl-net="19" data-rtl-label="numero[7] · 1 bit" data-rtl-flow="u_display.seg → OR" class="rtl-net-hit" role="button" tabindex="0" aria-label="Seguir numero[7] · 1 bit. Ctrl+Enter: ver HDL">
+    <title>numero[7] · 1 bit · Ctrl/Cmd+clic: ver HDL</title>
+    <line x1="904" x2="921" y1="131.5" y2="131.5" stroke="transparent" stroke-width="10" stroke-opacity="0" vector-effect="non-scaling-stroke" pointer-events="stroke"/>
+    <line x1="921" x2="921" y1="131.5" y2="201.5" stroke="transparent" stroke-width="10" stroke-opacity="0" vector-effect="non-scaling-stroke" pointer-events="stroke"/>
+    <line x1="921" x2="959" y1="201.5" y2="201.5" stroke="transparent" stroke-width="10" stroke-opacity="0" vector-effect="non-scaling-stroke" pointer-events="stroke"/>
+  </g>
+  <g data-ui-only="" data-rtl-net="15" data-rtl-label="turno[0] · 1 bit" data-rtl-flow="u_display.dig → salida dig, OR" class="rtl-net-hit" role="button" tabindex="0" aria-label="Seguir turno[0] · 1 bit. Ctrl+Enter: ver HDL">
+    <title>turno[0] · 1 bit · Ctrl/Cmd+clic: ver HDL</title>
+    <line x1="904" x2="959" y1="216.5" y2="216.5" stroke="transparent" stroke-width="10" stroke-opacity="0" vector-effect="non-scaling-stroke" pointer-events="stroke"/>
+  </g>
+  <g data-ui-only="" data-rtl-net="2" data-rtl-label="clk · 1 bit" data-rtl-flow="entrada clk → u_adc.clk, u_bcd.clk, u_display.clk, u_oled.clk" class="rtl-net-hit" role="button" tabindex="0" aria-label="Seguir clk · 1 bit. Ctrl+Enter: ver HDL">
+    <title>clk · 1 bit · Ctrl/Cmd+clic: ver HDL</title>
+    <line x1="40" x2="52" y1="141.5" y2="141.5" stroke="transparent" stroke-width="10" stroke-opacity="0" vector-effect="non-scaling-stroke" pointer-events="stroke"/>
+    <line x1="52" x2="52" y1="141.5" y2="270" stroke="transparent" stroke-width="10" stroke-opacity="0" vector-effect="non-scaling-stroke" pointer-events="stroke"/>
+    <line x1="52" x2="106" y1="270" y2="270" stroke="transparent" stroke-width="10" stroke-opacity="0" vector-effect="non-scaling-stroke" pointer-events="stroke"/>
+    <line x1="40" x2="296" y1="141.5" y2="141.5" stroke="transparent" stroke-width="10" stroke-opacity="0" vector-effect="non-scaling-stroke" pointer-events="stroke"/>
+    <line x1="296" x2="296" y1="141.5" y2="210" stroke="transparent" stroke-width="10" stroke-opacity="0" vector-effect="non-scaling-stroke" pointer-events="stroke"/>
+    <line x1="296" x2="374" y1="210" y2="210" stroke="transparent" stroke-width="10" stroke-opacity="0" vector-effect="non-scaling-stroke" pointer-events="stroke"/>
+    <line x1="40" x2="686" y1="141.5" y2="141.5" stroke="transparent" stroke-width="10" stroke-opacity="0" vector-effect="non-scaling-stroke" pointer-events="stroke"/>
+    <line x1="40" x2="52" y1="141.5" y2="141.5" stroke="transparent" stroke-width="10" stroke-opacity="0" vector-effect="non-scaling-stroke" pointer-events="stroke"/>
+    <line x1="52" x2="52" y1="141.5" y2="378" stroke="transparent" stroke-width="10" stroke-opacity="0" vector-effect="non-scaling-stroke" pointer-events="stroke"/>
+    <line x1="52" x2="1050" y1="378" y2="378" stroke="transparent" stroke-width="10" stroke-opacity="0" vector-effect="non-scaling-stroke" pointer-events="stroke"/>
+  </g>
+  <g data-ui-only="" data-rtl-net="32" data-rtl-label="nuevo · 1 bit" data-rtl-flow="u_adc.nuevo → u_bcd.empezar" class="rtl-net-hit" role="button" tabindex="0" aria-label="Seguir nuevo · 1 bit. Ctrl+Enter: ver HDL">
+    <title>nuevo · 1 bit · Ctrl/Cmd+clic: ver HDL</title>
+    <line x1="255" x2="296" y1="300" y2="300" stroke="transparent" stroke-width="10" stroke-opacity="0" vector-effect="non-scaling-stroke" pointer-events="stroke"/>
+    <line x1="296" x2="296" y1="300" y2="240" stroke="transparent" stroke-width="10" stroke-opacity="0" vector-effect="non-scaling-stroke" pointer-events="stroke"/>
+    <line x1="296" x2="374" y1="240" y2="240" stroke="transparent" stroke-width="10" stroke-opacity="0" vector-effect="non-scaling-stroke" pointer-events="stroke"/>
+  </g>
+  <g data-ui-only="" data-rtl-net="20,21,22,23,24,25,26,27,28,29,30,31" data-rtl-label="mv · 12 bits" data-rtl-flow="u_adc.mv → u_bcd.num, u_pantalla.mv" class="rtl-net-hit" role="button" tabindex="0" aria-label="Seguir mv · 12 bits. Ctrl+Enter: ver HDL">
+    <title>mv · 12 bits · Ctrl/Cmd+clic: ver HDL</title>
+    <line x1="255" x2="374" y1="270" y2="270" stroke="transparent" stroke-width="10" stroke-opacity="0" vector-effect="non-scaling-stroke" pointer-events="stroke"/>
+    <line x1="255" x2="306" y1="270" y2="270" stroke="transparent" stroke-width="10" stroke-opacity="0" vector-effect="non-scaling-stroke" pointer-events="stroke"/>
+    <line x1="306" x2="306" y1="270" y2="309.5" stroke="transparent" stroke-width="10" stroke-opacity="0" vector-effect="non-scaling-stroke" pointer-events="stroke"/>
+    <line x1="306" x2="1282" y1="309.5" y2="309.5" stroke="transparent" stroke-width="10" stroke-opacity="0" vector-effect="non-scaling-stroke" pointer-events="stroke"/>
+  </g>
+  <g data-ui-only="" data-rtl-net="41,42,43,44" data-rtl-label="ce · 4 bits" data-rtl-flow="u_bcd.bcd → u_display.ce, u_pantalla.bcd" class="rtl-net-hit" role="button" tabindex="0" aria-label="Seguir ce · 4 bits. Ctrl+Enter: ver HDL">
+    <title>ce · 4 bits · Ctrl/Cmd+clic: ver HDL</title>
+    <line x1="592" x2="627" y1="200" y2="200" stroke="transparent" stroke-width="10" stroke-opacity="0" vector-effect="non-scaling-stroke" pointer-events="stroke"/>
+    <line x1="627" x2="627" y1="200" y2="111.5" stroke="transparent" stroke-width="10" stroke-opacity="0" vector-effect="non-scaling-stroke" pointer-events="stroke"/>
+    <line x1="627" x2="686" y1="111.5" y2="111.5" stroke="transparent" stroke-width="10" stroke-opacity="0" vector-effect="non-scaling-stroke" pointer-events="stroke"/>
+  </g>
+  <g data-ui-only="" data-rtl-net="37,38,39,40" data-rtl-label="de · 4 bits" data-rtl-flow="u_bcd.bcd → u_display.de, u_pantalla.bcd" class="rtl-net-hit" role="button" tabindex="0" aria-label="Seguir de · 4 bits. Ctrl+Enter: ver HDL">
+    <title>de · 4 bits · Ctrl/Cmd+clic: ver HDL</title>
+    <line x1="592" x2="637" y1="220" y2="220" stroke="transparent" stroke-width="10" stroke-opacity="0" vector-effect="non-scaling-stroke" pointer-events="stroke"/>
+    <line x1="637" x2="637" y1="220" y2="171.5" stroke="transparent" stroke-width="10" stroke-opacity="0" vector-effect="non-scaling-stroke" pointer-events="stroke"/>
+    <line x1="637" x2="686" y1="171.5" y2="171.5" stroke="transparent" stroke-width="10" stroke-opacity="0" vector-effect="non-scaling-stroke" pointer-events="stroke"/>
+  </g>
+  <g data-ui-only="" data-rtl-net="45,46,47,48" data-rtl-label="um · 4 bits" data-rtl-flow="u_bcd.bcd → u_display.um, u_pantalla.bcd" class="rtl-net-hit" role="button" tabindex="0" aria-label="Seguir um · 4 bits. Ctrl+Enter: ver HDL">
+    <title>um · 4 bits · Ctrl/Cmd+clic: ver HDL</title>
+    <line x1="592" x2="647" y1="240" y2="240" stroke="transparent" stroke-width="10" stroke-opacity="0" vector-effect="non-scaling-stroke" pointer-events="stroke"/>
+    <line x1="647" x2="647" y1="240" y2="201.5" stroke="transparent" stroke-width="10" stroke-opacity="0" vector-effect="non-scaling-stroke" pointer-events="stroke"/>
+    <line x1="647" x2="686" y1="201.5" y2="201.5" stroke="transparent" stroke-width="10" stroke-opacity="0" vector-effect="non-scaling-stroke" pointer-events="stroke"/>
+  </g>
+  <g data-ui-only="" data-rtl-net="33,34,35,36" data-rtl-label="un · 4 bits" data-rtl-flow="u_bcd.bcd → u_display.un, u_pantalla.bcd" class="rtl-net-hit" role="button" tabindex="0" aria-label="Seguir un · 4 bits. Ctrl+Enter: ver HDL">
+    <title>un · 4 bits · Ctrl/Cmd+clic: ver HDL</title>
+    <line x1="592" x2="657" y1="260" y2="260" stroke="transparent" stroke-width="10" stroke-opacity="0" vector-effect="non-scaling-stroke" pointer-events="stroke"/>
+    <line x1="657" x2="657" y1="260" y2="231.5" stroke="transparent" stroke-width="10" stroke-opacity="0" vector-effect="non-scaling-stroke" pointer-events="stroke"/>
+    <line x1="657" x2="686" y1="231.5" y2="231.5" stroke="transparent" stroke-width="10" stroke-opacity="0" vector-effect="non-scaling-stroke" pointer-events="stroke"/>
+  </g>
+  <g data-ui-only="" data-rtl-net="52,53,54,55,56,57,58,59" data-rtl-label="px · 8 bits" data-rtl-flow="u_pantalla.px → u_oled.px" class="rtl-net-hit" role="button" tabindex="0" aria-label="Seguir px · 8 bits. Ctrl+Enter: ver HDL">
+    <title>px · 8 bits · Ctrl/Cmd+clic: ver HDL</title>
+    <line x1="1431" x2="1454" y1="279.5" y2="279.5" stroke="transparent" stroke-width="10" stroke-opacity="0" vector-effect="non-scaling-stroke" pointer-events="stroke"/>
+    <line x1="1454" x2="1454" y1="279.5" y2="441.5" stroke="transparent" stroke-width="10" stroke-opacity="0" vector-effect="non-scaling-stroke" pointer-events="stroke"/>
+    <line x1="1454" x2="996" y1="441.5" y2="441.5" stroke="transparent" stroke-width="10" stroke-opacity="0" vector-effect="non-scaling-stroke" pointer-events="stroke"/>
+    <line x1="996" x2="996" y1="441.5" y2="408" stroke="transparent" stroke-width="10" stroke-opacity="0" vector-effect="non-scaling-stroke" pointer-events="stroke"/>
+    <line x1="996" x2="1050" y1="408" y2="408" stroke="transparent" stroke-width="10" stroke-opacity="0" vector-effect="non-scaling-stroke" pointer-events="stroke"/>
+  </g>
+  <g data-ui-only="" data-rtl-net="33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48" data-rtl-label="bcd · 16 bits" data-rtl-flow="u_bcd.bcd → u_display.ce, u_display.de, u_display.um, u_display.un y 1 más" class="rtl-net-hit" role="button" tabindex="0" aria-label="Seguir bcd · 16 bits. Ctrl+Enter: ver HDL">
+    <title>bcd · 16 bits · Ctrl/Cmd+clic: ver HDL</title>
+    <line x1="523" x2="552" y1="210" y2="210" stroke="transparent" stroke-width="10" stroke-opacity="0" vector-effect="non-scaling-stroke" pointer-events="stroke"/>
+    <line x1="552" x2="552" y1="210" y2="279.5" stroke="transparent" stroke-width="10" stroke-opacity="0" vector-effect="non-scaling-stroke" pointer-events="stroke"/>
+    <line x1="552" x2="1282" y1="279.5" y2="279.5" stroke="transparent" stroke-width="10" stroke-opacity="0" vector-effect="non-scaling-stroke" pointer-events="stroke"/>
+    <line x1="523" x2="587" y1="210" y2="210" stroke="transparent" stroke-width="10" stroke-opacity="0" vector-effect="non-scaling-stroke" pointer-events="stroke"/>
+  </g>
+  <g data-ui-only="" data-rtl-net="49,50,51" data-rtl-label="pag · 3 bits" data-rtl-flow="u_oled.pag → u_pantalla.pag" class="rtl-net-hit" role="button" tabindex="0" aria-label="Seguir pag · 3 bits. Ctrl+Enter: ver HDL">
+    <title>pag · 3 bits · Ctrl/Cmd+clic: ver HDL</title>
+    <line x1="1199" x2="1228" y1="378" y2="378" stroke="transparent" stroke-width="10" stroke-opacity="0" vector-effect="non-scaling-stroke" pointer-events="stroke"/>
+    <line x1="1228" x2="1228" y1="378" y2="339.5" stroke="transparent" stroke-width="10" stroke-opacity="0" vector-effect="non-scaling-stroke" pointer-events="stroke"/>
+    <line x1="1228" x2="1282" y1="339.5" y2="339.5" stroke="transparent" stroke-width="10" stroke-opacity="0" vector-effect="non-scaling-stroke" pointer-events="stroke"/>
+  </g>
+  <g data-ui-only="" data-rtl-net="60,61,62,63,64,65,66" data-rtl-label="x · 7 bits" data-rtl-flow="u_oled.x → u_pantalla.x" class="rtl-net-hit" role="button" tabindex="0" aria-label="Seguir x · 7 bits. Ctrl+Enter: ver HDL">
+    <title>x · 7 bits · Ctrl/Cmd+clic: ver HDL</title>
+    <line x1="1199" x2="1238" y1="408" y2="408" stroke="transparent" stroke-width="10" stroke-opacity="0" vector-effect="non-scaling-stroke" pointer-events="stroke"/>
+    <line x1="1238" x2="1238" y1="408" y2="369.5" stroke="transparent" stroke-width="10" stroke-opacity="0" vector-effect="non-scaling-stroke" pointer-events="stroke"/>
+    <line x1="1238" x2="1282" y1="369.5" y2="369.5" stroke="transparent" stroke-width="10" stroke-opacity="0" vector-effect="non-scaling-stroke" pointer-events="stroke"/>
+  </g>
+  <g data-ui-only="" data-rtl-net="7,8,9,10,11,12,13,14" data-rtl-label="seg · 8 bits" data-rtl-flow="OR, u_display.seg → salida seg" class="rtl-net-hit" role="button" tabindex="0" aria-label="Seguir seg · 8 bits. Ctrl+Enter: ver HDL">
+    <title>seg · 8 bits · Ctrl/Cmd+clic: ver HDL</title>
+    <line x1="1104.3333333333333" x2="1282" y1="161.5" y2="161.5" stroke="transparent" stroke-width="10" stroke-opacity="0" vector-effect="non-scaling-stroke" pointer-events="stroke"/>
+  </g>
+  <g data-ui-only="" data-rtl-net="15,16,17,18" data-rtl-label="turno · 4 bits" data-rtl-flow="u_display.dig → salida dig, OR" class="rtl-net-hit" role="button" tabindex="0" aria-label="Seguir turno · 4 bits. Ctrl+Enter: ver HDL">
+    <title>turno · 4 bits · Ctrl/Cmd+clic: ver HDL</title>
+    <line x1="835" x2="864" y1="111.5" y2="111.5" stroke="transparent" stroke-width="10" stroke-opacity="0" vector-effect="non-scaling-stroke" pointer-events="stroke"/>
+    <line x1="864" x2="864" y1="111.5" y2="86.5" stroke="transparent" stroke-width="10" stroke-opacity="0" vector-effect="non-scaling-stroke" pointer-events="stroke"/>
+    <line x1="864" x2="1282" y1="86.5" y2="86.5" stroke="transparent" stroke-width="10" stroke-opacity="0" vector-effect="non-scaling-stroke" pointer-events="stroke"/>
+    <line x1="835" x2="864" y1="111.5" y2="111.5" stroke="transparent" stroke-width="10" stroke-opacity="0" vector-effect="non-scaling-stroke" pointer-events="stroke"/>
+    <line x1="864" x2="864" y1="111.5" y2="239" stroke="transparent" stroke-width="10" stroke-opacity="0" vector-effect="non-scaling-stroke" pointer-events="stroke"/>
+    <line x1="864" x2="899.5" y1="239" y2="239" stroke="transparent" stroke-width="10" stroke-opacity="0" vector-effect="non-scaling-stroke" pointer-events="stroke"/>
+    <line x1="899.5" x2="899.5" y1="239" y2="227" stroke="transparent" stroke-width="10" stroke-opacity="0" vector-effect="non-scaling-stroke" pointer-events="stroke"/>
+  </g>
+  <g data-ui-only="" data-rtl-net="7,8,9,10,11,12,13" data-rtl-label="numero[6:0] · 7 bits" data-rtl-flow="u_display.seg → salida seg" class="rtl-net-hit" role="button" tabindex="0" aria-label="Seguir numero[6:0] · 7 bits. Ctrl+Enter: ver HDL">
+    <title>numero[6:0] · 7 bits · Ctrl/Cmd+clic: ver HDL</title>
+    <line x1="904" x2="1098.3333333333333" y1="151.5" y2="151.5" stroke="transparent" stroke-width="10" stroke-opacity="0" vector-effect="non-scaling-stroke" pointer-events="stroke"/>
+  </g>
+  <g data-ui-only="" data-rtl-net="14" data-rtl-label="seg[7] · 1 bit" data-rtl-flow="OR → salida seg" class="rtl-net-hit" role="button" tabindex="0" aria-label="Seguir seg[7] · 1 bit. Ctrl+Enter: ver HDL">
+    <title>seg[7] · 1 bit · Ctrl/Cmd+clic: ver HDL</title>
+    <line x1="986" x2="996" y1="209" y2="209" stroke="transparent" stroke-width="10" stroke-opacity="0" vector-effect="non-scaling-stroke" pointer-events="stroke"/>
+    <line x1="996" x2="996" y1="209" y2="171.5" stroke="transparent" stroke-width="10" stroke-opacity="0" vector-effect="non-scaling-stroke" pointer-events="stroke"/>
+    <line x1="996" x2="1098.3333333333333" y1="171.5" y2="171.5" stroke="transparent" stroke-width="10" stroke-opacity="0" vector-effect="non-scaling-stroke" pointer-events="stroke"/>
+  </g>
+  <g data-ui-only="" data-rtl-net="7,8,9,10,11,12,13,19" data-rtl-label="numero · 8 bits" data-rtl-flow="u_display.seg → salida seg, OR" class="rtl-net-hit" role="button" tabindex="0" aria-label="Seguir numero · 8 bits. Ctrl+Enter: ver HDL">
+    <title>numero · 8 bits · Ctrl/Cmd+clic: ver HDL</title>
+    <line x1="835" x2="899" y1="141.5" y2="141.5" stroke="transparent" stroke-width="10" stroke-opacity="0" vector-effect="non-scaling-stroke" pointer-events="stroke"/>
+  </g>
+</svg>

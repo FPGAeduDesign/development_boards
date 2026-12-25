@@ -2,6 +2,8 @@
 
 [English](README.md)
 
+![Vista previa](docs/preview.png)
+
 Lo que escribes en el monitor serie llega a la placa: cada **número** aparece en el display y empuja a los anteriores (teclea `2026` y lo verás). La placa te devuelve cada tecla. Enseña a **recibir** serie: detectar el bit de inicio y leer cada bit por la mitad.
 
 ## Bloques
@@ -47,3 +49,9 @@ En la V1.0, LD5 y LD6 comparten línea con la UART: es normal verlos encendidos 
 ## Prueba tú
 
 Haz que la tecla `c` ponga el display en cero.
+
+## Diagrama estructural
+
+Generado con la vista RTL de la extensión FPGAeduDesign HDL Workbench.
+
+[![Diagrama estructural](docs/estructura.png)](docs/estructura.svg)

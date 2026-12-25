@@ -2,6 +2,8 @@
 
 [Español](README.es.md)
 
+![Preview (in Spanish)](docs/preview.png)
+
 SW1 adds 1, SW2 subtracts 1 and both at once clear the counter to 0000. It teaches **debouncing**: a mechanical button changes many times when pressed, and without a filter it would count several.
 
 ## Blocks
@@ -38,3 +40,9 @@ SW1 adds 1, SW2 subtracts 1 and both at once clear the counter to 0000. It teach
 2. Press **Build and Program** (loads SRAM).
 
 On V1.0, SW1 and SW2 share lines with LD3 and LD4: seeing them light up is expected.
+
+## Structural diagram
+
+Generated with the RTL view of the FPGAeduDesign HDL Workbench extension.
+
+[![Structural diagram](docs/estructura.png)](docs/estructura.svg)

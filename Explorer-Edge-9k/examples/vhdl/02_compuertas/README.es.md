@@ -2,6 +2,8 @@
 
 [English](README.md)
 
+![Vista previa](docs/preview.png)
+
 Con dos interruptores ves a la vez ocho compuertas: cada LED muestra el resultado de una.
 
 ## Pines
@@ -35,3 +37,9 @@ Con dos interruptores ves a la vez ocho compuertas: cada LED muestra el resultad
 3. Prueba las cuatro combinaciones de DIP 1 y DIP 2 y compara con la tabla.
 
 **Importante (V1.0):** no presiones SW1 ni SW2 con este diseño; comparten línea con LD3 y LD4.
+
+## Diagrama estructural
+
+Generado con la vista RTL de la extensión FPGAeduDesign HDL Workbench.
+
+[![Diagrama estructural](docs/estructura.png)](docs/estructura.svg)

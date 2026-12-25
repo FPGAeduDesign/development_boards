@@ -1,0 +1,46 @@
+\documentclass[border=10mm,varwidth=17cm]{standalone}
+\input{../../../previews/minimalista.tex}
+\begin{document}
+\begin{minipage}{16cm}
+\cabecera{13}{Flash SPI}
+\begin{lamina}
+\begin{tikzpicture}[font=\small]
+\node {\begin{tikztimingtable}[timing/xunit=4mm,timing/yunit=5mm]
+ CS & H 18L H\\
+ CLK & L 16{0.5L0.5H} 3L\\
+ MOSI & L 2D{orden 9F} 6L 11L\\
+ MISO & 9Z 8D{respuesta} 3Z\\
+\end{tikztimingtable}};
+\end{tikzpicture}
+\leyenda{SPI: se envía la orden y la memoria contesta (esquema simplificado).}
+\end{lamina}
+\begin{lamina}
+\small\begin{tabular}{ccl}\toprule DIP 1 & DIP 2 & El display muestra\\\midrule OFF & OFF & fabricante y tipo del chip\\ OFF & ON & capacidad\\ ON & OFF & bytes 0 y 1\\ ON & ON & bytes 2 y 3\\\bottomrule\end{tabular}
+\leyenda{Qué elegir con los interruptores. Solo lee la memoria.}
+\end{lamina}
+\begin{lamina}
+\begin{tikzpicture}[font=\small]
+\node[paso, minimum width=28mm] (b0) at (0.0,0.0) {lector};
+\node[paso, minimum width=28mm] (b1) at (3.8,0.0) {spi};
+\draw[->] (b0)--(b1);
+\node[paso, minimum width=28mm] (b2) at (7.6,0.0) {Flash};
+\draw[->] (b1)--(b2);
+\node[paso, minimum width=28mm] (b3) at (11.4,0.0) {display};
+\draw[->] (b2)--(b3);
+\end{tikzpicture}
+\leyenda{Diagrama de bloques.}
+\end{lamina}
+\begin{lamina}
+\small \begin{tabular}[t]{ll}\toprule Señal & Pin\\\midrule
+\texttt{clk} & 52\\
+\texttt{seg[0..7]} & 84, 82, 80, 77, 76, 83, 81, 79\\
+\texttt{dig[0..3]} & 85, 86, 3, 4\\
+\texttt{sw[0..1]} & 11, 13\\\bottomrule\end{tabular}\qquad \begin{tabular}[t]{ll}\toprule Señal & Pin\\\midrule
+\texttt{flash\_clk} & 59\\
+\texttt{flash\_cs} & 60\\
+\texttt{flash\_mosi} & 61\\
+\texttt{flash\_miso} & 62\\\bottomrule\end{tabular}
+\leyenda{Pines del diseño (\texttt{pins.cst}).}
+\end{lamina}
+\end{minipage}
+\end{document}

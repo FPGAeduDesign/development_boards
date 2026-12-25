@@ -1,0 +1,42 @@
+\documentclass[border=10mm,varwidth=17cm]{standalone}
+\input{../../../previews/minimalista.tex}
+\begin{document}
+\begin{minipage}{16cm}
+\cabecera{16}{Prueba de la PSRAM}
+\begin{lamina}
+\begin{tikzpicture}[font=\small]
+\node[paso](a){escribir un patrón\\en los 8 MB}; \node[paso,right=14mm of a](b){leer de vuelta}; \node[paso,right=14mm of b](c){comparar y\\contar errores};
+\draw[->](a)--(b);\draw[->](b)--(c);\draw[->](c.south)--++(0,-0.6)-|(a.south);
+\end{tikzpicture}
+\leyenda{La prueba se repite sin parar.}
+\end{lamina}
+\begin{lamina}
+\begin{tikzpicture}[font=\small]
+\cuatro{0}{0}{0}{0}{1}{2}\node at (0.9,-1) {pasadas (hexadecimal)};
+ \fill[rojo] (4,0) circle (6pt); \node at (4,-1) {LD1: cambia}; \fill[black!10] (8,0) circle (6pt); \node at (8,-1) {LD8: apagado $=$ sin errores};
+\end{tikzpicture}
+\leyenda{Qué debes ver. DIP 1 inventa errores a propósito.}
+\end{lamina}
+\begin{lamina}
+\begin{tikzpicture}[font=\small]
+\node[paso, minimum width=28mm] (b0) at (0.0,0.0) {probador};
+\node[paso, minimum width=28mm] (b1) at (3.8,0.0) {psram\\(controlador)};
+\draw[->] (b0)--(b1);
+\node[paso, minimum width=28mm] (b2) at (7.6,0.0) {PSRAM 8 MB};
+\draw[->] (b1)--(b2);
+\node[paso, minimum width=28mm] (b3) at (11.4,0.0) {display y LEDs};
+\draw[->] (b2)--(b3);
+\end{tikzpicture}
+\leyenda{Diagrama de bloques.}
+\end{lamina}
+\begin{lamina}
+\small \begin{tabular}[t]{ll}\toprule Señal & Pin\\\midrule
+\texttt{clk} & 52\\
+\texttt{seg[0..7]} & 84, 82, 80, 77, 76, 83, 81, 79\\
+\texttt{dig[0..3]} & 85, 86, 3, 4\\\bottomrule\end{tabular}\qquad \begin{tabular}[t]{ll}\toprule Señal & Pin\\\midrule
+\texttt{sw} & 11\\
+\texttt{led[0..1]} & 47, 55\\\bottomrule\end{tabular}
+\leyenda{Pines del diseño (\texttt{pins.cst}).}
+\end{lamina}
+\end{minipage}
+\end{document}

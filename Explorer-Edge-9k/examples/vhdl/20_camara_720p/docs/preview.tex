@@ -1,0 +1,49 @@
+\documentclass[border=10mm,varwidth=17cm]{standalone}
+\input{../../../previews/minimalista.tex}
+\begin{document}
+\begin{minipage}{16cm}
+\cabecera{20}{Cámara a 720p}
+\begin{lamina}
+\begin{tikzpicture}[font=\small]
+\monitor{0}{0}{8}{4.5}\fill[blue!12] (1,0) rectangle (7,4.5); \begin{scope}[shift={(4,2.2)}]\mano\end{scope}
+\draw[{Stealth}-{Stealth},white] (1,4.15)--node[below,font=\scriptsize,text=white]{}(7,4.15); \node[font=\scriptsize] at (4,4.0) {960 $\times$ 720};
+\node[text=white,font=\scriptsize,rotate=90] at (0.5,2.25) {franja negra}; \node[text=white,font=\scriptsize,rotate=90] at (7.5,2.25) {franja negra};
+\end{tikzpicture}
+\leyenda{1280$\times$720 a 60 Hz: la imagen de 320$\times$240 se amplía $\times3$.}
+\end{lamina}
+\begin{lamina}
+\begin{tikzpicture}[font=\small]
+\fill[ac!20] (0,0) rectangle (10,0.7); \node at (5,0.35) {una línea de la cámara: 1190 ciclos de 27 MHz};
+ \foreach \x in {0,5} {\fill[verde!20] (\x,-1) rectangle (\x+5,-0.3); \draw (\x,-1) rectangle (\x+5,-0.3); \node at (\x+2.5,-0.65) {línea HDMI: 1666 píxeles};} \draw (0,0) rectangle (10,0.7);
+\end{tikzpicture}
+\leyenda{Los dos relojes van acompasados para que el ruido no forme franjas.}
+\end{lamina}
+\begin{lamina}
+\begin{tikzpicture}[font=\small]
+\node[paso, minimum width=28mm] (b0) at (0.0,0.0) {muestreo};
+\node[paso, minimum width=28mm] (b1) at (3.8,0.0) {captura};
+\draw[->] (b0)--(b1);
+\node[paso, minimum width=28mm] (b2) at (7.6,0.0) {3 cuadros\\PSRAM};
+\draw[->] (b1)--(b2);
+\node[paso, minimum width=28mm] (b3) at (11.4,0.0) {escala $\times3$\\HDMI};
+\draw[->] (b2)--(b3);
+\end{tikzpicture}
+\leyenda{Diagrama de bloques.}
+\end{lamina}
+\begin{lamina}
+\small \begin{tabular}[t]{ll}\toprule Señal & Pin\\\midrule
+\texttt{clk} & 52\\
+\texttt{tmds\_clk\_p} & 69\\
+\texttt{tmds\_data\_p[0..2]} & 71, 73, 75\\
+\texttt{sw} & 11\\
+\texttt{cam\_xclk} & 33\\
+\texttt{cam\_pclk} & 30\\\bottomrule\end{tabular}\qquad \begin{tabular}[t]{ll}\toprule Señal & Pin\\\midrule
+\texttt{cam\_vsync} & 36\\
+\texttt{cam\_href} & 35\\
+\texttt{cam\_scl} & 37\\
+\texttt{cam\_sda} & 38\\
+\texttt{cam\_data[0..7]} & 28, 26, 25, 27, 29, 31, 32, 34\\\bottomrule\end{tabular}
+\leyenda{Pines del diseño (\texttt{pins.cst}).}
+\end{lamina}
+\end{minipage}
+\end{document}

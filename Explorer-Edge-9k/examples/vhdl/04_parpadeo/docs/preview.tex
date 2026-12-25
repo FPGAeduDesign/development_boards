@@ -1,0 +1,41 @@
+\documentclass[border=10mm,varwidth=17cm]{standalone}
+\input{../../../previews/minimalista.tex}
+\begin{document}
+\begin{minipage}{16cm}
+\cabecera{04}{Parpadeo de un LED}
+\begin{lamina}
+\begin{tikzpicture}[font=\small]
+\node at (0,0) {\begin{tikztimingtable}[timing/xunit=7mm,timing/yunit=6mm]
+ LD1 & 2H 2L 2H 2L 2H 2L\\
+\end{tikztimingtable}};
+\draw[{Stealth}-{Stealth}] (-3.4,-0.7)--node[below,font=\scriptsize]{0,5 s} (-2,-0.7);
+\end{tikzpicture}
+\leyenda{Medio segundo encendido y medio apagado.}
+\end{lamina}
+\begin{lamina}
+\begin{tikzpicture}[font=\small]
+\node[paso](a){reloj\\27 MHz}; \node[paso,right=12mm of a](b){contar\\13\,500\,000 ciclos}; \node[paso,right=12mm of b](c){cambiar\\el LED};
+ \draw[->](a)--(b);\draw[->](b)--(c); \draw[->] (c.south)--++(0,-0.5)-|(b.south);
+\end{tikzpicture}
+\leyenda{Para ver un cambio hay que contar millones de ciclos.}
+\end{lamina}
+\begin{lamina}
+\begin{tikzpicture}[font=\small]
+\node[paso, minimum width=28mm] (b0) at (0.0,0.0) {clk};
+\node[paso, minimum width=28mm] (b1) at (3.8,0.0) {divisor};
+\draw[->] (b0)--(b1);
+\node[paso, minimum width=28mm] (b2) at (7.6,0.0) {biestable};
+\draw[->] (b1)--(b2);
+\node[paso, minimum width=28mm] (b3) at (11.4,0.0) {LD1};
+\draw[->] (b2)--(b3);
+\end{tikzpicture}
+\leyenda{Diagrama de bloques.}
+\end{lamina}
+\begin{lamina}
+\small \begin{tabular}[t]{ll}\toprule Señal & Pin\\\midrule
+\texttt{clk} & 52\\
+\texttt{led} & 47\\\bottomrule\end{tabular}
+\leyenda{Pines del diseño (\texttt{pins.cst}).}
+\end{lamina}
+\end{minipage}
+\end{document}

@@ -2,6 +2,8 @@
 
 [English](README.md)
 
+![Vista previa](docs/preview.png)
+
 SW1 suma 1, SW2 resta 1 y los dos a la vez ponen el contador en 0000. Enseña **antirrebote**: un pulsador mecánico cambia muchas veces al presionarlo, y sin filtro contaría varias.
 
 ## Bloques
@@ -38,3 +40,9 @@ SW1 suma 1, SW2 resta 1 y los dos a la vez ponen el contador en 0000. Enseña **
 2. Pulsa **Build and Program** (carga en SRAM).
 
 En la V1.0, SW1 y SW2 comparten línea con LD3 y LD4: es normal que se enciendan.
+
+## Diagrama estructural
+
+Generado con la vista RTL de la extensión FPGAeduDesign HDL Workbench.
+
+[![Diagrama estructural](docs/estructura.png)](docs/estructura.svg)

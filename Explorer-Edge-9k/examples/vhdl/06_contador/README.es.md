@@ -2,6 +2,8 @@
 
 [English](README.md)
 
+![Vista previa](docs/preview.png)
+
 El display cuenta de 0000 a 9999, 33 números por segundo. Con el DIP 4 en ON cuenta hacia atrás y SW1 lo pone en cero. Enseña **contadores BCD** encadenados y **multiplexado**: solo un dígito está encendido a la vez, pero cambian tan rápido que se ven los cuatro.
 
 ## Bloques
@@ -43,3 +45,9 @@ En la V1.0, SW1 comparte línea con LD3: es normal que LD3 se encienda al presio
 ## ¿Por qué no usar `/ 10` y `mod 10`?
 
 Dividir en hardware ocupa miles de LUTs y el diseño no cabe en este FPGA. Contar directamente en decimal usa muy pocas.
+
+## Diagrama estructural
+
+Generado con la vista RTL de la extensión FPGAeduDesign HDL Workbench.
+
+[![Diagrama estructural](docs/estructura.png)](docs/estructura.svg)

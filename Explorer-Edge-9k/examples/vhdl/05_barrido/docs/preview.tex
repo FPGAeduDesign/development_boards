@@ -1,0 +1,35 @@
+\documentclass[border=10mm,varwidth=17cm]{standalone}
+\input{../../../previews/minimalista.tex}
+\begin{document}
+\begin{minipage}{16cm}
+\cabecera{05}{Barrido de 8 LEDs}
+\begin{lamina}
+\begin{tikzpicture}[font=\small]
+\foreach \b/\i in {{1,0,0,0,0,0,0,0}/0,{1,1,0,0,0,0,0,0}/1,{1,1,1,0,0,0,0,0}/2,{1,1,1,1,1,1,1,1}/4,{0,0,0,0,0,0,0,0}/5,{0,0,0,0,0,0,0,1}/6,{0,0,0,0,0,0,1,1}/7} {
+  \pgfmathsetmacro\fila{-0.5*\i}\ledsb{0}{\fila}{\b}}
+\foreach \y in {-1.5,-4} \foreach \x in {0.45,2.025,3.6} \node at (\x,\y) {$\vdots$};
+\foreach \t [count=\i from 0] in {1,2,3,4,5,6,7,8} \node[font=\tiny] at (0.45*\i,0.45) {LD\t};
+\draw[->] (3.9,0)--node[right,font=\scriptsize]{90 ms por paso} (3.9,-4);
+\end{tikzpicture}
+\leyenda{Se llena de LD1 a LD8, se apaga y vuelve en sentido contrario.}
+\end{lamina}
+\begin{lamina}
+\begin{tikzpicture}[font=\small]
+\node[paso, minimum width=28mm] (b0) at (0.0,0.0) {clk};
+\node[paso, minimum width=28mm] (b1) at (3.8,0.0) {divisor (90 ms)};
+\draw[->] (b0)--(b1);
+\node[paso, minimum width=28mm] (b2) at (7.6,0.0) {registro de\\desplazamiento};
+\draw[->] (b1)--(b2);
+\node[paso, minimum width=28mm] (b3) at (11.4,0.0) {LD1..LD8};
+\draw[->] (b2)--(b3);
+\end{tikzpicture}
+\leyenda{Diagrama de bloques.}
+\end{lamina}
+\begin{lamina}
+\small \begin{tabular}[t]{ll}\toprule Señal & Pin\\\midrule
+\texttt{clk} & 52\\
+\texttt{led[0..7]} & 47, 53, 49, 48, 50, 51, 54, 55\\\bottomrule\end{tabular}
+\leyenda{Pines del diseño (\texttt{pins.cst}).}
+\end{lamina}
+\end{minipage}
+\end{document}

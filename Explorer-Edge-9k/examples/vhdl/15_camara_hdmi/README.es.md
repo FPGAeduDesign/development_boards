@@ -2,6 +2,8 @@
 
 [English](README.md)
 
+![Vista previa](docs/preview.png)
+
 Muestra en el monitor lo que ve la cámara. La cámara entrega 320×240 a 34 cuadros por segundo; la FPGA guarda 1 de cada 2 píxeles (**160×120 a color**) y lo amplía a 640×480, por eso se ve pixelado. Enseña a configurar un sensor, usar memoria de bloques y unir **dos relojes** distintos.
 
 ## Qué necesitas
@@ -50,3 +52,17 @@ Se evita con **dos o tres memorias de cuadro** (una se escribe mientras otra se 
 3. Si los colores se ven muy raros, sube **DIP 1**.
 
 Los registros de la cámara vienen del ejemplo `camera_hdmi` de Sipeed (TangNano-4K-example).
+
+## Diagrama estructural
+
+Generado con la vista RTL de la extensión FPGAeduDesign HDL Workbench.
+
+[![Diagrama estructural](docs/estructura.png)](docs/estructura.svg)
+
+## Máquinas de estados
+
+Exportadas con la vista FSM de la extensión. El estado inicial tiene el borde grueso; las condiciones largas aparecen abreviadas y completas en la tabla de la vista.
+
+`ov2640.vhd` · `estado`
+
+[![Máquina de estados ov2640.estado](docs/fsm_ov2640_estado.png)](docs/fsm_ov2640_estado.svg)

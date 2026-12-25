@@ -1,0 +1,64 @@
+\documentclass[border=10mm]{standalone}
+\input{../../../previews/minimalista.tex}
+\begin{document}
+\begin{tikzpicture}[font=\small]
+\useasboundingbox (-0.2,-15.6) rectangle (16,1.2);
+\encabezado{07}{Contador manual}{16}
+
+% 1. lo que se ve
+\foreach \x/\t in {1.0/inicio, 5.0/SW1, 9.0/SW1, 13.0/SW2} \node[font=\footnotesize] at (\x+0.93,-0.25) {\t};
+\cuatro{1.0}{-1.15}{0}{0}{0}{0}
+\cuatro{5.0}{-1.15}{0}{0}{0}{1}
+\cuatro{9.0}{-1.15}{0}{0}{0}{2}
+\cuatro{13.0}{-1.15}{0}{0}{0}{1}
+\foreach \x/\t in {3.6/$+1$, 7.6/$+1$, 11.6/$-1$} \draw[->] (\x,-1.15) -- node[above,font=\scriptsize]{\t} (\x+0.7,-1.15);
+\figura{8}{-2.15}{1. Cada pulsación cambia el número; SW1 y SW2 a la vez lo ponen en \texttt{0000}.}
+
+% 2. los ocho segmentos
+\begin{scope}[shift={(1.3,-6.0)}]
+  \foreach \n/\a/\b in {a/{0.15,2.6}/{1.45,2.6}, b/{1.6,2.45}/{1.6,1.45}, c/{1.6,1.15}/{1.6,0.15}, d/{0.15,0}/{1.45,0},
+                        e/{0,1.15}/{0,0.15}, f/{0,2.45}/{0,1.45}, g/{0.15,1.3}/{1.45,1.3}}
+    \draw[rojo!85, line width=5pt, line cap=round] (\a) -- (\b);
+  \fill[rojo!85] (2.05,0) circle (3.2pt);
+  \foreach \p/\t in {{0.8,2.95}/a, {1.95,1.95}/b, {1.95,0.65}/c, {0.8,-0.35}/d, {-0.35,0.65}/e, {-0.35,1.95}/f, {0.8,1.65}/g, {2.05,0.35}/dp}
+    \node[font=\itshape] at (\p) {\t};
+\end{scope}
+\node[anchor=north] at (6.0,-3.0) {\begin{tabular}{lcc}\toprule Segmento & Señal & Pin\\\midrule
+  a & \texttt{seg[0]} & 84\\ b & \texttt{seg[1]} & 82\\ c & \texttt{seg[2]} & 80\\ d & \texttt{seg[3]} & 77\\
+  e & \texttt{seg[4]} & 76\\ f & \texttt{seg[5]} & 83\\ g & \texttt{seg[6]} & 81\\ dp & \texttt{seg[7]} & 79\\\bottomrule\end{tabular}};
+% turnos
+\begin{scope}\ctikzset{seven seg/width=0.26, seven seg/thickness=1.8pt}
+\foreach \i/\a/\b/\c/\d/\p in {0/0/{}/{}/{}/85, 1/{}/0/{}/{}/86, 2/{}/{}/4/{}/3, 3/{}/{}/{}/2/4} {
+  \node[anchor=east,font=\footnotesize] at (10.2,-3.35-1.0*\i) {DIG\the\numexpr\i+1\relax\ (pin \p)};
+  \foreach \v [count=\k from 0] in {\a,\b,\c,\d} {
+    \ifx\v\empty \node[bare7seg, circuitikz/seven seg/bits=0000000, circuitikz/seven seg/dot=none, circuitikz/seven seg/box=off] at (10.9+0.62*\k,-3.35-1.0*\i) {};
+    \else \node[bare7seg, circuitikz/seven seg/value=\v, circuitikz/seven seg/dot=none, circuitikz/seven seg/box=off] at (10.9+0.62*\k,-3.35-1.0*\i) {};\fi}}
+\end{scope}
+\draw[->] (13.45,-3.0) -- node[right,font=\scriptsize]{tiempo} (13.45,-6.6);
+\figura{3.4}{-7.45}{2. Los 8 segmentos, comunes a los 4 dígitos.}
+\figura{12.3}{-7.45}{3. Se encienden por turnos y el ojo ve \texttt{0042}.}
+
+% 3. entrada y antirrebote
+\begin{scope}[shift={(1.6,-9.3)}]
+  \ctikzset{bipoles/length=1cm}
+  \draw (0,0.6) node[vcc]{3V3} to[push button,l_=SW1] (0,-0.9) coordinate(n) to[R,l_=$10\,$k$\Omega$] (0,-2.6) node[ground]{};
+  \draw (n) to[short,*-o] (2.4,-0.9) node[right]{pin 49};
+  \draw (1.4,-0.9) to[C,*-,l=$100\,$nF] (1.4,-2.6) node[ground]{};
+\end{scope}
+\figura{2.8}{-12.7}{4. Entrada del pulsador.}
+\node[anchor=north west] at (7.2,-8.7) {\begin{tikztimingtable}[timing/xunit=4.2mm,timing/yunit=5mm]
+  pulsador & 2L HLHL 6H LH 3L\\
+  filtrado & 8L 6H 3L\\
+  pulso    & 8L 0.5H 8.5L\\
+\end{tikztimingtable}};
+\figura{11.6}{-12.1}{5. El antirrebote deja un solo pulso.}
+
+% 4. bloques
+\node[b] (a) at (1.6,-14.1) {SW1, SW2};
+\node[b,right=12mm of a] (c) {antirrebote};
+\node[b,right=12mm of c] (d) {BCD $\times4$};
+\node[b,right=12mm of d] (e) {display};
+\draw[->] (a) -- (c); \draw[->] (c) -- (d); \draw[->] (d) -- (e);
+\figura{8}{-15.2}{6. Diagrama de bloques.}
+\end{tikzpicture}
+\end{document}

@@ -1,0 +1,52 @@
+\documentclass[border=10mm,varwidth=17cm]{standalone}
+\input{../../../previews/minimalista.tex}
+\begin{document}
+\begin{minipage}{16cm}
+\cabecera{19}{Tarjeta microSD}
+\begin{lamina}
+\begin{tikzpicture}[font=\small]
+\foreach \t [count=\i from 0] in {CMD0,CMD8,ACMD41,CMD58,CMD17} \node[paso,minimum width=18mm] (p\i) at (2.5*\i,0) {\texttt{\t}};
+\foreach \a/\b in {0/1,1/2,2/3,3/4} \draw[->] (p\a)--(p\b);
+\foreach \t [count=\i from 0] in {reiniciar,¿versión?,arrancar,tipo,leer sector 0} \node[font=\scriptsize] at (2.5*\i,-0.75) {\t};
+\end{tikzpicture}
+\leyenda{Las órdenes SPI para iniciar la tarjeta y leerla. Solo lee.}
+\end{lamina}
+\begin{lamina}
+\begin{tikzpicture}[font=\small]
+\node[draw, fill=black!88, text=green!70, font=\ttfamily\small, align=left, inner sep=8pt, rounded corners=3pt]
+ {.. .. .. .. .. .. .. .. .. .. .. .. .. .. .. ..\\.. .. .. .. .. .. .. .. .. .. .. .. .. .. 55 AA};
+\end{tikzpicture}
+\leyenda{Por UART sale el sector completo, 16 bytes por línea; termina en \texttt{55 AA}.}
+\end{lamina}
+\begin{lamina}
+\small\begin{tabular}{ccl}\toprule DIP 1 & DIP 2 & El display muestra\\\midrule OFF & OFF & tipo de tarjeta\\ ON & OFF & bytes 510 y 511 (\texttt{55AA})\\ OFF & ON & bytes 0 y 1\\ ON & ON & bytes 2 y 3\\\bottomrule\end{tabular}
+\leyenda{SW1 vuelve a leer la tarjeta.}
+\end{lamina}
+\begin{lamina}
+\begin{tikzpicture}[font=\small]
+\node[paso, minimum width=28mm] (b0) at (0.0,0.0) {sd + spi};
+\node[paso, minimum width=28mm] (b1) at (3.8,0.0) {volcado};
+\draw[->] (b0)--(b1);
+\node[paso, minimum width=28mm] (b2) at (7.6,0.0) {transmisor};
+\draw[->] (b1)--(b2);
+\node[paso, minimum width=28mm] (b3) at (11.4,0.0) {PC y display};
+\draw[->] (b2)--(b3);
+\end{tikzpicture}
+\leyenda{Diagrama de bloques.}
+\end{lamina}
+\begin{lamina}
+\small \begin{tabular}[t]{ll}\toprule Señal & Pin\\\midrule
+\texttt{clk} & 52\\
+\texttt{seg[0..7]} & 84, 82, 80, 77, 76, 83, 81, 79\\
+\texttt{dig[0..3]} & 85, 86, 3, 4\\
+\texttt{sw[0..1]} & 11, 13\\
+\texttt{btn} & 49\\\bottomrule\end{tabular}\qquad \begin{tabular}[t]{ll}\toprule Señal & Pin\\\midrule
+\texttt{sd\_cs} & 42\\
+\texttt{sd\_mosi} & 41\\
+\texttt{sd\_clk} & 40\\
+\texttt{sd\_miso} & 39\\
+\texttt{tx} & 51\\\bottomrule\end{tabular}
+\leyenda{Pines del diseño (\texttt{pins.cst}).}
+\end{lamina}
+\end{minipage}
+\end{document}

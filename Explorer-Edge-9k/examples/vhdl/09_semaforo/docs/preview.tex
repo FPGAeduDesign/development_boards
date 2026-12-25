@@ -1,0 +1,44 @@
+\documentclass[border=10mm,varwidth=17cm]{standalone}
+\input{../../../previews/minimalista.tex}
+\begin{document}
+\begin{minipage}{16cm}
+\cabecera{09}{Semáforo}
+\begin{lamina}
+\begin{tikzpicture}[font=\small]
+\foreach \n/\c/\x/\s in {v/verde/0/5, a/ambar/4.5/2, r/rojo/9/5} {
+  \node[circle, draw=\c, line width=2pt, fill=\c!20, minimum size=19mm] (\n) at (\x,0) {\s\,s};}
+\draw[->] (v)--(a); \draw[->] (a)--(r); \draw[->] (r.south) .. controls (7,-2.2) and (2,-2.2) .. (v.south);
+\draw[->,ac] (0,2) node[above]{SW1 (peatón): en verde deja 2 s} -- (v.north);
+\end{tikzpicture}
+\leyenda{Máquina de estados del semáforo.}
+\end{lamina}
+\begin{lamina}
+\begin{tikzpicture}[font=\small]
+\node[circle,fill=verde,minimum size=8mm] at (0,0) {}; \node at (0,-0.8) {LED RGB};
+ \cuatroh{3}{0}{off,off,off,4} \node at (3.9,-0.9) {segundos que faltan};
+\end{tikzpicture}
+\leyenda{Lo que se ve en la placa.}
+\end{lamina}
+\begin{lamina}
+\begin{tikzpicture}[font=\small]
+\node[paso, minimum width=28mm] (b0) at (0.0,0.0) {divisor (1 s)};
+\node[paso, minimum width=28mm] (b1) at (3.8,0.0) {control\\(estados)};
+\draw[->] (b0)--(b1);
+\node[paso, minimum width=28mm] (b2) at (7.6,0.0) {deco7seg};
+\draw[->] (b1)--(b2);
+\node[paso, minimum width=28mm] (b3) at (11.4,0.0) {LED y dígito};
+\draw[->] (b2)--(b3);
+\end{tikzpicture}
+\leyenda{Diagrama de bloques.}
+\end{lamina}
+\begin{lamina}
+\small \begin{tabular}[t]{ll}\toprule Señal & Pin\\\midrule
+\texttt{clk} & 52\\
+\texttt{seg[0..7]} & 84, 82, 80, 77, 76, 83, 81, 79\\
+\texttt{dig[0..3]} & 85, 86, 3, 4\\\bottomrule\end{tabular}\qquad \begin{tabular}[t]{ll}\toprule Señal & Pin\\\midrule
+\texttt{peaton} & 49\\
+\texttt{rgb[0..2]} & 16, 18, 17\\\bottomrule\end{tabular}
+\leyenda{Pines del diseño (\texttt{pins.cst}).}
+\end{lamina}
+\end{minipage}
+\end{document}

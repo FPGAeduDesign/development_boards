@@ -2,6 +2,8 @@
 
 [Español](README.es.md)
 
+![Preview (in Spanish)](docs/preview.png)
+
 Generates a **640×480 at 60 Hz** picture with eight color bars. It teaches how video is made: pixel and line counters, **TMDS** encoding and serial transmission.
 
 ## What you need
@@ -37,3 +39,9 @@ From left to right you should see: white, yellow, cyan, green, magenta, red, blu
 ## Porting to another board
 
 Change `pins.cst` and, if the clock is not 27 MHz, the PLL dividers in `reloj.vhd`.
+
+## Structural diagram
+
+Generated with the RTL view of the FPGAeduDesign HDL Workbench extension.
+
+[![Structural diagram](docs/estructura.png)](docs/estructura.svg)

@@ -2,6 +2,8 @@
 
 [Español](README.es.md)
 
+![Preview (in Spanish)](docs/preview.png)
+
 The display counts from 0000 to 9999, 33 numbers per second. With DIP 4 ON it counts down and SW1 clears it. It teaches chained **BCD counters** and **multiplexing**: only one digit is on at a time, but they switch so fast that all four are seen.
 
 ## Blocks
@@ -43,3 +45,9 @@ On V1.0, SW1 shares a line with LD3: LD3 lighting up when you press it is expect
 ## Why not use `/ 10` and `mod 10`?
 
 Dividing in hardware takes thousands of LUTs and the design does not fit in this FPGA. Counting in decimal directly takes very few.
+
+## Structural diagram
+
+Generated with the RTL view of the FPGAeduDesign HDL Workbench extension.
+
+[![Structural diagram](docs/estructura.png)](docs/estructura.svg)

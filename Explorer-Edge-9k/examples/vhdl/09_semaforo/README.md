@@ -2,6 +2,8 @@
 
 [Español](README.es.md)
 
+![Preview (in Spanish)](docs/preview.png)
+
 The RGB LED works as a traffic light: **green** 5 s, **yellow** 2 s and **red** 5 s. The right digit shows the seconds left. SW1 is the pedestrian button: during green, it shortens it to 2 s. It teaches **state machines**.
 
 ## States
@@ -50,3 +52,17 @@ On V1.0, SW1 shares a line with LD3: LD3 lighting up when you press it is expect
 ## Try it
 
 Change the times in `control.vhd`, or add a blinking green state.
+
+## Structural diagram
+
+Generated with the RTL view of the FPGAeduDesign HDL Workbench extension.
+
+[![Structural diagram](docs/estructura.png)](docs/estructura.svg)
+
+## State machines
+
+Exported from the extension's FSM view. The initial state has a thick border; long conditions are abbreviated here and shown in full in the view's table.
+
+`control.vhd` · `estado`
+
+[![State machine control.estado](docs/fsm_control_estado.png)](docs/fsm_control_estado.svg)

@@ -2,6 +2,8 @@
 
 [English](README.md)
 
+![Vista previa](docs/preview.png)
+
 Inicia una tarjeta **microSD** en modo SPI, averigua su tipo y lee el **sector 0**. **Solo lee**: no modifica nada en la tarjeta.
 
 ## Qué debes ver
@@ -45,3 +47,21 @@ Pon la tarjeta, abre esta carpeta en VS Code con **FPGAeduDesign HDL Workbench**
 
 - No entiende archivos ni carpetas (FAT): lee sectores.
 - No comprueba el CRC de los datos.
+
+## Diagrama estructural
+
+Generado con la vista RTL de la extensión FPGAeduDesign HDL Workbench.
+
+[![Diagrama estructural](docs/estructura.png)](docs/estructura.svg)
+
+## Máquinas de estados
+
+Exportadas con la vista FSM de la extensión. El estado inicial tiene el borde grueso; las condiciones largas aparecen abreviadas y completas en la tabla de la vista.
+
+`sd.vhd` · `estado`
+
+[![Máquina de estados sd.estado](docs/fsm_sd_estado.png)](docs/fsm_sd_estado.svg)
+
+`sd.vhd` · `paso`
+
+[![Máquina de estados sd.paso](docs/fsm_sd_paso.png)](docs/fsm_sd_paso.svg)

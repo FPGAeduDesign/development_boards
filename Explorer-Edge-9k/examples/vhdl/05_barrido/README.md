@@ -2,6 +2,8 @@
 
 [Español](README.es.md)
 
+![Preview (in Spanish)](docs/preview.png)
+
 The LEDs fill from LD1 to LD8, clear, and fill from LD8 to LD1. It teaches structural design: a **divider** sets the pace and a **shift register** moves the light, both on the same 27 MHz clock.
 
 ## Blocks
@@ -35,3 +37,9 @@ The LEDs fill from LD1 to LD8, clear, and fill from LD8 to LD1. It teaches struc
 ## Try it
 
 Change `CICLOS_PASO` to make it faster or slower.
+
+## Structural diagram
+
+Generated with the RTL view of the FPGAeduDesign HDL Workbench extension.
+
+[![Structural diagram](docs/estructura.png)](docs/estructura.svg)

@@ -2,6 +2,8 @@
 
 [English](README.md)
 
+![Vista previa](docs/preview.png)
+
 Genera una imagen de **640×480 a 60 Hz** con ocho barras de color. Enseña cómo se forma el video: contadores de píxel y línea, codificación **TMDS** y envío en serie.
 
 ## Qué necesitas
@@ -37,3 +39,9 @@ Debes ver, de izquierda a derecha: blanco, amarillo, cian, verde, magenta, rojo,
 ## Portar a otra placa
 
 Cambia `pins.cst` y, si el reloj no es de 27 MHz, los divisores del PLL en `reloj.vhd`.
+
+## Diagrama estructural
+
+Generado con la vista RTL de la extensión FPGAeduDesign HDL Workbench.
+
+[![Diagrama estructural](docs/estructura.png)](docs/estructura.svg)

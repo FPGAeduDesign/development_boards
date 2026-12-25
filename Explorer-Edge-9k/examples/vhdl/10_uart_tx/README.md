@@ -2,6 +2,8 @@
 
 [Español](README.es.md)
 
+![Preview (in Spanish)](docs/preview.png)
+
 The board sends `Hola desde la Explorer Edge-9k` to the PC every second, at **115200 baud** (8 data bits, no parity, 1 stop bit). It teaches serial communication: the bits of a byte go out **one after another** on a single wire.
 
 ## Blocks
@@ -30,3 +32,9 @@ On V1.0, LD6 shares a line with this pin: seeing it lit and flickering while sen
 ## Try it
 
 Change `TEXTO` in `mensaje.vhd` to your name.
+
+## Structural diagram
+
+Generated with the RTL view of the FPGAeduDesign HDL Workbench extension.
+
+[![Structural diagram](docs/estructura.png)](docs/estructura.svg)

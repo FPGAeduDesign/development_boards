@@ -2,6 +2,8 @@
 
 [Español](README.es.md)
 
+![Preview (in Spanish)](docs/preview.png)
+
 Shows on the monitor what the camera sees. The camera delivers 320×240 at 34 frames per second; the FPGA keeps 1 of every 2 pixels (**160×120 in color**) and scales it back to 640×480, so it looks blocky. It teaches sensor setup, block memory and joining **two clocks**.
 
 ## What you need
@@ -50,3 +52,17 @@ Two or three **frame buffers** avoid it (one is written while another is shown).
 3. If colors look very wrong, raise **DIP 1**.
 
 The camera registers come from Sipeed's `camera_hdmi` example (TangNano-4K-example).
+
+## Structural diagram
+
+Generated with the RTL view of the FPGAeduDesign HDL Workbench extension.
+
+[![Structural diagram](docs/estructura.png)](docs/estructura.svg)
+
+## State machines
+
+Exported from the extension's FSM view. The initial state has a thick border; long conditions are abbreviated here and shown in full in the view's table.
+
+`ov2640.vhd` · `estado`
+
+[![State machine ov2640.estado](docs/fsm_ov2640_estado.png)](docs/fsm_ov2640_estado.svg)

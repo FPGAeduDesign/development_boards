@@ -1,0 +1,56 @@
+\documentclass[border=10mm,varwidth=17cm]{standalone}
+\input{../../../previews/minimalista.tex}
+\begin{document}
+\begin{minipage}{16cm}
+\cabecera{02}{Compuertas lógicas}
+\begin{lamina}
+\begin{circuitikz}[font=\small]
+\ctikzset{logic ports=ieee}
+\def\xa{0}\def\xb{0.7}
+\foreach \tipo/\nombre/\sal [count=\i from 0] in {and/AND/1, or/OR/2, xor/XOR/3, nand/NAND/4, nor/NOR/5, xnor/XNOR/6} {
+  \pgfmathsetmacro\y{-1.45*\i}
+  \node[\tipo\space port, anchor=in 1, scale=0.8] (p\i) at (3,\y) {};
+  \draw (\xa,0|-p\i.in 1) to[short,*-] (p\i.in 1);
+  \draw (\xb,0|-p\i.in 2) to[short,*-] (p\i.in 2);
+  \draw (p\i.out) -- (6,0|-p\i.out) node[ocirc]{};
+  \node[anchor=west] at (6.15,0|-p\i.out) {LD\sal};
+  \node[anchor=west, font=\bfseries\small] at (7.3,0|-p\i.out) {\nombre};}
+\foreach \linea/\nombre/\sal/\y in {\xa/NOT a/7/-8.8, \xb/NOT b/8/-10} {
+  \node[not port, anchor=in, scale=0.8] (n\sal) at (3,\y) {};
+  \draw (\linea,\y) to[short,*-] (n\sal.in);
+  \draw (n\sal.out) -- (6,0|-n\sal.out) node[ocirc]{};
+  \node[anchor=west] at (6.15,0|-n\sal.out) {LD\sal};
+  \node[anchor=west, font=\bfseries\small] at (7.3,0|-n\sal.out) {\nombre};}
+\draw (\xa,0.9) node[above]{a (DIP 1)} -- (\xa,-8.8);
+\draw (\xb,0.9) -- (\xb,-10);
+\node[anchor=south west] at (\xb-0.1,0.9) {b (DIP 2)};
+\end{circuitikz}
+\leyenda{El circuito completo: las mismas dos entradas llegan a las ocho compuertas.}
+\end{lamina}
+\begin{lamina}
+\small\begin{tabular}{cc|cccccccc}\toprule
+a & b & AND & OR & XOR & NAND & NOR & XNOR & NOT a & NOT b\\
+  &   & LD1 & LD2 & LD3 & LD4 & LD5 & LD6 & LD7 & LD8\\\midrule
+0&0&0&0&0&1&1&1&1&1\\ 0&1&0&1&1&1&0&0&1&0\\ 1&0&0&1&1&1&0&0&0&1\\ 1&1&1&1&0&0&0&1&0&0\\\bottomrule
+\end{tabular}
+\leyenda{Tabla de verdad.}
+\end{lamina}
+\begin{lamina}
+\begin{tikzpicture}[font=\small]
+\node[paso, minimum width=28mm] (b0) at (0.0,0.0) {DIP 1, DIP 2};
+\node[paso, minimum width=28mm] (b1) at (3.8,0.0) {8 compuertas};
+\draw[->] (b0)--(b1);
+\node[paso, minimum width=28mm] (b2) at (7.6,0.0) {LD1..LD8};
+\draw[->] (b1)--(b2);
+\end{tikzpicture}
+\leyenda{Diagrama de bloques.}
+\end{lamina}
+\begin{lamina}
+\small \begin{tabular}[t]{ll}\toprule Señal & Pin\\\midrule
+\texttt{a} & 11\\
+\texttt{b} & 13\\
+\texttt{led[0..7]} & 47, 53, 49, 48, 50, 51, 54, 55\\\bottomrule\end{tabular}
+\leyenda{Pines del diseño (\texttt{pins.cst}).}
+\end{lamina}
+\end{minipage}
+\end{document}

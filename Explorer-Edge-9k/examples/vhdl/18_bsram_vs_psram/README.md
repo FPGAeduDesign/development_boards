@@ -2,6 +2,8 @@
 
 [Español](README.es.md)
 
+![Preview (in Spanish)](docs/preview.png)
+
 The same camera with **both memories at once**, in one picture: the left half comes from BSRAM and the right half from PSRAM. Move your hand from one side to the other and compare.
 
 | | BSRAM (left) | PSRAM (right) |
@@ -48,3 +50,25 @@ The same camera with **both memories at once**, in one picture: the left half co
 With the **OV2640** camera in the DVP connector and the HDMI monitor, open this folder in VS Code with **FPGAeduDesign HDL Workbench** and press **Build and Program**.
 
 Credits: PSRAM controller by [Takayuki Nagata](https://github.com/takayuki-nagata/psram_controller) (MIT); camera registers from Sipeed's `camera_hdmi` example.
+
+## Structural diagram
+
+Generated with the RTL view of the FPGAeduDesign HDL Workbench extension.
+
+[![Structural diagram](docs/estructura.png)](docs/estructura.svg)
+
+## State machines
+
+Exported from the extension's FSM view. The initial state has a thick border; long conditions are abbreviated here and shown in full in the view's table.
+
+`cuadros.vhd` · `estado`
+
+[![State machine cuadros.estado](docs/fsm_cuadros_estado.png)](docs/fsm_cuadros_estado.svg)
+
+`ov2640.vhd` · `estado`
+
+[![State machine ov2640.estado](docs/fsm_ov2640_estado.png)](docs/fsm_ov2640_estado.svg)
+
+`psram.vhd` · `estado`
+
+[![State machine psram.estado](docs/fsm_psram_estado.png)](docs/fsm_psram_estado.svg)

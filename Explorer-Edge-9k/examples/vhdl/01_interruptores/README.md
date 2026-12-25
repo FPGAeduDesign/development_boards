@@ -2,6 +2,8 @@
 
 [Español](README.es.md)
 
+![Preview (in Spanish)](docs/preview.png)
+
 Each DIP switch turns on its LED. It is the first project: it checks that the board, the tools and programming work.
 
 ## Pins
@@ -24,3 +26,9 @@ Each DIP switch turns on its LED. It is the first project: it checks that the bo
 3. Move the switches: DIP 1 to 4 light LD1 to LD4.
 
 The extension keeps the pins the design does not use turned off.
+
+## Structural diagram
+
+Generated with the RTL view of the FPGAeduDesign HDL Workbench extension.
+
+[![Structural diagram](docs/estructura.png)](docs/estructura.svg)

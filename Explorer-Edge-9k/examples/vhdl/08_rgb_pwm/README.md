@@ -2,6 +2,8 @@
 
 [Español](README.es.md)
 
+![Preview (in Spanish)](docs/preview.png)
+
 The RGB LED fades from off to full brightness in red, then green, then blue, one second each. It teaches **PWM**: brightness depends on how long the output is on in each period.
 
 ## Blocks
@@ -32,3 +34,9 @@ On V1.0, SW1 shares a line with LD3: LD3 lighting up when you press it is expect
 ## Try it
 
 Turn on two colors at once to get yellow, cyan or magenta.
+
+## Structural diagram
+
+Generated with the RTL view of the FPGAeduDesign HDL Workbench extension.
+
+[![Structural diagram](docs/estructura.png)](docs/estructura.svg)

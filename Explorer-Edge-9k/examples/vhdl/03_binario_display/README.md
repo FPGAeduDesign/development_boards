@@ -2,6 +2,8 @@
 
 [Español](README.es.md)
 
+![Preview (in Spanish)](docs/preview.png)
+
 The four switches form a binary number and the display shows it in hexadecimal, from 0 to F. **DIP 1 is the most significant bit**: ON, OFF, ON, OFF is `1010`, shown as **A**. It teaches a **decoder** and using one block inside another.
 
 ## Blocks
@@ -38,3 +40,9 @@ The four switches form a binary number and the display shows it in hexadecimal, 
 ## Try it
 
 Change `dig` to show the number on another digit, or on all four.
+
+## Structural diagram
+
+Generated with the RTL view of the FPGAeduDesign HDL Workbench extension.
+
+[![Structural diagram](docs/estructura.png)](docs/estructura.svg)

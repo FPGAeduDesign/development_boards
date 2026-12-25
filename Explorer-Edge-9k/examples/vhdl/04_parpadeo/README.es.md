@@ -2,6 +2,8 @@
 
 [English](README.md)
 
+![Vista previa](docs/preview.png)
+
 LD1 se enciende medio segundo y se apaga medio segundo. Es el primer diseño con **reloj**: como la FPGA cuenta 27 millones de ciclos por segundo, para ver un cambio hay que **contar ciclos**.
 
 ## Bloques
@@ -25,3 +27,9 @@ LD1 se enciende medio segundo y se apaga medio segundo. Es el primer diseño con
 ## Prueba tú
 
 Cambia `CLK_HZ / 2` por `CLK_HZ / 10`. ¿Cuántas veces parpadea por segundo?
+
+## Diagrama estructural
+
+Generado con la vista RTL de la extensión FPGAeduDesign HDL Workbench.
+
+[![Diagrama estructural](docs/estructura.png)](docs/estructura.svg)

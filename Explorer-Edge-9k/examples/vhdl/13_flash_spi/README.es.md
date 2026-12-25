@@ -2,6 +2,8 @@
 
 [English](README.md)
 
+![Vista previa](docs/preview.png)
+
 Lee la memoria Flash externa y muestra lo que contesta, en hexadecimal. Enseña **SPI**: un reloj, un cable de ida, uno de vuelta y una selección. **Solo lee**: nunca escribe ni borra la memoria.
 
 | DIP 1 | DIP 2 | El display muestra |
@@ -47,3 +49,17 @@ Lee la memoria Flash externa y muestra lo que contesta, en hexadecimal. Enseña 
 1. Abre esta carpeta en VS Code con **FPGAeduDesign HDL Workbench**.
 2. Pulsa **Build and Program** (carga en SRAM).
 3. Cambia DIP 1 y DIP 2.
+
+## Diagrama estructural
+
+Generado con la vista RTL de la extensión FPGAeduDesign HDL Workbench.
+
+[![Diagrama estructural](docs/estructura.png)](docs/estructura.svg)
+
+## Máquinas de estados
+
+Exportadas con la vista FSM de la extensión. El estado inicial tiene el borde grueso; las condiciones largas aparecen abreviadas y completas en la tabla de la vista.
+
+`lector.vhd` · `estado`
+
+[![Máquina de estados lector.estado](docs/fsm_lector_estado.png)](docs/fsm_lector_estado.svg)

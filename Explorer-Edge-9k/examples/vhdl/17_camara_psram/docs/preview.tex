@@ -1,0 +1,48 @@
+\documentclass[border=10mm,varwidth=17cm]{standalone}
+\input{../../../previews/minimalista.tex}
+\begin{document}
+\begin{minipage}{16cm}
+\cabecera{17}{Cámara sin tearing}
+\begin{lamina}
+\begin{tikzpicture}[font=\small]
+\monitor{0}{0}{6}{4.2}\fill[blue!12] (0,0) rectangle (6,4.2); \begin{scope}\clip (0,0) rectangle (6,4.2); \begin{scope}[shift={(3,2.1)}]\mano\end{scope}\end{scope}
+\end{tikzpicture}
+\leyenda{320$\times$240 y sin cortes, aunque muevas la mano.}
+\end{lamina}
+\begin{lamina}
+\begin{tikzpicture}[font=\small]
+\node[paso](c){cámara}; \node[paso,right=14mm of c,fill=rojo!12](a){cuadro A\\escribiendo}; \node[paso,below=4mm of a,fill=verde!12](b){cuadro B\\último completo};
+ \node[paso,below=4mm of b,fill=ac!12](d){cuadro C\\mostrando}; \node[paso,right=14mm of d](m){monitor};
+ \draw[->](c)--(a); \draw[->](d)--(m); \draw[->,dashed](b.west)--++(-0.6,0)|-([yshift=2mm]d.west);
+\end{tikzpicture}
+\leyenda{Tres cuadros en PSRAM: la cámara nunca escribe en el que se muestra.}
+\end{lamina}
+\begin{lamina}
+\begin{tikzpicture}[font=\small]
+\node[paso, minimum width=28mm] (b0) at (0.0,0.0) {muestreo};
+\node[paso, minimum width=28mm] (b1) at (3.8,0.0) {captura};
+\draw[->] (b0)--(b1);
+\node[paso, minimum width=28mm] (b2) at (7.6,0.0) {3 cuadros\\PSRAM};
+\draw[->] (b1)--(b2);
+\node[paso, minimum width=28mm] (b3) at (11.4,0.0) {HDMI};
+\draw[->] (b2)--(b3);
+\end{tikzpicture}
+\leyenda{Diagrama de bloques.}
+\end{lamina}
+\begin{lamina}
+\small \begin{tabular}[t]{ll}\toprule Señal & Pin\\\midrule
+\texttt{clk} & 52\\
+\texttt{tmds\_clk\_p} & 69\\
+\texttt{tmds\_data\_p[0..2]} & 71, 73, 75\\
+\texttt{sw} & 11\\
+\texttt{cam\_xclk} & 33\\
+\texttt{cam\_pclk} & 30\\\bottomrule\end{tabular}\qquad \begin{tabular}[t]{ll}\toprule Señal & Pin\\\midrule
+\texttt{cam\_vsync} & 36\\
+\texttt{cam\_href} & 35\\
+\texttt{cam\_scl} & 37\\
+\texttt{cam\_sda} & 38\\
+\texttt{cam\_data[0..7]} & 28, 26, 25, 27, 29, 31, 32, 34\\\bottomrule\end{tabular}
+\leyenda{Pines del diseño (\texttt{pins.cst}).}
+\end{lamina}
+\end{minipage}
+\end{document}

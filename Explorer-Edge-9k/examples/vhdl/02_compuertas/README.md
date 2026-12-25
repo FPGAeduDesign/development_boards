@@ -2,6 +2,8 @@
 
 [Español](README.es.md)
 
+![Preview (in Spanish)](docs/preview.png)
+
 With two switches you see eight gates at once: each LED shows the result of one.
 
 ## Pins
@@ -35,3 +37,9 @@ With two switches you see eight gates at once: each LED shows the result of one.
 3. Try the four combinations of DIP 1 and DIP 2 and compare with the table.
 
 **Important (V1.0):** do not press SW1 or SW2 with this design; they share lines with LD3 and LD4.
+
+## Structural diagram
+
+Generated with the RTL view of the FPGAeduDesign HDL Workbench extension.
+
+[![Structural diagram](docs/estructura.png)](docs/estructura.svg)

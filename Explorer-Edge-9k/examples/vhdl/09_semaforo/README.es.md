@@ -2,6 +2,8 @@
 
 [English](README.md)
 
+![Vista previa](docs/preview.png)
+
 El LED RGB funciona como un semáforo: **verde** 5 s, **amarillo** 2 s y **rojo** 5 s. El dígito de la derecha muestra los segundos que faltan. SW1 es el botón de peatón: si hay verde, lo acorta a 2 s. Enseña **máquinas de estados**.
 
 ## Estados
@@ -50,3 +52,17 @@ En la V1.0, SW1 comparte línea con LD3: es normal que LD3 se encienda al presio
 ## Prueba tú
 
 Cambia los tiempos en `control.vhd`, o añade un estado de verde parpadeante.
+
+## Diagrama estructural
+
+Generado con la vista RTL de la extensión FPGAeduDesign HDL Workbench.
+
+[![Diagrama estructural](docs/estructura.png)](docs/estructura.svg)
+
+## Máquinas de estados
+
+Exportadas con la vista FSM de la extensión. El estado inicial tiene el borde grueso; las condiciones largas aparecen abreviadas y completas en la tabla de la vista.
+
+`control.vhd` · `estado`
+
+[![Máquina de estados control.estado](docs/fsm_control_estado.png)](docs/fsm_control_estado.svg)

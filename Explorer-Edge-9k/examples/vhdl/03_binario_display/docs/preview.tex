@@ -1,0 +1,32 @@
+\documentclass[border=10mm,varwidth=17cm]{standalone}
+\input{../../../previews/minimalista.tex}
+\begin{document}
+\begin{minipage}{16cm}
+\cabecera{03}{Binario a display}
+\begin{lamina}
+\begin{tikzpicture}[font=\small]
+\dips{0}{0}{1,0,1,0}\node at (0.8,0.85) {$1010_2 = 10$};
+\draw[->] (2.6,0)-- node[above,font=\scriptsize]{decodificador} (5,0);
+\cuatroh{5.8}{0}{off,off,off,a}
+\end{tikzpicture}
+\leyenda{DIP 1 es el bit de más peso; el número sale en hexadecimal (0 a F).}
+\end{lamina}
+\begin{lamina}
+\begin{tikzpicture}[font=\small]
+\node[paso, minimum width=28mm] (b0) at (0.0,0.0) {DIP 1..4};
+\node[paso, minimum width=28mm] (b1) at (3.8,0.0) {deco7seg};
+\draw[->] (b0)--(b1);
+\node[paso, minimum width=28mm] (b2) at (7.6,0.0) {dígito derecho};
+\draw[->] (b1)--(b2);
+\end{tikzpicture}
+\leyenda{Diagrama de bloques.}
+\end{lamina}
+\begin{lamina}
+\small \begin{tabular}[t]{ll}\toprule Señal & Pin\\\midrule
+\texttt{sw[0..3]} & 11, 13, 14, 15\\
+\texttt{seg[0..7]} & 84, 82, 80, 77, 76, 83, 81, 79\\
+\texttt{dig[0..3]} & 85, 86, 3, 4\\\bottomrule\end{tabular}
+\leyenda{Pines del diseño (\texttt{pins.cst}).}
+\end{lamina}
+\end{minipage}
+\end{document}

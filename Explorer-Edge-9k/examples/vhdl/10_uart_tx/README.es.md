@@ -2,6 +2,8 @@
 
 [English](README.md)
 
+![Vista previa](docs/preview.png)
+
 La placa envía `Hola desde la Explorer Edge-9k` a la PC cada segundo, a **115200 baudios** (8 datos, sin paridad, 1 bit de parada). Enseña comunicación serie: los bits de un byte salen **uno tras otro** por un solo cable.
 
 ## Bloques
@@ -30,3 +32,9 @@ En la V1.0, LD6 comparte línea con este pin: es normal verlo encendido y parpad
 ## Prueba tú
 
 Cambia `TEXTO` en `mensaje.vhd` por tu nombre.
+
+## Diagrama estructural
+
+Generado con la vista RTL de la extensión FPGAeduDesign HDL Workbench.
+
+[![Diagrama estructural](docs/estructura.png)](docs/estructura.svg)

@@ -2,6 +2,8 @@
 
 [English](README.md)
 
+![Vista previa](docs/preview.png)
+
 Cada interruptor DIP enciende su LED. Es el primer proyecto: sirve para comprobar que la placa, las herramientas y la carga funcionan.
 
 ## Pines
@@ -24,3 +26,9 @@ Cada interruptor DIP enciende su LED. Es el primer proyecto: sirve para comproba
 3. Mueve los interruptores: DIP 1 a 4 encienden LD1 a LD4.
 
 Los pines que el diseño no usa los deja apagados la extensión.
+
+## Diagrama estructural
+
+Generado con la vista RTL de la extensión FPGAeduDesign HDL Workbench.
+
+[![Diagrama estructural](docs/estructura.png)](docs/estructura.svg)

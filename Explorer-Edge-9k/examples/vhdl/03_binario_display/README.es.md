@@ -2,6 +2,8 @@
 
 [English](README.md)
 
+![Vista previa](docs/preview.png)
+
 Con los cuatro interruptores formas un número en binario y el display lo muestra en hexadecimal, de 0 a F. **DIP 1 es el bit de más peso**: ON, OFF, ON, OFF es `1010`, que se ve como **A**. Enseña un **decodificador** y cómo usar un bloque dentro de otro.
 
 ## Bloques
@@ -38,3 +40,9 @@ Con los cuatro interruptores formas un número en binario y el display lo muestr
 ## Prueba tú
 
 Cambia `dig` para mostrar el número en otro dígito, o en los cuatro a la vez.
+
+## Diagrama estructural
+
+Generado con la vista RTL de la extensión FPGAeduDesign HDL Workbench.
+
+[![Diagrama estructural](docs/estructura.png)](docs/estructura.svg)

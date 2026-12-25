@@ -2,6 +2,8 @@
 
 [English](README.md)
 
+![Vista previa](docs/preview.png)
+
 La cámara en un monitor a **1280×720 a 60 Hz**, sin *tearing*. La imagen de la cámara es de 320×240 y se amplía **×3** (960×720), con franjas negras a los lados.
 
 **Ojo:** 720p es la resolución de salida; el detalle sigue siendo el de 320×240. Mostrar 1280×720 reales pide unos 110 MB/s y esta memoria da unos 26.
@@ -42,3 +44,25 @@ Las señales HDMI cambian muy rápido y meten un poco de ruido en la cámara. Co
 Con la cámara **OV2640** en el conector DVP y un monitor HDMI que admita 720p, abre esta carpeta en VS Code con **FPGAeduDesign HDL Workbench** y pulsa **Build and Program**. **DIP 1** corrige los colores si se ven muy raros.
 
 Créditos: controlador de PSRAM de [Takayuki Nagata](https://github.com/takayuki-nagata/psram_controller) (MIT); registros de la cámara del ejemplo `camera_hdmi` de Sipeed.
+
+## Diagrama estructural
+
+Generado con la vista RTL de la extensión FPGAeduDesign HDL Workbench.
+
+[![Diagrama estructural](docs/estructura.png)](docs/estructura.svg)
+
+## Máquinas de estados
+
+Exportadas con la vista FSM de la extensión. El estado inicial tiene el borde grueso; las condiciones largas aparecen abreviadas y completas en la tabla de la vista.
+
+`cuadros.vhd` · `estado`
+
+[![Máquina de estados cuadros.estado](docs/fsm_cuadros_estado.png)](docs/fsm_cuadros_estado.svg)
+
+`ov2640.vhd` · `estado`
+
+[![Máquina de estados ov2640.estado](docs/fsm_ov2640_estado.png)](docs/fsm_ov2640_estado.svg)
+
+`psram.vhd` · `estado`
+
+[![Máquina de estados psram.estado](docs/fsm_psram_estado.png)](docs/fsm_psram_estado.svg)

@@ -1,0 +1,139 @@
+<svg class="rtl-classic" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:s="https://github.com/nturley/netlistsvg" width="909" height="205">
+  <style>.rtl-classic {stroke:#424642;fill:none;stroke-width:1.2;}
+    .rtl-classic text {fill:#303033!important;stroke:none!important;font:11px monospace;}
+    .rtl-classic .nodelabel {text-anchor:middle;}
+    .rtl-classic .inputPortLabel {text-anchor:end;}
+    .rtl-classic .rtl-terminal-dot {opacity:0;pointer-events:none;}
+    .rtl-classic .rtl-pin-hit {pointer-events:all;}
+    .rtl-classic .splitjoinBody {fill:#424642;}
+    .rtl-classic [data-kind="logic"]>path,.rtl-classic [data-kind="logic"]>rect,.rtl-classic [data-kind="logic"]>circle {fill:#efb9a9;}
+    .rtl-classic [data-kind="logic"]>.gate-outline {fill:none;}
+    .rtl-classic [data-kind="logic"]>.gate-inversion {fill:transparent;}
+    .rtl-classic [data-kind="register"]>rect {fill:#f3d991;}
+    .rtl-classic [data-kind="port"]>path {fill:#b7d8ce;}
+    .rtl-classic [data-kind="constant"]>rect {fill:#d4c2eb;}
+    .rtl-classic [data-kind="module"]>rect {fill:#f3f3f3;}.rtl-classic [data-kind="instance"]>rect{fill:#eaf4fb;stroke:#0077b6;stroke-width:2}.rtl-classic [data-kind="fsm"]>rect{fill:#f3ecfa;stroke:#7950a0;stroke-width:2}.rtl-classic .instance-caption{fill:#1f2328;font-size:11px}</style>
+  <g s:type="generic" data-kind="instance" transform="translate(106,87)" s:width="148" s:height="96" id="cell_u_divisor">
+    <text x="74" y="-9" class="nodelabel cell_u_divisor" s:attribute="ref">divisor</text>
+    <rect width="148" height="66" rx="4" s:generic="body" class="cell_u_divisor"/>
+    <text x="74" y="17" text-anchor="middle" class="instance-caption" s:attribute="instanceLabel">u_divisor</text>
+    <g transform="translate(0,42)" s:x="0" s:y="42" s:pid="in0" id="port_u_divisor~clk">
+      <text x="-3" y="-4" class="inputPortLabel cell_u_divisor">clk</text>
+    </g>
+    <g transform="translate(148,42)" s:x="148" s:y="42" s:pid="out0" id="port_u_divisor~pulso">
+      <text x="5" y="-4" style="fill:#000; stroke:none" class="cell_u_divisor">pulso</text>
+    </g>
+  </g>
+  <g s:type="generic" data-kind="instance" transform="translate(374,57)" s:width="148" s:height="96" id="cell_u_mensaje">
+    <text x="74" y="-9" class="nodelabel cell_u_mensaje" s:attribute="ref">mensaje</text>
+    <rect width="148" height="126" rx="4" s:generic="body" class="cell_u_mensaje"/>
+    <text x="74" y="17" text-anchor="middle" class="instance-caption" s:attribute="instanceLabel">u_mensaje</text>
+    <g transform="translate(0,42)" s:x="0" s:y="42" s:pid="in0" id="port_u_mensaje~clk">
+      <text x="-3" y="-4" class="inputPortLabel cell_u_mensaje">clk</text>
+    </g>
+    <g transform="translate(0,72)" s:x="0" s:y="42" s:pid="in0" id="port_u_mensaje~empezar">
+      <text x="-3" y="-4" class="inputPortLabel cell_u_mensaje">empezar</text>
+    </g>
+    <g transform="translate(0,102)" s:x="0" s:y="42" s:pid="in0" id="port_u_mensaje~listo">
+      <text x="-3" y="-4" class="inputPortLabel cell_u_mensaje">listo</text>
+    </g>
+    <g transform="translate(148,42)" s:x="148" s:y="42" s:pid="out0" id="port_u_mensaje~dato">
+      <text x="5" y="-4" style="fill:#000; stroke:none" class="cell_u_mensaje">dato</text>
+    </g>
+    <g transform="translate(148,72)" s:x="148" s:y="42" s:pid="out0" id="port_u_mensaje~enviar">
+      <text x="5" y="-4" style="fill:#000; stroke:none" class="cell_u_mensaje">enviar</text>
+    </g>
+  </g>
+  <g s:type="generic" data-kind="instance" transform="translate(642,27)" s:width="148" s:height="96" id="cell_u_tx">
+    <text x="74" y="-9" class="nodelabel cell_u_tx" s:attribute="ref">transmisor</text>
+    <rect width="148" height="126" rx="4" s:generic="body" class="cell_u_tx"/>
+    <text x="74" y="17" text-anchor="middle" class="instance-caption" s:attribute="instanceLabel">u_tx</text>
+    <g transform="translate(0,42)" s:x="0" s:y="42" s:pid="in0" id="port_u_tx~clk">
+      <text x="-3" y="-4" class="inputPortLabel cell_u_tx">clk</text>
+    </g>
+    <g transform="translate(0,72)" s:x="0" s:y="42" s:pid="in0" id="port_u_tx~dato">
+      <text x="-3" y="-4" class="inputPortLabel cell_u_tx">dato</text>
+    </g>
+    <g transform="translate(0,102)" s:x="0" s:y="42" s:pid="in0" id="port_u_tx~enviar">
+      <text x="-3" y="-4" class="inputPortLabel cell_u_tx">enviar</text>
+    </g>
+    <g transform="translate(148,42)" s:x="148" s:y="42" s:pid="out0" id="port_u_tx~listo">
+      <text x="5" y="-4" style="fill:#000; stroke:none" class="cell_u_tx">listo</text>
+    </g>
+    <g transform="translate(148,72)" s:x="148" s:y="42" s:pid="out0" id="port_u_tx~tx">
+      <text x="5" y="-4" style="fill:#000; stroke:none" class="cell_u_tx">tx</text>
+    </g>
+  </g>
+  <g s:type="inputExt" data-kind="port" transform="translate(12,119.5)" s:width="30" s:height="20" id="cell_clk" data-rtl-bits="2">
+    <text x="15" y="-4" class="nodelabel cell_clk" s:attribute="ref">clk</text>
+    <s:alias val="$_inputExt_"/>
+    <path d="M0,0 L0,20 L15,20 L30,10 L15,0 Z" class="cell_clk"/>
+    <g s:x="28" s:y="10" s:pid="Y" data-rtl-pin-bits="2"/>
+  </g>
+  <g s:type="outputExt" data-kind="port" transform="translate(867,89.5)" s:width="30" s:height="20" id="cell_tx" data-rtl-bits="3">
+    <text x="15" y="-4" class="nodelabel cell_tx" s:attribute="ref">tx</text>
+    <s:alias val="$_outputExt_"/>
+    <path d="M30,0 L30,20 L15,20 L0,10 L15,0 Z" class="cell_tx"/>
+    <g s:x="0" s:y="10" s:pid="A" data-rtl-pin-bits="3"/>
+  </g>
+  <line x1="40" x2="106" y1="129.5" y2="129.5" class="net_2" data-rtl-net="2" data-rtl-label="clk · 1 bit"/>
+  <line x1="40" x2="52" y1="129.5" y2="129.5" class="net_2" data-rtl-net="2" data-rtl-label="clk · 1 bit"/>
+  <line x1="52" x2="52" y1="129.5" y2="31" class="net_2" data-rtl-net="2" data-rtl-label="clk · 1 bit"/>
+  <line x1="52" x2="296" y1="31" y2="31" class="net_2" data-rtl-net="2" data-rtl-label="clk · 1 bit"/>
+  <line x1="296" x2="296" y1="31" y2="99.5" class="net_2" data-rtl-net="2" data-rtl-label="clk · 1 bit"/>
+  <circle cx="52" cy="129.5" r="2" style="fill:#000" class="net_2" data-rtl-net="2" data-rtl-label="clk · 1 bit"/>
+  <circle cx="296" cy="31" r="2" style="fill:#000" class="net_2" data-rtl-net="2" data-rtl-label="clk · 1 bit"/>
+  <line x1="296" x2="374" y1="99.5" y2="99.5" class="net_2" data-rtl-net="2" data-rtl-label="clk · 1 bit"/>
+  <line x1="40" x2="52" y1="129.5" y2="129.5" class="net_2" data-rtl-net="2" data-rtl-label="clk · 1 bit"/>
+  <line x1="52" x2="52" y1="129.5" y2="31" class="net_2" data-rtl-net="2" data-rtl-label="clk · 1 bit"/>
+  <line x1="52" x2="570" y1="31" y2="31" class="net_2" data-rtl-net="2" data-rtl-label="clk · 1 bit"/>
+  <line x1="570" x2="570" y1="31" y2="69.5" class="net_2" data-rtl-net="2" data-rtl-label="clk · 1 bit"/>
+  <line x1="570" x2="642" y1="69.5" y2="69.5" class="net_2" data-rtl-net="2" data-rtl-label="clk · 1 bit"/>
+  <line x1="255" x2="374" y1="129.5" y2="129.5" class="net_4" data-rtl-net="4" data-rtl-label="seg1 · 1 bit"/>
+  <line x1="791" x2="832" y1="69.5" y2="69.5" class="net_14" data-rtl-net="14" data-rtl-label="listo · 1 bit"/>
+  <line x1="832" x2="832" y1="69.5" y2="193" class="net_14" data-rtl-net="14" data-rtl-label="listo · 1 bit"/>
+  <line x1="832" x2="296" y1="193" y2="193" class="net_14" data-rtl-net="14" data-rtl-label="listo · 1 bit"/>
+  <line x1="296" x2="296" y1="193" y2="159.5" class="net_14" data-rtl-net="14" data-rtl-label="listo · 1 bit"/>
+  <line x1="296" x2="374" y1="159.5" y2="159.5" class="net_14" data-rtl-net="14" data-rtl-label="listo · 1 bit"/>
+  <line x1="523" x2="642" y1="99.5" y2="99.5" class="net_5,6,7,8,9,10,11,12" data-rtl-net="5,6,7,8,9,10,11,12" data-rtl-label="dato · 8 bits"/>
+  <line x1="523" x2="642" y1="129.5" y2="129.5" class="net_13" data-rtl-net="13" data-rtl-label="enviar · 1 bit"/>
+  <line x1="791" x2="867" y1="99.5" y2="99.5" class="net_3" data-rtl-net="3" data-rtl-label="tx · 1 bit"/>
+  <g data-ui-only="" data-rtl-net="2" data-rtl-label="clk · 1 bit" data-rtl-flow="entrada clk → u_divisor.clk, u_mensaje.clk, u_tx.clk" class="rtl-net-hit" role="button" tabindex="0" aria-label="Seguir clk · 1 bit. Ctrl+Enter: ver HDL">
+    <title>clk · 1 bit · Ctrl/Cmd+clic: ver HDL</title>
+    <line x1="40" x2="106" y1="129.5" y2="129.5" stroke="transparent" stroke-width="10" stroke-opacity="0" vector-effect="non-scaling-stroke" pointer-events="stroke"/>
+    <line x1="40" x2="52" y1="129.5" y2="129.5" stroke="transparent" stroke-width="10" stroke-opacity="0" vector-effect="non-scaling-stroke" pointer-events="stroke"/>
+    <line x1="52" x2="52" y1="129.5" y2="31" stroke="transparent" stroke-width="10" stroke-opacity="0" vector-effect="non-scaling-stroke" pointer-events="stroke"/>
+    <line x1="52" x2="296" y1="31" y2="31" stroke="transparent" stroke-width="10" stroke-opacity="0" vector-effect="non-scaling-stroke" pointer-events="stroke"/>
+    <line x1="296" x2="296" y1="31" y2="99.5" stroke="transparent" stroke-width="10" stroke-opacity="0" vector-effect="non-scaling-stroke" pointer-events="stroke"/>
+    <line x1="296" x2="374" y1="99.5" y2="99.5" stroke="transparent" stroke-width="10" stroke-opacity="0" vector-effect="non-scaling-stroke" pointer-events="stroke"/>
+    <line x1="40" x2="52" y1="129.5" y2="129.5" stroke="transparent" stroke-width="10" stroke-opacity="0" vector-effect="non-scaling-stroke" pointer-events="stroke"/>
+    <line x1="52" x2="52" y1="129.5" y2="31" stroke="transparent" stroke-width="10" stroke-opacity="0" vector-effect="non-scaling-stroke" pointer-events="stroke"/>
+    <line x1="52" x2="570" y1="31" y2="31" stroke="transparent" stroke-width="10" stroke-opacity="0" vector-effect="non-scaling-stroke" pointer-events="stroke"/>
+    <line x1="570" x2="570" y1="31" y2="69.5" stroke="transparent" stroke-width="10" stroke-opacity="0" vector-effect="non-scaling-stroke" pointer-events="stroke"/>
+    <line x1="570" x2="642" y1="69.5" y2="69.5" stroke="transparent" stroke-width="10" stroke-opacity="0" vector-effect="non-scaling-stroke" pointer-events="stroke"/>
+  </g>
+  <g data-ui-only="" data-rtl-net="4" data-rtl-label="seg1 · 1 bit" data-rtl-flow="u_divisor.pulso → u_mensaje.empezar" class="rtl-net-hit" role="button" tabindex="0" aria-label="Seguir seg1 · 1 bit. Ctrl+Enter: ver HDL">
+    <title>seg1 · 1 bit · Ctrl/Cmd+clic: ver HDL</title>
+    <line x1="255" x2="374" y1="129.5" y2="129.5" stroke="transparent" stroke-width="10" stroke-opacity="0" vector-effect="non-scaling-stroke" pointer-events="stroke"/>
+  </g>
+  <g data-ui-only="" data-rtl-net="14" data-rtl-label="listo · 1 bit" data-rtl-flow="u_tx.listo → u_mensaje.listo" class="rtl-net-hit" role="button" tabindex="0" aria-label="Seguir listo · 1 bit. Ctrl+Enter: ver HDL">
+    <title>listo · 1 bit · Ctrl/Cmd+clic: ver HDL</title>
+    <line x1="791" x2="832" y1="69.5" y2="69.5" stroke="transparent" stroke-width="10" stroke-opacity="0" vector-effect="non-scaling-stroke" pointer-events="stroke"/>
+    <line x1="832" x2="832" y1="69.5" y2="193" stroke="transparent" stroke-width="10" stroke-opacity="0" vector-effect="non-scaling-stroke" pointer-events="stroke"/>
+    <line x1="832" x2="296" y1="193" y2="193" stroke="transparent" stroke-width="10" stroke-opacity="0" vector-effect="non-scaling-stroke" pointer-events="stroke"/>
+    <line x1="296" x2="296" y1="193" y2="159.5" stroke="transparent" stroke-width="10" stroke-opacity="0" vector-effect="non-scaling-stroke" pointer-events="stroke"/>
+    <line x1="296" x2="374" y1="159.5" y2="159.5" stroke="transparent" stroke-width="10" stroke-opacity="0" vector-effect="non-scaling-stroke" pointer-events="stroke"/>
+  </g>
+  <g data-ui-only="" data-rtl-net="5,6,7,8,9,10,11,12" data-rtl-label="dato · 8 bits" data-rtl-flow="u_mensaje.dato → u_tx.dato" class="rtl-net-hit" role="button" tabindex="0" aria-label="Seguir dato · 8 bits. Ctrl+Enter: ver HDL">
+    <title>dato · 8 bits · Ctrl/Cmd+clic: ver HDL</title>
+    <line x1="523" x2="642" y1="99.5" y2="99.5" stroke="transparent" stroke-width="10" stroke-opacity="0" vector-effect="non-scaling-stroke" pointer-events="stroke"/>
+  </g>
+  <g data-ui-only="" data-rtl-net="13" data-rtl-label="enviar · 1 bit" data-rtl-flow="u_mensaje.enviar → u_tx.enviar" class="rtl-net-hit" role="button" tabindex="0" aria-label="Seguir enviar · 1 bit. Ctrl+Enter: ver HDL">
+    <title>enviar · 1 bit · Ctrl/Cmd+clic: ver HDL</title>
+    <line x1="523" x2="642" y1="129.5" y2="129.5" stroke="transparent" stroke-width="10" stroke-opacity="0" vector-effect="non-scaling-stroke" pointer-events="stroke"/>
+  </g>
+  <g data-ui-only="" data-rtl-net="3" data-rtl-label="tx · 1 bit" data-rtl-flow="u_tx.tx → salida tx" class="rtl-net-hit" role="button" tabindex="0" aria-label="Seguir tx · 1 bit. Ctrl+Enter: ver HDL">
+    <title>tx · 1 bit · Ctrl/Cmd+clic: ver HDL</title>
+    <line x1="791" x2="867" y1="99.5" y2="99.5" stroke="transparent" stroke-width="10" stroke-opacity="0" vector-effect="non-scaling-stroke" pointer-events="stroke"/>
+  </g>
+</svg>

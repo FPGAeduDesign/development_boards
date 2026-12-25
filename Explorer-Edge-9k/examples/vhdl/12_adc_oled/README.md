@@ -2,6 +2,8 @@
 
 [Español](README.es.md)
 
+![Preview (in Spanish)](docs/preview.png)
+
 Measures the voltage on input **A0** ten times per second and shows it on an OLED screen, with a bar, and on the display (`1.650`). It teaches **I2C**: two wires to talk to several chips.
 
 ## What you need
@@ -48,3 +50,21 @@ Measures the voltage on input **A0** ten times per second and shows it on an OLE
 ## Try it
 
 Change `x"C2"` to `x"D2"` in `ads1115.vhd` to measure **A1**.
+
+## Structural diagram
+
+Generated with the RTL view of the FPGAeduDesign HDL Workbench extension.
+
+[![Structural diagram](docs/estructura.png)](docs/estructura.svg)
+
+## State machines
+
+Exported from the extension's FSM view. The initial state has a thick border; long conditions are abbreviated here and shown in full in the view's table.
+
+`oled.vhd` · `bloque`
+
+[![State machine oled.bloque](docs/fsm_oled_bloque.png)](docs/fsm_oled_bloque.svg)
+
+`oled.vhd` · `estado`
+
+[![State machine oled.estado](docs/fsm_oled_estado.png)](docs/fsm_oled_estado.svg)

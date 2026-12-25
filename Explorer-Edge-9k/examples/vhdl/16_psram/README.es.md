@@ -2,6 +2,8 @@
 
 [English](README.md)
 
+![Vista previa](docs/preview.png)
+
 El chip trae **8 MB de PSRAM** dentro. Este ejemplo escribe un patrón en toda la memoria, lo lee de vuelta y cuenta los errores, una y otra vez. Es la base para proyectos que necesitan mucha memoria, como el video.
 
 ## Qué debes ver
@@ -38,3 +40,21 @@ Abre esta carpeta en VS Code con **FPGAeduDesign HDL Workbench** y pulsa **Build
 - Siempre escribe las palabras completas.
 
 El controlador está traducido a VHDL de [psram_controller](https://github.com/takayuki-nagata/psram_controller) de Takayuki Nagata (MIT).
+
+## Diagrama estructural
+
+Generado con la vista RTL de la extensión FPGAeduDesign HDL Workbench.
+
+[![Diagrama estructural](docs/estructura.png)](docs/estructura.svg)
+
+## Máquinas de estados
+
+Exportadas con la vista FSM de la extensión. El estado inicial tiene el borde grueso; las condiciones largas aparecen abreviadas y completas en la tabla de la vista.
+
+`probador.vhd` · `estado`
+
+[![Máquina de estados probador.estado](docs/fsm_probador_estado.png)](docs/fsm_probador_estado.svg)
+
+`psram.vhd` · `estado`
+
+[![Máquina de estados psram.estado](docs/fsm_psram_estado.png)](docs/fsm_psram_estado.svg)

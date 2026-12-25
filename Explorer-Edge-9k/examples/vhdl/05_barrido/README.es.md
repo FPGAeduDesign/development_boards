@@ -2,6 +2,8 @@
 
 [English](README.md)
 
+![Vista previa](docs/preview.png)
+
 Los LEDs se llenan de LD1 a LD8, se apagan y se llenan de LD8 a LD1. Enseña diseño estructural: un **divisor** marca el ritmo y un **registro de desplazamiento** mueve la luz, ambos con el mismo reloj de 27 MHz.
 
 ## Bloques
@@ -35,3 +37,9 @@ Los LEDs se llenan de LD1 a LD8, se apagan y se llenan de LD8 a LD1. Enseña dis
 ## Prueba tú
 
 Cambia `CICLOS_PASO` para que vaya más rápido o más lento.
+
+## Diagrama estructural
+
+Generado con la vista RTL de la extensión FPGAeduDesign HDL Workbench.
+
+[![Diagrama estructural](docs/estructura.png)](docs/estructura.svg)
