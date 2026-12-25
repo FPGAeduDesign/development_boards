@@ -78,11 +78,11 @@ begin
 
     -- Camino BSRAM: un solo cuadro de 160x120 dentro del chip (como el ejemplo 15)
     u_captura : entity work.captura_bsram
-        port map (pclk => cam_pclk, vsync => cam_vsync, href => cam_href, d => cam_data,
+        port map (clk => clk, pclk => cam_pclk, vsync => cam_vsync, href => cam_href, d => cam_data,
                   cambiar => sw(0), escribir => escribir, direccion => dir_e, pixel => nuevo);
 
     u_memoria : entity work.memoria
-        port map (reloj_e => cam_pclk, escribir => escribir, dir_e => dir_e, entra => nuevo,
+        port map (reloj_e => clk, escribir => escribir, dir_e => dir_e, entra => nuevo,
                   reloj_l => pixel, dir_l => dir_l, sale => bloque);
 
     process (x, y)

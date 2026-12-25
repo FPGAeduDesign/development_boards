@@ -7,6 +7,7 @@ library ieee;
 use ieee.std_logic_1164.all;
 
 -- Salida 320x240 (x"5A50", x"5B3C") a 34 cuadros/s (x"1180") con PCLK de 13,5 MHz (x"D304")
+-- Filtro contra el parpadeo de las lámparas: líneas que caben en 1/100 s (x"4FE3") y 1/120 s (x"50BD")
 package ov2640_tabla is
     type tabla_t is array (0 to 230) of std_logic_vector(15 downto 0);   -- registro y valor
     constant TABLA : tabla_t := (
@@ -17,7 +18,7 @@ package ov2640_tabla is
         x"4A81", x"2199", x"2440", x"2538", x"2682", x"4800", x"4900", x"5C00",
         x"6300", x"4600", x"4700", x"0C3A", x"5D55", x"5E7D", x"5F7D", x"6055",
         x"6170", x"6280", x"7C05", x"2080", x"2830", x"6C00", x"6D80", x"6E00",
-        x"7002", x"7194", x"73C1", x"3D34", x"5A57", x"4FBB", x"509C", x"FF00",
+        x"7002", x"7194", x"73C1", x"3D34", x"5A57", x"4FE3", x"50BD", x"FF00",
         x"E57F", x"F9C0", x"4124", x"E014", x"76FF", x"33A0", x"4220", x"4318",
         x"4C00", x"87D0", x"883F", x"D703", x"D910", x"D382", x"C808", x"C980",
         x"7C00", x"7D00", x"7C03", x"7D48", x"7D48", x"7C08", x"7D20", x"7D10",

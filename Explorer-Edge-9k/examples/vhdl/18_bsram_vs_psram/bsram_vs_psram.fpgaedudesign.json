@@ -10,6 +10,7 @@
         "src/ov2640.vhd",
         "src/psram.vhd",
         "src/linea.vhd",
+        "src/muestreo.vhd",
         "src/captura.vhd",
         "src/cuadros.vhd",
         "src/captura_bsram.vhd",

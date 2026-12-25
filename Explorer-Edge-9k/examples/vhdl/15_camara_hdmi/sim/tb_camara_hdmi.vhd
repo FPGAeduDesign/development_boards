@@ -31,11 +31,11 @@ begin
         port map (scl => scl, sda => sda, byte => byte, recibidos => n);
 
     captura : entity work.captura
-        port map (pclk => pclk, vsync => vsync, href => href, d => d, cambiar => '0',
+        port map (clk => clk, pclk => pclk, vsync => vsync, href => href, d => d, cambiar => '0',
                   escribir => escribir, direccion => dir_e, pixel => nuevo);
 
     memoria : entity work.memoria
-        port map (reloj_e => pclk, escribir => escribir, dir_e => dir_e, entra => nuevo,
+        port map (reloj_e => clk, escribir => escribir, dir_e => dir_e, entra => nuevo,
                   reloj_l => pclk, dir_l => dir_l, sale => visto);
 
     sccb : process

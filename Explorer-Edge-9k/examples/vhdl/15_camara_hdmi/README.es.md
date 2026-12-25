@@ -11,6 +11,7 @@ Muestra en el monitor lo que ve la cámara. La cámara entrega 320×240 a 34 cua
 
 ## Bloques
 
+- `muestreo.vhd`: lee la cámara con el reloj de 27 MHz, porque su PCLK no entra por un pin de reloj.
 - `ov2640.vhd` + `ov2640_tabla.vhd` + `i2c.vhd`: configuran la cámara.
 - `captura.vhd`: recibe los píxeles.
 - `memoria.vhd`: un cuadro; la cámara escribe y la pantalla lee.

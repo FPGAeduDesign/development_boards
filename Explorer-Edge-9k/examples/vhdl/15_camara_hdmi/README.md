@@ -11,6 +11,7 @@ Shows on the monitor what the camera sees. The camera delivers 320×240 at 34 fr
 
 ## Blocks
 
+- `muestreo.vhd`: reads the camera with the 27 MHz clock, because its PCLK does not come in on a clock pin.
 - `ov2640.vhd` + `ov2640_tabla.vhd` + `i2c.vhd`: set up the camera.
 - `captura.vhd`: receives the pixels.
 - `memoria.vhd`: one frame; the camera writes and the screen reads.

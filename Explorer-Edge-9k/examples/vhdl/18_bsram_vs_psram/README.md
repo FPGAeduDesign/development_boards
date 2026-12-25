@@ -25,6 +25,7 @@ The same camera with **both memories at once**, in one picture: the left half co
 
 - BSRAM path: `captura_bsram.vhd`, `memoria.vhd` (example 15).
 - PSRAM path: `cuadros.vhd`, `captura.vhd`, `linea.vhd`, `psram.vhd` (example 17).
+- `muestreo.vhd`: reads the camera with the 27 MHz clock, because its PCLK does not come in on a clock pin.
 - `comparador.vhd`: picks the side and draws the labels.
 - `bsram_vs_psram.vhd`: connects the blocks.
 

@@ -67,11 +67,11 @@ architecture rtl of cuadros is
 begin
     u_captura : entity work.captura
         generic map (ANCHO => ANCHO, ALTO => ALTO)
-        port map (pclk => pclk, vsync => vsync, href => href, d => d, cambiar => cambiar,
+        port map (clk => clk, pclk => pclk, vsync => vsync, href => href, d => d, cambiar => cambiar,
                   escribir => c_escribir, direccion => c_dir, dato => c_dato, aviso => c_aviso, numero => c_numero);
 
     u_entrada : entity work.linea
-        port map (reloj_e => pclk, escribir => c_escribir, dir_e => c_dir, entra => c_dato,
+        port map (reloj_e => clk, escribir => c_escribir, dir_e => c_dir, entra => c_dato,
                   reloj_l => clk, dir_l => w_sig, sale => w_dato);
 
     u_salida : entity work.linea

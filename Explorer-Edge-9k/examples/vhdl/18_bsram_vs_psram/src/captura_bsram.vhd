@@ -9,6 +9,7 @@ use ieee.numeric_std.all;
 
 entity captura_bsram is
     port (
+        clk         : in  std_logic;                       -- 27 MHz
         pclk        : in  std_logic;                       -- reloj que entrega la cámara
         vsync, href : in  std_logic;
         d           : in  std_logic_vector(7 downto 0);
@@ -24,14 +25,21 @@ architecture rtl of captura_bsram is
     signal d_r, primero           : std_logic_vector(7 downto 0) := (others => '0');
     signal segundo                : std_logic := '0';
     signal col, fila              : unsigned(9 downto 0) := (others => '0');
+    signal hay, vs_m, hr_m : std_logic;
+    signal d_m             : std_logic_vector(7 downto 0);
 begin
-    process (pclk)
+    u_muestreo : entity work.muestreo
+        port map (clk => clk, pclk => pclk, vsync => vsync, href => href, d => d,
+                  hay => hay, vs => vs_m, hr => hr_m, dato => d_m);
+
+    process (clk)
         variable f : unsigned(14 downto 0);
     begin
-        if rising_edge(pclk) then
-            vs_r <= vsync;  hr_r <= href;  d_r <= d;
-            vs_a <= vs_r;   hr_a <= hr_r;
+        if rising_edge(clk) then
             escribir <= '0';
+            if hay = '1' then                              -- llegó un byte
+            vs_r <= vs_m;  hr_r <= hr_m;  d_r <= d_m;
+            vs_a <= vs_r;   hr_a <= hr_r;
             if vs_r = '1' and vs_a = '0' then              -- cuadro nuevo
                 fila <= (others => '0');
             elsif hr_r = '0' and hr_a = '1' then           -- terminó una línea
@@ -57,6 +65,7 @@ begin
                         end if;
                     end if;
                 end if;
+            end if;
             end if;
         end if;
     end process;

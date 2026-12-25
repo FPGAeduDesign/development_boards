@@ -8,6 +8,7 @@ La cámara en un monitor a **1280×720 a 60 Hz**, sin *tearing*. La imagen de la
 
 ## Qué cambia respecto al ejemplo 17
 
+- `muestreo.vhd`: lee la cámara con el reloj de 27 MHz, porque su PCLK no entra por un pin de reloj.
 - `reloj.vhd`: 75,6 MHz de píxel y 378 MHz para enviar en serie.
 - `video.vhd`: los tiempos de 1280×720, sincronizados con la cámara.
 - `escala.vhd`: repite cada píxel y cada línea tres veces.

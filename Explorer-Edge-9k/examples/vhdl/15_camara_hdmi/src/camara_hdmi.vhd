@@ -59,11 +59,11 @@ begin
         port map (clk => clk, scl => cam_scl, sda => cam_sda);
 
     u_captura : entity work.captura
-        port map (pclk => cam_pclk, vsync => cam_vsync, href => cam_href, d => cam_data,
+        port map (clk => clk, pclk => cam_pclk, vsync => cam_vsync, href => cam_href, d => cam_data,
                   cambiar => sw, escribir => escribir, direccion => dir_e, pixel => nuevo);
 
     u_memoria : entity work.memoria
-        port map (reloj_e => cam_pclk, escribir => escribir, dir_e => dir_e, entra => nuevo,
+        port map (reloj_e => clk, escribir => escribir, dir_e => dir_e, entra => nuevo,
                   reloj_l => pixel, dir_l => dir_l, sale => visto);
 
     u_reloj : entity work.reloj

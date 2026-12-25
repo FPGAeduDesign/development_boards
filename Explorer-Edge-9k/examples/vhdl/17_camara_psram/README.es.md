@@ -15,6 +15,7 @@ Hay **tres cuadros** en la memoria: la cámara escribe en uno, el monitor muestr
 
 ## Bloques
 
+- `muestreo.vhd`: lee la cámara con el reloj de 27 MHz, porque su PCLK no entra por un pin de reloj.
 - `cuadros.vhd`: los tres cuadros y el reparto de la memoria.
 - `psram.vhd`: el controlador del ejemplo 16.
 - `captura.vhd` y `linea.vhd`: memorias de una línea entre relojes distintos.

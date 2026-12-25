@@ -15,6 +15,7 @@ There are **three frames** in memory: the camera writes one, the monitor shows a
 
 ## Blocks
 
+- `muestreo.vhd`: reads the camera with the 27 MHz clock, because its PCLK does not come in on a clock pin.
 - `cuadros.vhd`: the three frames and the memory sharing.
 - `psram.vhd`: the controller of example 16.
 - `captura.vhd` and `linea.vhd`: one-line memories between different clocks.

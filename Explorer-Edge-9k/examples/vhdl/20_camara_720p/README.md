@@ -8,6 +8,7 @@ The camera on a **1280×720 at 60 Hz** monitor, without tearing. The camera pict
 
 ## What changes from example 17
 
+- `muestreo.vhd`: reads the camera with the 27 MHz clock, because its PCLK does not come in on a clock pin.
 - `reloj.vhd`: 75.6 MHz pixel clock and 378 MHz for serial output.
 - `video.vhd`: 1280×720 timing, locked to the camera.
 - `escala.vhd`: repeats every pixel and line three times.

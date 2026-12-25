@@ -25,6 +25,7 @@ La misma cámara con **las dos memorias a la vez**, en una sola imagen: la mitad
 
 - Camino BSRAM: `captura_bsram.vhd`, `memoria.vhd` (ejemplo 15).
 - Camino PSRAM: `cuadros.vhd`, `captura.vhd`, `linea.vhd`, `psram.vhd` (ejemplo 17).
+- `muestreo.vhd`: lee la cámara con el reloj de 27 MHz, porque su PCLK no entra por un pin de reloj.
 - `comparador.vhd`: elige el lado y escribe los rótulos.
 - `bsram_vs_psram.vhd`: une los bloques.
 
