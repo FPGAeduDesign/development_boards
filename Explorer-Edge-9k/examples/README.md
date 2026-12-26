@@ -26,6 +26,7 @@ They run on open-source tools with the **FPGAeduDesign HDL Workbench** extension
 | [18 · BSRAM versus PSRAM](vhdl/18_bsram_vs_psram/) | VHDL |
 | [19 · microSD card](vhdl/19_microsd/) | VHDL |
 | [20 · Camera at 720p](vhdl/20_camara_720p/) | VHDL |
+| [22 · I2C scanner](vhdl/22_escaner_i2c/) | VHDL |
 
 ## Layout of each example
 

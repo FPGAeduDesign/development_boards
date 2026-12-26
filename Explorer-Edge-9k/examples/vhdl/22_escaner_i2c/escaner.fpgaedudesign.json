@@ -1,0 +1,30 @@
+{
+    "name": "escaner",
+    "language": "vhdl",
+    "board": "explorer-edge-9k-v1",
+    "top": "escaner",
+    "includedFiles": [
+        "src/placa.vhd",
+        "src/divisor.vhd",
+        "src/display.vhd",
+        "src/i2c.vhd",
+        "src/transmisor.vhd",
+        "src/informe.vhd",
+        "src/resultados.vhd",
+        "src/escaner.vhd"
+    ],
+    "constraintsFile": "pins.cst",
+    "programMode": "ram",
+    "testBenches": [
+        "sim/esclavo_i2c.vhd",
+        "sim/tb_escaner.vhd"
+    ],
+    "ghdlOptions": [
+        "--std=08"
+    ],
+    "vhdlFrontend": "auto",
+    "simulation": {
+        "top": "tb_escaner",
+        "stopTime": "1ms"
+    }
+}
