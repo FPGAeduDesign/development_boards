@@ -8,7 +8,7 @@ Measures the voltage on input **A0** ten times per second and shows it on an OLE
 
 ## What you need
 
-- An **SSD1306 I2C 128×64** OLED on the I2C header (VCC to 3V3, GND, SCL, SDA).
+- An **SSD1306 I2C** OLED on the I2C header (GND, VCC to 3V3, SCL, SDA). It is set up for the **128×32** one (0.91"); for the **128×64** one (0.96") change `OLED_FILAS` to `64` in `src/placa.vhd`.
 - Something to measure on **A0**: a potentiometer between 3V3 and GND, or a wire to 3V3 or GND. **Do not exceed 3.3 V.**
 
 ## Blocks
@@ -19,6 +19,8 @@ Measures the voltage on input **A0** ten times per second and shows it on an OLE
 - `oled.vhd` and `pantalla.vhd`: send and draw the image.
 - `display.vhd`, `deco7seg.vhd`, `divisor.vhd`: those of the counter.
 - `adc_oled.vhd`: connects the blocks.
+
+Some OLED modules do not answer when the lines are only released to the board's resistors. That is why `i2c.vhd` has the `FUERTE` option, which the OLED uses: it also drives the high level and releases SDA only while the screen answers. The ADC stays open-drain.
 
 ## Pins
 

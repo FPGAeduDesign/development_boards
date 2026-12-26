@@ -8,7 +8,7 @@ use ieee.std_logic_1164.all;
 use ieee.numeric_std.all;
 
 entity oled is
-    generic (CUARTO : positive; CICLOS_ARRANQUE : positive);
+    generic (CUARTO : positive; CICLOS_ARRANQUE : positive; FILAS : positive := 64);
     port (
         clk   : in    std_logic;
         x     : out   unsigned(6 downto 0);            -- byte que se está pidiendo
@@ -22,10 +22,23 @@ end entity;
 architecture rtl of oled is
     type lista_t is array (natural range <>) of std_logic_vector(7 downto 0);
     -- 0x78: dirección; 0x00: siguen comandos
+    constant PAGINAS  : positive := FILAS / 8;
+
+    function byte (valor : natural) return std_logic_vector is
+    begin
+        return std_logic_vector(to_unsigned(valor, 8));
+    end function;
+
+    function patillas return std_logic_vector is       -- cómo está cableado el panel
+    begin
+        if FILAS = 32 then return x"02"; end if;
+        return x"12";
+    end function;
+
     constant PREPARAR : lista_t(0 to 25) := (
-        x"78", x"00", x"AE", x"D5", x"80", x"A8", x"3F", x"D3", x"00", x"40", x"8D", x"14", x"20",
-        x"00", x"A1", x"C8", x"DA", x"12", x"81", x"CF", x"D9", x"F1", x"DB", x"40", x"A6", x"AF");
-    constant ORIGEN   : lista_t(0 to 7) := (x"78", x"00", x"21", x"00", x"7F", x"22", x"00", x"07");
+        x"78", x"00", x"AE", x"D5", x"80", x"A8", byte(FILAS - 1), x"D3", x"00", x"40", x"8D", x"14", x"20",
+        x"00", x"A1", x"C8", x"DA", patillas, x"81", x"CF", x"D9", x"F1", x"DB", x"40", x"A6", x"AF");
+    constant ORIGEN   : lista_t(0 to 7) := (x"78", x"00", x"21", x"00", x"7F", x"22", x"00", byte(PAGINAS - 1));
 
     type estados is (ARRANQUE, INICIO, ENVIAR, PARADA);
     type bloques is (B_PREPARAR, B_ORIGEN, B_DIBUJO);
@@ -55,7 +68,7 @@ begin
                 fin <= n = ORIGEN'high;
             when B_DIBUJO =>                                      -- 0x40: siguen 1024 datos
                 if n = 0 then dato <= x"78"; elsif n = 1 then dato <= x"40"; else dato <= px; end if;
-                fin <= n = 1025;
+                fin <= n = 128 * PAGINAS + 1;
         end case;
     end process;
 
@@ -97,7 +110,7 @@ begin
     end process;
 
     u_i2c : entity work.i2c
-        generic map (CUARTO => CUARTO)
+        generic map (CUARTO => CUARTO, FUERTE => true)
         port map (clk => clk, pedir => pedir, op => op, dato => dato, ack => '0',
                   listo => listo, leido => open, scl => scl, sda => sda);
 end architecture;

@@ -5,10 +5,11 @@
 \cabecera{12}{ADC en una pantalla OLED}
 \begin{lamina}
 \begin{tikzpicture}[font=\small]
-\fill[black!90, rounded corners=3pt] (0,0) rectangle (5.2,2.6);
-\node[text=cyan!50, font=\ttfamily\Large] at (2.6,1.7) {1.650 V};
-\draw[cyan!50] (0.5,0.5) rectangle (4.7,0.95); \fill[cyan!50] (0.55,0.55) rectangle (2.6,0.9);
-\node[font=\scriptsize] at (2.6,-0.35) {OLED SSD1306 (ilustración)};
+\fill[black!90, rounded corners=3pt] (0,0) rectangle (5.2,1.9);
+\node[text=cyan!50, font=\ttfamily\scriptsize] at (2.6,1.62) {ADC A0};
+\node[text=cyan!50, font=\ttfamily\Large] at (2.6,1.0) {1.650 V};
+\fill[cyan!50] (0.5,0.22) rectangle (2.6,0.45);
+\node[font=\scriptsize] at (2.6,-0.35) {OLED SSD1306 128×32 (ilustración)};
 \node[bare7seg, circuitikz/seven seg/value=1, circuitikz/seven seg/dot=on, circuitikz/seven seg/box=off] at (7.3,1.3) {};
 \foreach \v [count=\i] in {6,5,0} \node[bare7seg, circuitikz/seven seg/value=\v, circuitikz/seven seg/dot=none, circuitikz/seven seg/box=off] at (7.3+0.68*\i,1.3) {};
 \end{tikzpicture}

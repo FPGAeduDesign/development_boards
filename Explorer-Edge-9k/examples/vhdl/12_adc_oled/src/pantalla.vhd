@@ -1,5 +1,5 @@
 -- FPGAeduDesign · Explorer Edge-9k V1.0
--- 12 · Qué se dibuja en cada byte de la OLED (128 columnas x 8 páginas)
+-- 12 · Qué se dibuja en cada byte de la OLED (128 columnas x 4 u 8 páginas)
 -- Roly S. Gutierrez Benito · MIT
 -- Guía: https://github.com/FPGAeduDesign/development_boards
 
@@ -8,6 +8,7 @@ use ieee.std_logic_1164.all;
 use ieee.numeric_std.all;
 
 entity pantalla is
+    generic (FILAS : positive := 64);
     port (
         x   : in  unsigned(6 downto 0);                -- columna
         pag : in  unsigned(2 downto 0);                -- franja de 8 píxeles
@@ -18,6 +19,15 @@ entity pantalla is
 end entity;
 
 architecture rtl of pantalla is
+    type paginas_t is record titulo, alta, baja, barra : natural range 0 to 7; end record;
+
+    function reparto return paginas_t is              -- qué página ocupa cada cosa
+    begin
+        if FILAS = 32 then return (0, 1, 2, 3); end if;
+        return (1, 3, 4, 6);
+    end function;
+
+    constant P : paginas_t := reparto;
     -- Letras de 5x7, una columna por byte: 0-9, espacio, punto, V, A, D, C
     type fuente_t is array (0 to 79) of std_logic_vector(7 downto 0);
     constant FUENTE : fuente_t := (
@@ -51,7 +61,7 @@ begin
         px    <= x"00";
         pos   := to_integer(x);
         letra := 10;
-        if pag = 1 then                                -- título "ADC A0"
+        if pag = P.titulo then                                -- título "ADC A0"
             case pos / 8 is
                 when 5      => letra := 13;
                 when 6      => letra := 14;
@@ -61,7 +71,7 @@ begin
                 when others => letra := 10;
             end case;
             px <= columna(letra, pos mod 8);
-        elsif (pag = 3 or pag = 4) and pos >= 8 and pos < 120 then  -- "1.650 V" al doble
+        elsif (pag = P.alta or pag = P.baja) and pos >= 8 and pos < 120 then  -- "1.650 V" al doble
             case (pos - 8) / 16 is
                 when 0      => letra := to_integer(bcd(15 downto 12));
                 when 1      => letra := 11;
@@ -72,12 +82,12 @@ begin
                 when others => letra := 10;
             end case;
             g := columna(letra, ((pos - 8) mod 16) / 2);
-            if pag = 3 then
+            if pag = P.alta then
                 px <= doble(g(3 downto 0));
             else
                 px <= doble(g(7 downto 4));
             end if;
-        elsif pag = 6 and pos < to_integer(mv(11 downto 5)) then    -- barra: 1 columna = 32 mV
+        elsif pag = P.barra and pos < to_integer(mv(11 downto 5)) then    -- barra: 1 columna = 32 mV
             px <= x"7E";
         end if;
     end process;

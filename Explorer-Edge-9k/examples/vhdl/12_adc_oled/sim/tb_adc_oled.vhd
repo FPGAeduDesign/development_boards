@@ -2,6 +2,7 @@
 
 library ieee;
 use ieee.std_logic_1164.all;
+use work.placa.all;
 
 entity tb_adc_oled is
 end entity;
@@ -48,8 +49,8 @@ begin
     begin
         wait until n = 3;
         assert byte = x"AE" report "La OLED no recibe su preparación" severity failure;
-        wait until n = 1026 for 5 ms;                                   -- 0x78, 0x40 y 1024 datos
-        assert n = 1026 report "No llega la imagen completa" severity failure;
+        wait until n = 16 * OLED_FILAS + 2 for 5 ms;                    -- 0x78, 0x40 y la imagen
+        assert n = 16 * OLED_FILAS + 2 report "No llega la imagen completa" severity failure;
         -- 1.650: el primer dígito lleva punto
         assert visto = (x"86", x"7D", x"6D", x"3F") report "Se esperaba 1.650" severity failure;
         report "Prueba terminada";

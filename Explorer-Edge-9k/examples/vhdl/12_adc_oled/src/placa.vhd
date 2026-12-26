@@ -5,4 +5,5 @@
 
 package placa is
     constant CLK_HZ : positive := 27_000_000;  -- reloj de la Explorer Edge-9k
+    constant OLED_FILAS : positive := 32;      -- 32 (pantalla de 0,91") o 64 (la de 0,96")
 end package;

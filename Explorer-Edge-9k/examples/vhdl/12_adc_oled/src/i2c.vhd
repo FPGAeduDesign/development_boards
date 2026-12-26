@@ -8,7 +8,10 @@ use ieee.std_logic_1164.all;
 use ieee.numeric_std.all;
 
 entity i2c is
-    generic (CUARTO : positive);                      -- ciclos de reloj por cuarto de bit
+    generic (
+        CUARTO : positive;                            -- ciclos de reloj por cuarto de bit
+        FUERTE : boolean := false                     -- '1' forzado en vez de soltar la línea
+    );
     port (
         clk    : in    std_logic;
         pedir  : in    std_logic;                     -- '1' con una operación válida
@@ -31,6 +34,7 @@ architecture rtl of i2c is
     signal trama          : std_logic_vector(8 downto 0) := (others => '1');
     signal entra          : std_logic_vector(8 downto 0) := (others => '1');
     signal scl_o, sda_o   : std_logic := '1';
+    signal soltar         : boolean;                  -- le toca hablar al otro por SDA
 begin
     process (clk)
     begin
@@ -90,8 +94,11 @@ begin
         end if;
     end process;
 
-    scl   <= '0' when scl_o = '0' else 'Z';
-    sda   <= '0' when sda_o = '0' else 'Z';
+    -- Con FUERTE se maneja el '1' (algunas OLED no responden solo con el pull-up)
+    soltar <= ocupado = '1' and ((tipo = "01" and bits = 8) or (tipo = "10" and bits /= 8));
+
+    scl   <= '0' when scl_o = '0' else '1' when FUERTE else 'Z';
+    sda   <= 'Z' when FUERTE and soltar else '0' when sda_o = '0' else '1' when FUERTE else 'Z';
     listo <= not ocupado;
     leido <= entra(8 downto 1);
 end architecture;

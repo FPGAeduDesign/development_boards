@@ -8,7 +8,7 @@ Mide el voltaje de la entrada **A0** diez veces por segundo y lo muestra en una 
 
 ## Qué necesitas
 
-- Una pantalla OLED **SSD1306 I2C de 128×64** en el header I2C (VCC a 3V3, GND, SCL, SDA).
+- Una pantalla OLED **SSD1306 I2C** en el header I2C (GND, VCC a 3V3, SCL, SDA). Viene ajustado para la de **128×32** (0,91"); para la de **128×64** (0,96") cambia `OLED_FILAS` a `64` en `src/placa.vhd`.
 - Algo que medir en **A0**: un potenciómetro entre 3V3 y GND, o un cable a 3V3 o GND. **No pases de 3,3 V.**
 
 ## Bloques
@@ -19,6 +19,8 @@ Mide el voltaje de la entrada **A0** diez veces por segundo y lo muestra en una 
 - `oled.vhd` y `pantalla.vhd`: envían y dibujan la imagen.
 - `display.vhd`, `deco7seg.vhd`, `divisor.vhd`: los del contador.
 - `adc_oled.vhd`: une los bloques.
+
+Algunos módulos OLED no responden si las líneas solo se sueltan hacia las resistencias de la placa. Por eso `i2c.vhd` tiene la opción `FUERTE`, que la OLED usa: también fuerza el nivel alto y suelta SDA únicamente cuando contesta la pantalla. El ADC sigue en drenador abierto.
 
 ## Pines
 

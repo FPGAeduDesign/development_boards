@@ -48,10 +48,11 @@ begin
         port map (clk => clk, empezar => nuevo, num => mv, bcd => bcd);
 
     u_pantalla : entity work.pantalla
+        generic map (FILAS => OLED_FILAS)
         port map (x => x, pag => pag, bcd => bcd, mv => mv, px => px);
 
     u_oled : entity work.oled
-        generic map (CUARTO => CUARTO, CICLOS_ARRANQUE => CICLOS_ARRANQUE)
+        generic map (CUARTO => CUARTO, CICLOS_ARRANQUE => CICLOS_ARRANQUE, FILAS => OLED_FILAS)
         port map (clk => clk, x => x, pag => pag, px => px, scl => oled_scl, sda => oled_sda);
 
     u_display : entity work.display
