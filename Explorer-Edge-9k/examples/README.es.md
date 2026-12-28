@@ -2,40 +2,89 @@
 
 [English](README.md)
 
-Funcionan con herramientas libres y la extensión **FPGAeduDesign HDL Workbench** para VS Code. Abre la carpeta de un ejemplo y pulsa **Build and Program**.
+**21 proyectos en VHDL**, de la primera compuerta a la cámara por HDMI. Se compilan y cargan con herramientas libres desde VS Code.
 
-| Ejemplo | Lenguaje |
+Instala la extensión [FPGAeduDesign HDL Workbench](https://github.com/FPGAeduDesign/FPGAeduDesign_VSCode), abre la carpeta de un ejemplo y pulsa **Build and Program**.
+
+## Nivel 1 · Lógica y primeros tiempos
+
+<table>
+<tr>
+<td width="33%" valign="top"><a href="vhdl/01_interruptores/README.es.md"><img src="vhdl/01_interruptores/docs/portada.png" alt="Interruptores → LEDs"></a><br><b><a href="vhdl/01_interruptores/README.es.md">01 · Interruptores → LEDs</a></b><br><sub>Entradas y salidas</sub></td>
+<td width="33%" valign="top"><a href="vhdl/02_compuertas/README.es.md"><img src="vhdl/02_compuertas/docs/portada.png" alt="Compuertas lógicas"></a><br><b><a href="vhdl/02_compuertas/README.es.md">02 · Compuertas lógicas</a></b><br><sub>AND, OR, XOR y sus negadas</sub></td>
+<td width="33%" valign="top"><a href="vhdl/03_binario_display/README.es.md"><img src="vhdl/03_binario_display/docs/portada.png" alt="Binario a display"></a><br><b><a href="vhdl/03_binario_display/README.es.md">03 · Binario a display</a></b><br><sub>Decodificador de 7 segmentos</sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a href="vhdl/04_parpadeo/README.es.md"><img src="vhdl/04_parpadeo/docs/portada.png" alt="Parpadeo de un LED"></a><br><b><a href="vhdl/04_parpadeo/README.es.md">04 · Parpadeo de un LED</a></b><br><sub>Dividir el reloj</sub></td>
+<td width="33%"></td>
+<td width="33%"></td>
+</tr>
+</table>
+
+## Nivel 2 · Circuitos secuenciales
+
+<table>
+<tr>
+<td width="33%" valign="top"><a href="vhdl/05_barrido/README.es.md"><img src="vhdl/05_barrido/docs/portada.png" alt="Barrido de 8 LEDs"></a><br><b><a href="vhdl/05_barrido/README.es.md">05 · Barrido de 8 LEDs</a></b><br><sub>Registro de desplazamiento</sub></td>
+<td width="33%" valign="top"><a href="vhdl/06_contador/README.es.md"><img src="vhdl/06_contador/docs/portada.png" alt="Contador en el display"></a><br><b><a href="vhdl/06_contador/README.es.md">06 · Contador en el display</a></b><br><sub>BCD y multiplexado</sub></td>
+<td width="33%" valign="top"><a href="vhdl/07_pulsadores/README.es.md"><img src="vhdl/07_pulsadores/docs/portada.png" alt="Contador manual"></a><br><b><a href="vhdl/07_pulsadores/README.es.md">07 · Contador manual</a></b><br><sub>Antirrebote de botones</sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a href="vhdl/08_rgb_pwm/README.es.md"><img src="vhdl/08_rgb_pwm/docs/portada.png" alt="LED RGB con PWM"></a><br><b><a href="vhdl/08_rgb_pwm/README.es.md">08 · LED RGB con PWM</a></b><br><sub>Brillo y mezcla de color</sub></td>
+<td width="33%" valign="top"><a href="vhdl/09_semaforo/README.es.md"><img src="vhdl/09_semaforo/docs/portada.png" alt="Semáforo"></a><br><b><a href="vhdl/09_semaforo/README.es.md">09 · Semáforo</a></b><br><sub>Máquina de estados</sub></td>
+<td width="33%"></td>
+</tr>
+</table>
+
+## Nivel 3 · Comunicación y memorias
+
+<table>
+<tr>
+<td width="33%" valign="top"><a href="vhdl/10_uart_tx/README.es.md"><img src="vhdl/10_uart_tx/docs/portada.png" alt="UART: transmitir"></a><br><b><a href="vhdl/10_uart_tx/README.es.md">10 · UART: transmitir</a></b><br><sub>De la FPGA a la PC</sub></td>
+<td width="33%" valign="top"><a href="vhdl/11_uart_rx/README.es.md"><img src="vhdl/11_uart_rx/docs/portada.png" alt="UART: recibir"></a><br><b><a href="vhdl/11_uart_rx/README.es.md">11 · UART: recibir</a></b><br><sub>De la PC a la FPGA</sub></td>
+<td width="33%" valign="top"><a href="vhdl/12_adc_oled/README.es.md"><img src="vhdl/12_adc_oled/docs/portada.png" alt="ADC en OLED"></a><br><b><a href="vhdl/12_adc_oled/README.es.md">12 · ADC en OLED</a></b><br><sub>Leer un voltaje</sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a href="vhdl/13_flash_spi/README.es.md"><img src="vhdl/13_flash_spi/docs/portada.png" alt="Flash SPI"></a><br><b><a href="vhdl/13_flash_spi/README.es.md">13 · Flash SPI</a></b><br><sub>Protocolo SPI</sub></td>
+<td width="33%" valign="top"><a href="vhdl/16_psram/README.es.md"><img src="vhdl/16_psram/docs/portada.png" alt="Prueba de la PSRAM"></a><br><b><a href="vhdl/16_psram/README.es.md">16 · Prueba de la PSRAM</a></b><br><sub>8 MB de memoria interna</sub></td>
+<td width="33%" valign="top"><a href="vhdl/19_microsd/README.es.md"><img src="vhdl/19_microsd/docs/portada.png" alt="Tarjeta microSD"></a><br><b><a href="vhdl/19_microsd/README.es.md">19 · Tarjeta microSD</a></b><br><sub>Leer un sector</sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a href="vhdl/22_escaner_i2c/README.es.md"><img src="vhdl/22_escaner_i2c/docs/portada.png" alt="Escáner I2C"></a><br><b><a href="vhdl/22_escaner_i2c/README.es.md">22 · Escáner I2C</a></b><br><sub>Encontrar dispositivos</sub></td>
+<td width="33%"></td>
+<td width="33%"></td>
+</tr>
+</table>
+
+## Nivel 4 · Video y cámara
+
+<table>
+<tr>
+<td width="33%" valign="top"><a href="vhdl/14_hdmi_barras/README.es.md"><img src="vhdl/14_hdmi_barras/docs/portada.png" alt="HDMI: barras de color"></a><br><b><a href="vhdl/14_hdmi_barras/README.es.md">14 · HDMI: barras de color</a></b><br><sub>Generar video</sub></td>
+<td width="33%" valign="top"><a href="vhdl/15_camara_hdmi/README.es.md"><img src="vhdl/15_camara_hdmi/docs/portada.png" alt="Cámara en el monitor"></a><br><b><a href="vhdl/15_camara_hdmi/README.es.md">15 · Cámara en el monitor</a></b><br><sub>Capturar una OV2640</sub></td>
+<td width="33%" valign="top"><a href="vhdl/17_camara_psram/README.es.md"><img src="vhdl/17_camara_psram/docs/portada.png" alt="Cámara sin tearing"></a><br><b><a href="vhdl/17_camara_psram/README.es.md">17 · Cámara sin tearing</a></b><br><sub>Triple memoria de cuadro</sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a href="vhdl/18_bsram_vs_psram/README.es.md"><img src="vhdl/18_bsram_vs_psram/docs/portada.png" alt="BSRAM contra PSRAM"></a><br><b><a href="vhdl/18_bsram_vs_psram/README.es.md">18 · BSRAM contra PSRAM</a></b><br><sub>Comparar memorias</sub></td>
+<td width="33%" valign="top"><a href="vhdl/20_camara_720p/README.es.md"><img src="vhdl/20_camara_720p/docs/portada.png" alt="Cámara a 720p"></a><br><b><a href="vhdl/20_camara_720p/README.es.md">20 · Cámara a 720p</a></b><br><sub>Video en alta resolución</sub></td>
+<td width="33%"></td>
+</tr>
+</table>
+
+## Buscar por periférico
+
+| Periférico | Ejemplos |
 |---|---|
-| [01 · Interruptores → LEDs](vhdl/01_interruptores/) | VHDL |
-| [02 · Compuertas lógicas](vhdl/02_compuertas/) | VHDL |
-| [03 · Binario a display](vhdl/03_binario_display/) | VHDL |
-| [04 · Parpadeo de un LED](vhdl/04_parpadeo/) | VHDL |
-| [05 · Barrido de 8 LEDs](vhdl/05_barrido/) | VHDL |
-| [06 · Contador en el display](vhdl/06_contador/) | VHDL |
-| [07 · Contador manual](vhdl/07_pulsadores/) | VHDL |
-| [08 · LED RGB con PWM](vhdl/08_rgb_pwm/) | VHDL |
-| [09 · Semáforo](vhdl/09_semaforo/) | VHDL |
-| [10 · UART: transmitir](vhdl/10_uart_tx/) | VHDL |
-| [11 · UART: recibir](vhdl/11_uart_rx/) | VHDL |
-| [12 · ADC en OLED](vhdl/12_adc_oled/) | VHDL |
-| [13 · Flash SPI](vhdl/13_flash_spi/) | VHDL |
-| [14 · HDMI: barras de color](vhdl/14_hdmi_barras/) | VHDL |
-| [15 · Cámara OV2640 en el monitor](vhdl/15_camara_hdmi/) | VHDL |
-| [16 · Prueba de la PSRAM](vhdl/16_psram/) | VHDL |
-| [17 · Cámara sin tearing (con la PSRAM)](vhdl/17_camara_psram/) | VHDL |
-| [18 · BSRAM contra PSRAM](vhdl/18_bsram_vs_psram/) | VHDL |
-| [19 · Tarjeta microSD](vhdl/19_microsd/) | VHDL |
-| [20 · Cámara a 720p](vhdl/20_camara_720p/) | VHDL |
-| [22 · Escáner I2C](vhdl/22_escaner_i2c/) | VHDL |
-
-## Estructura de cada ejemplo
-
-```
-NN_nombre/
-├── src/          
-├── sim/          
-├── docs/         
-├── pins.cst
-├── README.md
-└── README.es.md
-```
+| LEDs | [01](vhdl/01_interruptores/README.es.md "Interruptores → LEDs") · [02](vhdl/02_compuertas/README.es.md "Compuertas lógicas") · [04](vhdl/04_parpadeo/README.es.md "Parpadeo de un LED") · [05](vhdl/05_barrido/README.es.md "Barrido de 8 LEDs") · [16](vhdl/16_psram/README.es.md "Prueba de la PSRAM") |
+| Interruptores DIP | [01](vhdl/01_interruptores/README.es.md "Interruptores → LEDs") · [02](vhdl/02_compuertas/README.es.md "Compuertas lógicas") · [03](vhdl/03_binario_display/README.es.md "Binario a display") · [06](vhdl/06_contador/README.es.md "Contador en el display") · [13](vhdl/13_flash_spi/README.es.md "Flash SPI") · [15](vhdl/15_camara_hdmi/README.es.md "Cámara en el monitor") · [16](vhdl/16_psram/README.es.md "Prueba de la PSRAM") · [17](vhdl/17_camara_psram/README.es.md "Cámara sin tearing") · [18](vhdl/18_bsram_vs_psram/README.es.md "BSRAM contra PSRAM") · [19](vhdl/19_microsd/README.es.md "Tarjeta microSD") · [20](vhdl/20_camara_720p/README.es.md "Cámara a 720p") |
+| Pulsadores | [06](vhdl/06_contador/README.es.md "Contador en el display") · [07](vhdl/07_pulsadores/README.es.md "Contador manual") · [08](vhdl/08_rgb_pwm/README.es.md "LED RGB con PWM") · [09](vhdl/09_semaforo/README.es.md "Semáforo") · [19](vhdl/19_microsd/README.es.md "Tarjeta microSD") |
+| Display de 7 segmentos | [03](vhdl/03_binario_display/README.es.md "Binario a display") · [06](vhdl/06_contador/README.es.md "Contador en el display") · [07](vhdl/07_pulsadores/README.es.md "Contador manual") · [09](vhdl/09_semaforo/README.es.md "Semáforo") · [11](vhdl/11_uart_rx/README.es.md "UART: recibir") · [12](vhdl/12_adc_oled/README.es.md "ADC en OLED") · [13](vhdl/13_flash_spi/README.es.md "Flash SPI") · [16](vhdl/16_psram/README.es.md "Prueba de la PSRAM") · [19](vhdl/19_microsd/README.es.md "Tarjeta microSD") · [22](vhdl/22_escaner_i2c/README.es.md "Escáner I2C") |
+| LED RGB | [08](vhdl/08_rgb_pwm/README.es.md "LED RGB con PWM") · [09](vhdl/09_semaforo/README.es.md "Semáforo") |
+| UART | [10](vhdl/10_uart_tx/README.es.md "UART: transmitir") · [11](vhdl/11_uart_rx/README.es.md "UART: recibir") · [19](vhdl/19_microsd/README.es.md "Tarjeta microSD") · [22](vhdl/22_escaner_i2c/README.es.md "Escáner I2C") |
+| OLED | [12](vhdl/12_adc_oled/README.es.md "ADC en OLED") · [22](vhdl/22_escaner_i2c/README.es.md "Escáner I2C") |
+| ADC | [12](vhdl/12_adc_oled/README.es.md "ADC en OLED") · [22](vhdl/22_escaner_i2c/README.es.md "Escáner I2C") |
+| Flash SPI | [13](vhdl/13_flash_spi/README.es.md "Flash SPI") |
+| PSRAM | [16](vhdl/16_psram/README.es.md "Prueba de la PSRAM") · [17](vhdl/17_camara_psram/README.es.md "Cámara sin tearing") · [18](vhdl/18_bsram_vs_psram/README.es.md "BSRAM contra PSRAM") · [20](vhdl/20_camara_720p/README.es.md "Cámara a 720p") |
+| microSD | [19](vhdl/19_microsd/README.es.md "Tarjeta microSD") |
+| HDMI | [14](vhdl/14_hdmi_barras/README.es.md "HDMI: barras de color") · [15](vhdl/15_camara_hdmi/README.es.md "Cámara en el monitor") · [17](vhdl/17_camara_psram/README.es.md "Cámara sin tearing") · [18](vhdl/18_bsram_vs_psram/README.es.md "BSRAM contra PSRAM") · [20](vhdl/20_camara_720p/README.es.md "Cámara a 720p") |
+| Cámara OV2640 | [15](vhdl/15_camara_hdmi/README.es.md "Cámara en el monitor") · [17](vhdl/17_camara_psram/README.es.md "Cámara sin tearing") · [18](vhdl/18_bsram_vs_psram/README.es.md "BSRAM contra PSRAM") · [20](vhdl/20_camara_720p/README.es.md "Cámara a 720p") |

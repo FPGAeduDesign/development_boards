@@ -1,20 +1,60 @@
 # 07 · Contador manual
 
-[English](README.md)
+[English](README.md) · [← 06](../06_contador/README.es.md) · [Todos los ejemplos](../../README.es.md) · [08 →](../08_rgb_pwm/README.es.md)
 
-![Vista previa](docs/preview.png)
+<img src="docs/portada.png" width="600" alt="Contador manual">
 
-SW1 suma 1, SW2 resta 1 y los dos a la vez ponen el contador en 0000. Enseña **antirrebote**: un pulsador mecánico cambia muchas veces al presionarlo, y sin filtro contaría varias.
+**Nivel 2** · VHDL · usa SW1, SW2 y el display
 
-## Bloques
+## Qué verás en tu placa
 
-- `placa.vhd`: la frecuencia del reloj de la placa; los tiempos se calculan a partir de ella.
-- `display.vhd`: muestra cuatro dígitos por turnos.
-- `antirrebote.vhd`: filtra un pulsador y genera un pulso por cada presión.
-- `bcd.vhd` y `deco7seg.vhd`: los mismos del contador anterior.
-- `pulsadores.vhd`: une los bloques.
+**SW1** suma 1, **SW2** resta 1 y los dos a la vez vuelven a **0000**.
 
-## Pines
+## Qué aprendes
+
+- **Antirrebote:** un pulsador cambia muchas veces al presionarlo; sin filtro contaría varias.
+- Contar en **BCD**, un dígito decimal en cada grupo de 4 bits.
+- Mostrar cuatro dígitos por turnos (multiplexado).
+
+## Cómo usarlo
+
+1. Abre esta carpeta en VS Code con [FPGAeduDesign HDL Workbench](https://github.com/FPGAeduDesign/FPGAeduDesign_VSCode).
+2. Conecta la placa por USB.
+3. Pulsa **Build and Program** (carga en SRAM).
+
+> [!NOTE]
+> En la V1.0, SW1 y SW2 comparten línea con LD3 y LD4: es normal que se enciendan.
+
+## En la simulación
+
+Cada pulsación rebota varias veces antes de quedarse quieta: el filtro cuenta solo una.
+
+![Ondas del testbench](docs/ondas.png)
+
+## Cómo está armado
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/estructura-oscuro.png">
+  <img src="docs/estructura.png" alt="Diagrama estructural">
+</picture>
+
+[Abrir en grande (SVG)](docs/estructura.svg)
+
+| Archivo | Qué hace |
+|---|---|
+| `pulsadores.vhd` | Une los bloques |
+| `antirrebote.vhd` | Un pulso por cada presión |
+| `bcd.vhd` · `deco7seg.vhd` | Cuenta y convierte a segmentos |
+| `display.vhd` | Muestra los cuatro dígitos por turnos |
+| `placa.vhd` | Frecuencia del reloj de la placa |
+
+<details><summary><b>Cómo funciona, en figuras</b></summary>
+
+<img src="docs/preview.png" width="620" alt="Figuras">
+
+</details>
+
+<details><summary><b>Pines</b></summary>
 
 | Señal | En la placa | Pin | Voltaje |
 |---|---|---|---|
@@ -34,15 +74,4 @@ SW1 suma 1, SW2 resta 1 y los dos a la vez ponen el contador en 0000. Enseña **
 | `dig[2]` | DIG3 | 3 | 1.8 V |
 | `dig[3]` | DIG4 | 4 | 1.8 V |
 
-## Cómo usarlo
-
-1. Abre esta carpeta en VS Code con **FPGAeduDesign HDL Workbench**.
-2. Pulsa **Build and Program** (carga en SRAM).
-
-En la V1.0, SW1 y SW2 comparten línea con LD3 y LD4: es normal que se enciendan.
-
-## Diagrama estructural
-
-Generado con la vista RTL de la extensión FPGAeduDesign HDL Workbench.
-
-[![Diagrama estructural](docs/estructura.png)](docs/estructura.svg)
+</details>

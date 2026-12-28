@@ -1,17 +1,50 @@
 # 03 · Binary to display
 
-[Español](README.es.md)
+[Español](README.es.md) · [← 02](../02_compuertas/README.md) · [All examples](../../README.md) · [04 →](../04_parpadeo/README.md)
 
-![Preview (in Spanish)](docs/preview.png)
+<img src="docs/portada.png" width="600" alt="Binary to display">
+
+**Level 1** · VHDL · uses DIP switches and display
 
 The four switches form a binary number and the display shows it in hexadecimal, from 0 to F. **DIP 1 is the most significant bit**: ON, OFF, ON, OFF is `1010`, shown as **A**. It teaches a **decoder** and using one block inside another.
 
-## Blocks
+## What you learn
+
+- Writing a 7-segment decoder.
+- Using one block inside another.
+
+## How to use it
+
+1. Open this folder in VS Code with **FPGAeduDesign HDL Workbench**.
+2. Press **Build and Program** (loads SRAM).
+
+## In the simulation
+
+![Testbench waveforms](docs/ondas.png)
+
+## How it is built
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/estructura-oscuro.png">
+  <img src="docs/estructura.png" alt="Structural diagram">
+</picture>
+
+[Open full size (SVG)](docs/estructura.svg)
 
 - `deco7seg.vhd`: 4-bit number to segments.
 - `binario_display.vhd`: connects switches, decoder and display.
 
-## Pins
+## Try it
+
+Change `dig` to show the number on another digit, or on all four.
+
+<details><summary><b>How it works, in figures (in Spanish)</b></summary>
+
+<img src="docs/preview.png" width="620" alt="Figures">
+
+</details>
+
+<details><summary><b>Pins</b></summary>
 
 | Signal | On the board | Pin | Voltage |
 |---|---|---|---|
@@ -32,17 +65,4 @@ The four switches form a binary number and the display shows it in hexadecimal, 
 | `dig[2]` | DIG3 | 3 | 1.8 V |
 | `dig[3]` | DIG4 | 4 | 1.8 V |
 
-## How to use it
-
-1. Open this folder in VS Code with **FPGAeduDesign HDL Workbench**.
-2. Press **Build and Program** (loads SRAM).
-
-## Try it
-
-Change `dig` to show the number on another digit, or on all four.
-
-## Structural diagram
-
-Generated with the RTL view of the FPGAeduDesign HDL Workbench extension.
-
-[![Structural diagram](docs/estructura.png)](docs/estructura.svg)
+</details>

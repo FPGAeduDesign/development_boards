@@ -1,10 +1,17 @@
 # 09 · Semáforo
 
-[English](README.md)
+[English](README.md) · [← 08](../08_rgb_pwm/README.es.md) · [Todos los ejemplos](../../README.es.md) · [10 →](../10_uart_tx/README.es.md)
 
-![Vista previa](docs/preview.png)
+<img src="docs/portada.png" width="600" alt="Semáforo">
+
+**Nivel 2** · VHDL · usa el LED RGB, el display y SW1
 
 El LED RGB funciona como un semáforo: **verde** 5 s, **amarillo** 2 s y **rojo** 5 s. El dígito de la derecha muestra los segundos que faltan. SW1 es el botón de peatón: si hay verde, lo acorta a 2 s. Enseña **máquinas de estados**.
+
+## Qué aprendes
+
+- Diseñar una máquina de estados.
+- Llevar una cuenta regresiva en cada estado.
 
 ## Estados
 
@@ -12,7 +19,25 @@ El LED RGB funciona como un semáforo: **verde** 5 s, **amarillo** 2 s y **rojo*
 VERDE ──► AMARILLO ──► ROJO ──► VERDE
 ```
 
-## Bloques
+## Cómo usarlo
+
+1. Abre esta carpeta en VS Code con **FPGAeduDesign HDL Workbench**.
+2. Pulsa **Build and Program** (carga en SRAM).
+
+En la V1.0, SW1 comparte línea con LD3: es normal que LD3 se encienda al presionarlo.
+
+## En la simulación
+
+![Ondas del testbench](docs/ondas.png)
+
+## Cómo está armado
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/estructura-oscuro.png">
+  <img src="docs/estructura.png" alt="Diagrama estructural">
+</picture>
+
+[Abrir en grande (SVG)](docs/estructura.svg)
 
 - `control.vhd`: la máquina de estados y la cuenta regresiva.
 - `divisor.vhd`: un pulso por segundo.
@@ -20,7 +45,30 @@ VERDE ──► AMARILLO ──► ROJO ──► VERDE
 - `placa.vhd`: la frecuencia del reloj de la placa.
 - `semaforo.vhd`: une los bloques.
 
-## Pines
+## Máquinas de estados
+
+Exportadas con la vista FSM de la extensión. El estado inicial tiene el borde grueso; «en otro caso» indica que la máquina permanece en el estado; las condiciones muy largas se abrevian y están completas en la tabla de la vista.
+
+`control.vhd` · `estado`
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/fsm_control_estado-oscuro.png">
+  <img src="docs/fsm_control_estado.png" alt="Máquina de estados control.estado">
+</picture>
+
+[SVG](docs/fsm_control_estado.svg)
+
+## Prueba tú
+
+Cambia los tiempos en `control.vhd`, o añade un estado de verde parpadeante.
+
+<details><summary><b>Cómo funciona, en figuras</b></summary>
+
+<img src="docs/preview.png" width="620" alt="Figuras">
+
+</details>
+
+<details><summary><b>Pines</b></summary>
 
 | Señal | En la placa | Pin | Voltaje |
 |---|---|---|---|
@@ -42,27 +90,4 @@ VERDE ──► AMARILLO ──► ROJO ──► VERDE
 | `dig[2]` | DIG3 | 3 | 1.8 V |
 | `dig[3]` | DIG4 | 4 | 1.8 V |
 
-## Cómo usarlo
-
-1. Abre esta carpeta en VS Code con **FPGAeduDesign HDL Workbench**.
-2. Pulsa **Build and Program** (carga en SRAM).
-
-En la V1.0, SW1 comparte línea con LD3: es normal que LD3 se encienda al presionarlo.
-
-## Prueba tú
-
-Cambia los tiempos en `control.vhd`, o añade un estado de verde parpadeante.
-
-## Diagrama estructural
-
-Generado con la vista RTL de la extensión FPGAeduDesign HDL Workbench.
-
-[![Diagrama estructural](docs/estructura.png)](docs/estructura.svg)
-
-## Máquinas de estados
-
-Exportadas con la vista FSM de la extensión. El estado inicial tiene el borde grueso; «en otro caso» indica que la máquina permanece en el estado; las condiciones muy largas se abrevian y están completas en la tabla de la vista.
-
-`control.vhd` · `estado`
-
-[![Máquina de estados control.estado](docs/fsm_control_estado.png)](docs/fsm_control_estado.svg)
+</details>

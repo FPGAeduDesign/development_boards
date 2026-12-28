@@ -1,8 +1,10 @@
 # 13 · SPI Flash
 
-[Español](README.es.md)
+[Español](README.es.md) · [← 12](../12_adc_oled/README.md) · [All examples](../../README.md) · [14 →](../14_hdmi_barras/README.md)
 
-![Preview (in Spanish)](docs/preview.png)
+<img src="docs/portada.png" width="600" alt="SPI flash">
+
+**Level 3** · VHDL · uses SPI flash, DIP and display
 
 Reads the external Flash memory and shows its answer in hexadecimal. It teaches **SPI**: a clock, one wire out, one wire back and a chip select. **Read only**: it never writes or erases the memory.
 
@@ -13,14 +15,55 @@ Reads the external Flash memory and shows its answer in hexadecimal. It teaches 
 | ON | OFF | Memory bytes 0 and 1 |
 | ON | ON | Bytes 2 and 3 |
 
-## Blocks
+## What you learn
+
+- The SPI protocol.
+- Organizing a read as a state machine.
+
+## How to use it
+
+1. Open this folder in VS Code with **FPGAeduDesign HDL Workbench**.
+2. Press **Build and Program** (loads SRAM).
+3. Change DIP 1 and DIP 2.
+
+## In the simulation
+
+![Testbench waveforms](docs/ondas.png)
+
+## How it is built
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/estructura-oscuro.png">
+  <img src="docs/estructura.png" alt="Structural diagram">
+</picture>
+
+[Open full size (SVG)](docs/estructura.svg)
 
 - `spi.vhd`: sends and receives one byte.
 - `lector.vhd`: the Flash commands.
 - `display.vhd` and `deco7seg.vhd`: four hexadecimal digits.
 - `divisor.vhd`, `placa.vhd`, `flash_spi.vhd`.
 
-## Pins
+## State machines
+
+Exported from the extension's FSM view. The initial state has a thick border; “en otro caso” (otherwise) means the machine stays in that state; very long conditions are cut here and shown in full in the view's table.
+
+`lector.vhd` · `estado`
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/fsm_lector_estado-oscuro.png">
+  <img src="docs/fsm_lector_estado.png" alt="State machine lector.estado">
+</picture>
+
+[SVG](docs/fsm_lector_estado.svg)
+
+<details><summary><b>How it works, in figures (in Spanish)</b></summary>
+
+<img src="docs/preview.png" width="620" alt="Figures">
+
+</details>
+
+<details><summary><b>Pins</b></summary>
 
 | Signal | On the board | Pin | Voltage |
 |---|---|---|---|
@@ -44,22 +87,4 @@ Reads the external Flash memory and shows its answer in hexadecimal. It teaches 
 | `dig[2]` | DIG3 | 3 | 1.8 V |
 | `dig[3]` | DIG4 | 4 | 1.8 V |
 
-## How to use it
-
-1. Open this folder in VS Code with **FPGAeduDesign HDL Workbench**.
-2. Press **Build and Program** (loads SRAM).
-3. Change DIP 1 and DIP 2.
-
-## Structural diagram
-
-Generated with the RTL view of the FPGAeduDesign HDL Workbench extension.
-
-[![Structural diagram](docs/estructura.png)](docs/estructura.svg)
-
-## State machines
-
-Exported from the extension's FSM view. The initial state has a thick border; “en otro caso” (otherwise) means the machine stays in that state; very long conditions are cut here and shown in full in the view's table.
-
-`lector.vhd` · `estado`
-
-[![State machine lector.estado](docs/fsm_lector_estado.png)](docs/fsm_lector_estado.svg)
+</details>

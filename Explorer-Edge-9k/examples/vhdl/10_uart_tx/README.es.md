@@ -1,25 +1,17 @@
 # 10 · UART: transmitir
 
-[English](README.md)
+[English](README.md) · [← 09](../09_semaforo/README.es.md) · [Todos los ejemplos](../../README.es.md) · [11 →](../11_uart_rx/README.es.md)
 
-![Vista previa](docs/preview.png)
+<img src="docs/portada.png" width="600" alt="UART: transmitir">
+
+**Nivel 3** · VHDL · usa UART
 
 La placa envía `Hola desde la Explorer Edge-9k` a la PC cada segundo, a **115200 baudios** (8 datos, sin paridad, 1 bit de parada). Enseña comunicación serie: los bits de un byte salen **uno tras otro** por un solo cable.
 
-## Bloques
+## Qué aprendes
 
-- `transmisor.vhd`: envía un byte.
-- `mensaje.vhd`: entrega el texto carácter por carácter.
-- `divisor.vhd`: un pulso por segundo.
-- `placa.vhd`: la frecuencia del reloj de la placa.
-- `uart_tx.vhd`: une los bloques.
-
-## Pines
-
-| Señal | En la placa | Pin |
-|---|---|---|
-| `clk` | 27 MHz | 52 |
-| `tx` | UART → PC | 51 |
+- El formato de un byte en serie: inicio, datos y parada.
+- Generar la velocidad de 115200 baudios.
 
 ## Cómo usarlo
 
@@ -29,12 +21,40 @@ La placa envía `Hola desde la Explorer Edge-9k` a la PC cada segundo, a **11520
 
 En la V1.0, LD6 comparte línea con este pin: es normal verlo encendido y parpadear al enviar.
 
+## En la simulación
+
+![Ondas del testbench](docs/ondas.png)
+
+## Cómo está armado
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/estructura-oscuro.png">
+  <img src="docs/estructura.png" alt="Diagrama estructural">
+</picture>
+
+[Abrir en grande (SVG)](docs/estructura.svg)
+
+- `transmisor.vhd`: envía un byte.
+- `mensaje.vhd`: entrega el texto carácter por carácter.
+- `divisor.vhd`: un pulso por segundo.
+- `placa.vhd`: la frecuencia del reloj de la placa.
+- `uart_tx.vhd`: une los bloques.
+
 ## Prueba tú
 
 Cambia `TEXTO` en `mensaje.vhd` por tu nombre.
 
-## Diagrama estructural
+<details><summary><b>Cómo funciona, en figuras</b></summary>
 
-Generado con la vista RTL de la extensión FPGAeduDesign HDL Workbench.
+<img src="docs/preview.png" width="620" alt="Figuras">
 
-[![Diagrama estructural](docs/estructura.png)](docs/estructura.svg)
+</details>
+
+<details><summary><b>Pines</b></summary>
+
+| Señal | En la placa | Pin |
+|---|---|---|
+| `clk` | 27 MHz | 52 |
+| `tx` | UART → PC | 51 |
+
+</details>

@@ -1,10 +1,17 @@
 # 19 · Tarjeta microSD
 
-[English](README.md)
+[English](README.md) · [← 18](../18_bsram_vs_psram/README.es.md) · [Todos los ejemplos](../../README.es.md) · [20 →](../20_camara_720p/README.es.md)
 
-![Vista previa](docs/preview.png)
+<img src="docs/portada.png" width="600" alt="Tarjeta microSD">
+
+**Nivel 3** · VHDL · usa microSD, display y UART
 
 Inicia una tarjeta **microSD** en modo SPI, averigua su tipo y lee el **sector 0**. **Solo lee**: no modifica nada en la tarjeta.
+
+## Qué aprendes
+
+- Iniciar una tarjeta en modo SPI.
+- Leer un sector y enviarlo por serie.
 
 ## Qué debes ver
 
@@ -19,7 +26,22 @@ Si el display muestra `E0pr`, falló la orden número `p` (0 = sin tarjeta o no 
 
 El sector completo sale por el **UART** a 115200 baudios, 16 bytes por línea. **SW1** vuelve a leer la tarjeta (por ejemplo, después de cambiarla).
 
-## Bloques
+## Cómo usarlo
+
+Pon la tarjeta, abre esta carpeta en VS Code con **FPGAeduDesign HDL Workbench** y pulsa **Build and Program**.
+
+## En la simulación
+
+![Ondas del testbench](docs/ondas.png)
+
+## Cómo está armado
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/estructura-oscuro.png">
+  <img src="docs/estructura.png" alt="Diagrama estructural">
+</picture>
+
+[Abrir en grande (SVG)](docs/estructura.svg)
 
 - `spi.vhd`: un byte de ida y uno de vuelta.
 - `sd.vhd`: las órdenes para iniciar y leer la tarjeta.
@@ -27,7 +49,40 @@ El sector completo sale por el **UART** a 115200 baudios, 16 bytes por línea. *
 - `antirrebote.vhd`, `display.vhd`, `deco7seg.vhd`, `divisor.vhd`, `placa.vhd`.
 - `microsd.vhd`: une los bloques.
 
-## Pines
+## Máquinas de estados
+
+Exportadas con la vista FSM de la extensión. El estado inicial tiene el borde grueso; «en otro caso» indica que la máquina permanece en el estado; las condiciones muy largas se abrevian y están completas en la tabla de la vista.
+
+`sd.vhd` · `estado`
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/fsm_sd_estado-oscuro.png">
+  <img src="docs/fsm_sd_estado.png" alt="Máquina de estados sd.estado">
+</picture>
+
+[SVG](docs/fsm_sd_estado.svg)
+
+`sd.vhd` · `paso`
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/fsm_sd_paso-oscuro.png">
+  <img src="docs/fsm_sd_paso.png" alt="Máquina de estados sd.paso">
+</picture>
+
+[SVG](docs/fsm_sd_paso.svg)
+
+## Limitaciones
+
+- No entiende archivos ni carpetas (FAT): lee sectores.
+- No comprueba el CRC de los datos.
+
+<details><summary><b>Cómo funciona, en figuras</b></summary>
+
+<img src="docs/preview.png" width="620" alt="Figuras">
+
+</details>
+
+<details><summary><b>Pines</b></summary>
 
 | Señal | En la placa | Pin | Voltaje |
 |---|---|---|---|
@@ -39,29 +94,4 @@ El sector completo sale por el **UART** a 115200 baudios, 16 bytes por línea. *
 | `tx` | UART | 51 | 3.3 V |
 | `seg`, `dig` | Display | ver `pins.cst` | |
 
-## Cómo usarlo
-
-Pon la tarjeta, abre esta carpeta en VS Code con **FPGAeduDesign HDL Workbench** y pulsa **Build and Program**.
-
-## Limitaciones
-
-- No entiende archivos ni carpetas (FAT): lee sectores.
-- No comprueba el CRC de los datos.
-
-## Diagrama estructural
-
-Generado con la vista RTL de la extensión FPGAeduDesign HDL Workbench.
-
-[![Diagrama estructural](docs/estructura.png)](docs/estructura.svg)
-
-## Máquinas de estados
-
-Exportadas con la vista FSM de la extensión. El estado inicial tiene el borde grueso; «en otro caso» indica que la máquina permanece en el estado; las condiciones muy largas se abrevian y están completas en la tabla de la vista.
-
-`sd.vhd` · `estado`
-
-[![Máquina de estados sd.estado](docs/fsm_sd_estado.png)](docs/fsm_sd_estado.svg)
-
-`sd.vhd` · `paso`
-
-[![Máquina de estados sd.paso](docs/fsm_sd_paso.png)](docs/fsm_sd_paso.svg)
+</details>

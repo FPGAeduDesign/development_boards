@@ -1,10 +1,17 @@
 # 09 · Traffic light
 
-[Español](README.es.md)
+[Español](README.es.md) · [← 08](../08_rgb_pwm/README.md) · [All examples](../../README.md) · [10 →](../10_uart_tx/README.md)
 
-![Preview (in Spanish)](docs/preview.png)
+<img src="docs/portada.png" width="600" alt="Traffic light">
+
+**Level 2** · VHDL · uses the RGB LED, the display and SW1
 
 The RGB LED works as a traffic light: **green** 5 s, **yellow** 2 s and **red** 5 s. The right digit shows the seconds left. SW1 is the pedestrian button: during green, it shortens it to 2 s. It teaches **state machines**.
+
+## What you learn
+
+- Designing a state machine.
+- Keeping a countdown in each state.
 
 ## States
 
@@ -12,7 +19,25 @@ The RGB LED works as a traffic light: **green** 5 s, **yellow** 2 s and **red** 
 GREEN ──► YELLOW ──► RED ──► GREEN
 ```
 
-## Blocks
+## How to use it
+
+1. Open this folder in VS Code with **FPGAeduDesign HDL Workbench**.
+2. Press **Build and Program** (loads SRAM).
+
+On V1.0, SW1 shares a line with LD3: LD3 lighting up when you press it is expected.
+
+## In the simulation
+
+![Testbench waveforms](docs/ondas.png)
+
+## How it is built
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/estructura-oscuro.png">
+  <img src="docs/estructura.png" alt="Structural diagram">
+</picture>
+
+[Open full size (SVG)](docs/estructura.svg)
 
 - `control.vhd`: the state machine and the countdown.
 - `divisor.vhd`: one pulse per second.
@@ -20,7 +45,30 @@ GREEN ──► YELLOW ──► RED ──► GREEN
 - `placa.vhd`: the board clock frequency.
 - `semaforo.vhd`: connects the blocks.
 
-## Pins
+## State machines
+
+Exported from the extension's FSM view. The initial state has a thick border; “en otro caso” (otherwise) means the machine stays in that state; very long conditions are cut here and shown in full in the view's table.
+
+`control.vhd` · `estado`
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/fsm_control_estado-oscuro.png">
+  <img src="docs/fsm_control_estado.png" alt="State machine control.estado">
+</picture>
+
+[SVG](docs/fsm_control_estado.svg)
+
+## Try it
+
+Change the times in `control.vhd`, or add a blinking green state.
+
+<details><summary><b>How it works, in figures (in Spanish)</b></summary>
+
+<img src="docs/preview.png" width="620" alt="Figures">
+
+</details>
+
+<details><summary><b>Pins</b></summary>
 
 | Signal | On the board | Pin | Voltage |
 |---|---|---|---|
@@ -42,27 +90,4 @@ GREEN ──► YELLOW ──► RED ──► GREEN
 | `dig[2]` | DIG3 | 3 | 1.8 V |
 | `dig[3]` | DIG4 | 4 | 1.8 V |
 
-## How to use it
-
-1. Open this folder in VS Code with **FPGAeduDesign HDL Workbench**.
-2. Press **Build and Program** (loads SRAM).
-
-On V1.0, SW1 shares a line with LD3: LD3 lighting up when you press it is expected.
-
-## Try it
-
-Change the times in `control.vhd`, or add a blinking green state.
-
-## Structural diagram
-
-Generated with the RTL view of the FPGAeduDesign HDL Workbench extension.
-
-[![Structural diagram](docs/estructura.png)](docs/estructura.svg)
-
-## State machines
-
-Exported from the extension's FSM view. The initial state has a thick border; “en otro caso” (otherwise) means the machine stays in that state; very long conditions are cut here and shown in full in the view's table.
-
-`control.vhd` · `estado`
-
-[![State machine control.estado](docs/fsm_control_estado.png)](docs/fsm_control_estado.svg)
+</details>

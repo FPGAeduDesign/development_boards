@@ -1,20 +1,60 @@
 # 07 · Manual counter
 
-[Español](README.es.md)
+[Español](README.es.md) · [← 06](../06_contador/README.md) · [All examples](../../README.md) · [08 →](../08_rgb_pwm/README.md)
 
-![Preview (in Spanish)](docs/preview.png)
+<img src="docs/portada.png" width="600" alt="Manual counter">
 
-SW1 adds 1, SW2 subtracts 1 and both at once clear the counter to 0000. It teaches **debouncing**: a mechanical button changes many times when pressed, and without a filter it would count several.
+**Level 2** · VHDL · uses SW1, SW2 and the display
 
-## Blocks
+## What you will see on your board
 
-- `placa.vhd`: the board clock frequency; all timings are computed from it.
-- `display.vhd`: shows four digits in turns.
-- `antirrebote.vhd`: filters a button and gives one pulse per press.
-- `bcd.vhd` and `deco7seg.vhd`: the same as in the previous counter.
-- `pulsadores.vhd`: connects the blocks.
+**SW1** adds 1, **SW2** subtracts 1 and both at once go back to **0000**.
 
-## Pins
+## What you learn
+
+- **Debouncing:** a button changes many times when pressed; without a filter it would count several.
+- Counting in **BCD**, one decimal digit in each group of 4 bits.
+- Showing four digits in turns (multiplexing).
+
+## How to use it
+
+1. Open this folder in VS Code with [FPGAeduDesign HDL Workbench](https://github.com/FPGAeduDesign/FPGAeduDesign_VSCode).
+2. Connect the board over USB.
+3. Press **Build and Program** (loads SRAM).
+
+> [!NOTE]
+> On V1.0, SW1 and SW2 share lines with LD3 and LD4: seeing them light up is expected.
+
+## In the simulation
+
+Each press bounces several times before settling: the filter counts only one.
+
+![Testbench waveforms](docs/ondas.png)
+
+## How it is built
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/estructura-oscuro.png">
+  <img src="docs/estructura.png" alt="Structural diagram">
+</picture>
+
+[Open full size (SVG)](docs/estructura.svg)
+
+| File | What it does |
+|---|---|
+| `pulsadores.vhd` | Connects the blocks |
+| `antirrebote.vhd` | One pulse per press |
+| `bcd.vhd` · `deco7seg.vhd` | Counts and converts to segments |
+| `display.vhd` | Shows the four digits in turns |
+| `placa.vhd` | Board clock frequency |
+
+<details><summary><b>How it works, in figures (in Spanish)</b></summary>
+
+<img src="docs/preview.png" width="620" alt="Figures">
+
+</details>
+
+<details><summary><b>Pins</b></summary>
 
 | Signal | On the board | Pin | Voltage |
 |---|---|---|---|
@@ -34,15 +74,4 @@ SW1 adds 1, SW2 subtracts 1 and both at once clear the counter to 0000. It teach
 | `dig[2]` | DIG3 | 3 | 1.8 V |
 | `dig[3]` | DIG4 | 4 | 1.8 V |
 
-## How to use it
-
-1. Open this folder in VS Code with **FPGAeduDesign HDL Workbench**.
-2. Press **Build and Program** (loads SRAM).
-
-On V1.0, SW1 and SW2 share lines with LD3 and LD4: seeing them light up is expected.
-
-## Structural diagram
-
-Generated with the RTL view of the FPGAeduDesign HDL Workbench extension.
-
-[![Structural diagram](docs/estructura.png)](docs/estructura.svg)
+</details>

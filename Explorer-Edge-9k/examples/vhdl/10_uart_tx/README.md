@@ -1,25 +1,17 @@
 # 10 · UART: transmit
 
-[Español](README.es.md)
+[Español](README.es.md) · [← 09](../09_semaforo/README.md) · [All examples](../../README.md) · [11 →](../11_uart_rx/README.md)
 
-![Preview (in Spanish)](docs/preview.png)
+<img src="docs/portada.png" width="600" alt="UART: transmit">
+
+**Level 3** · VHDL · uses UART
 
 The board sends `Hola desde la Explorer Edge-9k` to the PC every second, at **115200 baud** (8 data bits, no parity, 1 stop bit). It teaches serial communication: the bits of a byte go out **one after another** on a single wire.
 
-## Blocks
+## What you learn
 
-- `transmisor.vhd`: sends one byte.
-- `mensaje.vhd`: gives the text character by character.
-- `divisor.vhd`: one pulse per second.
-- `placa.vhd`: the board clock frequency.
-- `uart_tx.vhd`: connects the blocks.
-
-## Pins
-
-| Signal | On the board | Pin |
-|---|---|---|
-| `clk` | 27 MHz | 52 |
-| `tx` | UART → PC | 51 |
+- The framing of a serial byte: start, data and stop.
+- Generating the 115200 baud rate.
 
 ## How to use it
 
@@ -29,12 +21,40 @@ The board sends `Hola desde la Explorer Edge-9k` to the PC every second, at **11
 
 On V1.0, LD6 shares a line with this pin: seeing it lit and flickering while sending is expected.
 
+## In the simulation
+
+![Testbench waveforms](docs/ondas.png)
+
+## How it is built
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/estructura-oscuro.png">
+  <img src="docs/estructura.png" alt="Structural diagram">
+</picture>
+
+[Open full size (SVG)](docs/estructura.svg)
+
+- `transmisor.vhd`: sends one byte.
+- `mensaje.vhd`: gives the text character by character.
+- `divisor.vhd`: one pulse per second.
+- `placa.vhd`: the board clock frequency.
+- `uart_tx.vhd`: connects the blocks.
+
 ## Try it
 
 Change `TEXTO` in `mensaje.vhd` to your name.
 
-## Structural diagram
+<details><summary><b>How it works, in figures (in Spanish)</b></summary>
 
-Generated with the RTL view of the FPGAeduDesign HDL Workbench extension.
+<img src="docs/preview.png" width="620" alt="Figures">
 
-[![Structural diagram](docs/estructura.png)](docs/estructura.svg)
+</details>
+
+<details><summary><b>Pins</b></summary>
+
+| Signal | On the board | Pin |
+|---|---|---|
+| `clk` | 27 MHz | 52 |
+| `tx` | UART → PC | 51 |
+
+</details>

@@ -1,12 +1,37 @@
 # 06 · Contador en el display
 
-[English](README.md)
+[English](README.md) · [← 05](../05_barrido/README.es.md) · [Todos los ejemplos](../../README.es.md) · [07 →](../07_pulsadores/README.es.md)
 
-![Vista previa](docs/preview.png)
+<img src="docs/portada.png" width="600" alt="Contador en el display">
+
+**Nivel 2** · VHDL · usa el display, SW1 y DIP 4
 
 El display cuenta de 0000 a 9999, 33 números por segundo. Con el DIP 4 en ON cuenta hacia atrás y SW1 lo pone en cero. Enseña **contadores BCD** encadenados y **multiplexado**: solo un dígito está encendido a la vez, pero cambian tan rápido que se ven los cuatro.
 
-## Bloques
+## Qué aprendes
+
+- Encadenar contadores BCD.
+- Multiplexar cuatro dígitos.
+
+## Cómo usarlo
+
+1. Abre esta carpeta en VS Code con **FPGAeduDesign HDL Workbench**.
+2. Pulsa **Build and Program** (carga en SRAM).
+
+En la V1.0, SW1 comparte línea con LD3: es normal que LD3 se encienda al presionarlo.
+
+## En la simulación
+
+![Ondas del testbench](docs/ondas.png)
+
+## Cómo está armado
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/estructura-oscuro.png">
+  <img src="docs/estructura.png" alt="Diagrama estructural">
+</picture>
+
+[Abrir en grande (SVG)](docs/estructura.svg)
 
 - `placa.vhd`: la frecuencia del reloj de la placa; los tiempos se calculan a partir de ella.
 - `display.vhd`: muestra cuatro dígitos por turnos.
@@ -15,7 +40,17 @@ El display cuenta de 0000 a 9999, 33 números por segundo. Con el DIP 4 en ON cu
 - `deco7seg.vhd`: número a segmentos.
 - `contador.vhd`: une los bloques.
 
-## Pines
+## ¿Por qué no usar `/ 10` y `mod 10`?
+
+Dividir en hardware ocupa miles de LUTs y el diseño no cabe en este FPGA. Contar directamente en decimal usa muy pocas.
+
+<details><summary><b>Cómo funciona, en figuras</b></summary>
+
+<img src="docs/preview.png" width="620" alt="Figuras">
+
+</details>
+
+<details><summary><b>Pines</b></summary>
 
 | Señal | En la placa | Pin | Voltaje |
 |---|---|---|---|
@@ -35,19 +70,4 @@ El display cuenta de 0000 a 9999, 33 números por segundo. Con el DIP 4 en ON cu
 | `dig[2]` | DIG3 | 3 | 1.8 V |
 | `dig[3]` | DIG4 | 4 | 1.8 V |
 
-## Cómo usarlo
-
-1. Abre esta carpeta en VS Code con **FPGAeduDesign HDL Workbench**.
-2. Pulsa **Build and Program** (carga en SRAM).
-
-En la V1.0, SW1 comparte línea con LD3: es normal que LD3 se encienda al presionarlo.
-
-## ¿Por qué no usar `/ 10` y `mod 10`?
-
-Dividir en hardware ocupa miles de LUTs y el diseño no cabe en este FPGA. Contar directamente en decimal usa muy pocas.
-
-## Diagrama estructural
-
-Generado con la vista RTL de la extensión FPGAeduDesign HDL Workbench.
-
-[![Diagrama estructural](docs/estructura.png)](docs/estructura.svg)
+</details>

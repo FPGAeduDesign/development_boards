@@ -1,17 +1,50 @@
 # 03 · Binario a display
 
-[English](README.md)
+[English](README.md) · [← 02](../02_compuertas/README.es.md) · [Todos los ejemplos](../../README.es.md) · [04 →](../04_parpadeo/README.es.md)
 
-![Vista previa](docs/preview.png)
+<img src="docs/portada.png" width="600" alt="Binario a display">
+
+**Nivel 1** · VHDL · usa DIP y display
 
 Con los cuatro interruptores formas un número en binario y el display lo muestra en hexadecimal, de 0 a F. **DIP 1 es el bit de más peso**: ON, OFF, ON, OFF es `1010`, que se ve como **A**. Enseña un **decodificador** y cómo usar un bloque dentro de otro.
 
-## Bloques
+## Qué aprendes
+
+- Escribir un decodificador de 7 segmentos.
+- Usar un bloque dentro de otro.
+
+## Cómo usarlo
+
+1. Abre esta carpeta en VS Code con **FPGAeduDesign HDL Workbench**.
+2. Pulsa **Build and Program** (carga en SRAM).
+
+## En la simulación
+
+![Ondas del testbench](docs/ondas.png)
+
+## Cómo está armado
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/estructura-oscuro.png">
+  <img src="docs/estructura.png" alt="Diagrama estructural">
+</picture>
+
+[Abrir en grande (SVG)](docs/estructura.svg)
 
 - `deco7seg.vhd`: número de 4 bits a segmentos.
 - `binario_display.vhd`: conecta interruptores, decodificador y display.
 
-## Pines
+## Prueba tú
+
+Cambia `dig` para mostrar el número en otro dígito, o en los cuatro a la vez.
+
+<details><summary><b>Cómo funciona, en figuras</b></summary>
+
+<img src="docs/preview.png" width="620" alt="Figuras">
+
+</details>
+
+<details><summary><b>Pines</b></summary>
 
 | Señal | En la placa | Pin | Voltaje |
 |---|---|---|---|
@@ -32,17 +65,4 @@ Con los cuatro interruptores formas un número en binario y el display lo muestr
 | `dig[2]` | DIG3 | 3 | 1.8 V |
 | `dig[3]` | DIG4 | 4 | 1.8 V |
 
-## Cómo usarlo
-
-1. Abre esta carpeta en VS Code con **FPGAeduDesign HDL Workbench**.
-2. Pulsa **Build and Program** (carga en SRAM).
-
-## Prueba tú
-
-Cambia `dig` para mostrar el número en otro dígito, o en los cuatro a la vez.
-
-## Diagrama estructural
-
-Generado con la vista RTL de la extensión FPGAeduDesign HDL Workbench.
-
-[![Diagrama estructural](docs/estructura.png)](docs/estructura.svg)
+</details>

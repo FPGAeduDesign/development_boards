@@ -1,12 +1,42 @@
 # 11 · UART: recibir
 
-[English](README.md)
+[English](README.md) · [← 10](../10_uart_tx/README.es.md) · [Todos los ejemplos](../../README.es.md) · [12 →](../12_adc_oled/README.es.md)
 
-![Vista previa](docs/preview.png)
+<img src="docs/portada.png" width="600" alt="UART: recibir">
+
+**Nivel 3** · VHDL · usa UART y display
 
 Lo que escribes en el monitor serie llega a la placa: cada **número** aparece en el display y empuja a los anteriores (teclea `2026` y lo verás). La placa te devuelve cada tecla. Enseña a **recibir** serie: detectar el bit de inicio y leer cada bit por la mitad.
 
-## Bloques
+## Qué aprendes
+
+- Detectar el bit de inicio.
+- Muestrear cada bit por la mitad.
+
+## Cómo usarlo
+
+1. Abre esta carpeta en VS Code con **FPGAeduDesign HDL Workbench**.
+2. Pulsa **Build and Program** (carga en SRAM).
+3. Conecta un módulo USB-serie de **3,3 V** al header: TXD del módulo al **pin 50**, RXD al **pin 51** y GND con GND.
+4. Abre un monitor serie a **115200** en el puerto del módulo (en Linux: `screen /dev/ttyACM0 115200`; se sale con Ctrl+A, K, y).
+5. Escribe números.
+
+En la V1.0 hace falta el módulo: el programador de la placa lleva los datos de la FPGA a la PC, pero no de la PC a la FPGA.
+
+En la V1.0, LD5 y LD6 comparten línea con la UART: es normal verlos encendidos o parpadear.
+
+## En la simulación
+
+![Ondas del testbench](docs/ondas.png)
+
+## Cómo está armado
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/estructura-oscuro.png">
+  <img src="docs/estructura.png" alt="Diagrama estructural">
+</picture>
+
+[Abrir en grande (SVG)](docs/estructura.svg)
 
 - `receptor.vhd`: recibe un byte.
 - `transmisor.vhd`: devuelve el byte a la PC.
@@ -14,7 +44,17 @@ Lo que escribes en el monitor serie llega a la placa: cada **número** aparece e
 - `placa.vhd`: la frecuencia del reloj de la placa.
 - `uart_rx.vhd`: guarda los números y une los bloques.
 
-## Pines
+## Prueba tú
+
+Haz que la tecla `c` ponga el display en cero.
+
+<details><summary><b>Cómo funciona, en figuras</b></summary>
+
+<img src="docs/preview.png" width="620" alt="Figuras">
+
+</details>
+
+<details><summary><b>Pines</b></summary>
 
 | Señal | En la placa | Pin | Voltaje |
 |---|---|---|---|
@@ -34,24 +74,4 @@ Lo que escribes en el monitor serie llega a la placa: cada **número** aparece e
 | `dig[2]` | DIG3 | 3 | 1.8 V |
 | `dig[3]` | DIG4 | 4 | 1.8 V |
 
-## Cómo usarlo
-
-1. Abre esta carpeta en VS Code con **FPGAeduDesign HDL Workbench**.
-2. Pulsa **Build and Program** (carga en SRAM).
-3. Conecta un módulo USB-serie de **3,3 V** al header: TXD del módulo al **pin 50**, RXD al **pin 51** y GND con GND.
-4. Abre un monitor serie a **115200** en el puerto del módulo (en Linux: `screen /dev/ttyACM0 115200`; se sale con Ctrl+A, K, y).
-5. Escribe números.
-
-En la V1.0 hace falta el módulo: el programador de la placa lleva los datos de la FPGA a la PC, pero no de la PC a la FPGA.
-
-En la V1.0, LD5 y LD6 comparten línea con la UART: es normal verlos encendidos o parpadear.
-
-## Prueba tú
-
-Haz que la tecla `c` ponga el display en cero.
-
-## Diagrama estructural
-
-Generado con la vista RTL de la extensión FPGAeduDesign HDL Workbench.
-
-[![Diagrama estructural](docs/estructura.png)](docs/estructura.svg)
+</details>
