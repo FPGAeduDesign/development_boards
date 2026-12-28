@@ -1,6 +1,6 @@
 <div align="center">
 
-<a href="Explorer-Edge-9k/README.md"><img src="docs/img/portada.png" alt="FPGAeduDesign Explorer Edge-9k"></a>
+<img src="docs/img/portada.png" alt="FPGAeduDesign: Explorer y Kallpax">
 
 **[Español](README.md)** · [fpgaedudesign.com](https://fpgaedudesign.com) · [VS Code extension](https://github.com/FPGAeduDesign/FPGAeduDesign_VSCode)
 
@@ -10,17 +10,28 @@ FPGA boards and examples to learn digital design, made for Latin American studen
 
 ## Start here
 
-- **[Explorer Edge-9k](Explorer-Edge-9k/README.md)**: the board, its parts, pins and specifications.
-- **[21 VHDL examples](Explorer-Edge-9k/examples/README.md)**: from the first LED to camera over HDMI, by level.
-- **[Install the extension](https://github.com/FPGAeduDesign/FPGAeduDesign_VSCode/releases/latest)**: simulate, build and program from VS Code, with open-source tools.
+1. Pick your board below and open its page and manual.
+2. **[Install the extension](https://github.com/FPGAeduDesign/FPGAeduDesign_VSCode/releases/latest)**: simulate, build and program from VS Code, with open-source tools.
+3. If you have the Edge-9k, follow the [21 VHDL examples](Explorer-Edge-9k/examples/README.md).
+
+<table>
+<tr>
+<td width="50%" align="center"><a href="Explorer-Edge-9k/README.md"><img src="docs/img/edge-9k.png" alt="Explorer Edge-9k"></a><br><b><a href="Explorer-Edge-9k/README.md">Explorer Edge-9k</a></b><br>GW1NR-9 · Video, camera and microSD</td>
+<td width="50%" align="center"><a href="Explorer-Neo-5k/README.md"><img src="docs/img/neo-5k.png" alt="Explorer Neo-5k"></a><br><b><a href="Explorer-Neo-5k/README.md">Explorer Neo-5k</a></b><br>GW1N-4 · DSP multipliers</td>
+</tr>
+<tr>
+<td width="50%" align="center"><a href="Explorer-Lite-1k/README.md"><img src="docs/img/lite-1k.png" alt="Explorer Lite-1k"></a><br><b><a href="Explorer-Lite-1k/README.md">Explorer Lite-1k</a></b><br>GW1NZ-1 · First steps</td>
+<td width="50%" align="center"><a href="Kallpax-Core-20k/README.md"><img src="docs/img/kallpax-20k.png" alt="Kallpax Core-20k"></a><br><b><a href="Kallpax-Core-20k/README.md">Kallpax Core-20k</a></b><br>GW2AR-18 · Video, audio and Ethernet</td>
+</tr>
+</table>
 
 ## Boards
 
 | Board | FPGA | Contents |
 |---|---|---|
 | **Explorer Edge-9k** | GW1NR-9 | [Page](Explorer-Edge-9k/README.md) · [Manual](Explorer-Edge-9k/docs/Manual_Explorer_Edge-9k_v1.4_es.pdf) · [Examples](Explorer-Edge-9k/examples/README.md) |
-| **Explorer Neo-5k** | GW1N-4 | [Manual](Explorer-Neo-5k/docs/UserManual_ExplorerNeo5K_es.pdf) · [Folder](Explorer-Neo-5k/) |
-| **Explorer Lite-1k** | GW1NZ-1 | [Manual](Explorer-Lite-1k/docs/UserManualExplorerLite1k.pdf) · [Folder](Explorer-Lite-1k/) |
+| **Explorer Neo-5k** | GW1N-4 | [Page](Explorer-Neo-5k/README.md) · [Manual](Explorer-Neo-5k/docs/UserManual_ExplorerNeo5K_es.pdf) |
+| **Explorer Lite-1k** | GW1NZ-1 | [Page](Explorer-Lite-1k/README.md) · [Manual](Explorer-Lite-1k/docs/UserManualExplorerLite1k.pdf) |
 | **Kallpax Core-20k** | GW2AR-18 | [Page](Kallpax-Core-20k/README.md) · [Manual](Kallpax-Core-20k/docs/Manual_Kallpax_Core-20k_v1.2_es.pdf) |
 
 [Explorer series catalog (PDF)](catalog/catalog_explorer_series.pdf)
