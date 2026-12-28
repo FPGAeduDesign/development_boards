@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+title: "FPGAeduDesign: placas de desarrollo FPGA y ejemplos"
+message: "Si usa estas placas, ejemplos o manuales, por favor cítelos así."
+type: software
+authors:
+  - family-names: "Gutierrez Benito"
+    given-names: "Roly Sandro"
+    affiliation: "FPGAeduDesign"
+repository-code: "https://github.com/FPGAeduDesign/development_boards"
+url: "https://fpgaedudesign.com"
+abstract: "Placas FPGA Explorer y Kallpax, con ejemplos en VHDL y manuales en español para aprender diseño digital."
+keywords: [FPGA, VHDL, Gowin, educación, diseño digital]
+license: [MIT, CC-BY-NC-SA-4.0]
+date-released: "2026-12-28"
