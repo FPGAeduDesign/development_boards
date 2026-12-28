@@ -8,8 +8,8 @@ Repositorio de placas FPGA de **FPGAeduDesign** (Roly Sandro Gutierrez Benito, C
 | Carpeta | Placa / FPGA | Estado |
 |---|---|---|
 | `Explorer-Edge-9k/` | GW1NR-LV9QN88PC6/I5, 27 MHz | Ejemplos VHDL en `examples/vhdl/` |
-| `Explorer-Neo-5k/` | GW1N-LV4 | Manual |
-| `Explorer-Lite-1k/` | GW1NZ-LV1 | Manual |
+| `Explorer-Neo-5k/` | GW1N-LV4 | Manual; PSRAM de 8 MB (SPI) opcional |
+| `Explorer-Lite-1k/` | GW1NZ-LV1 | Manual; PSRAM de 8 MB (SPI) opcional |
 | `Kallpax-Core-20k/` | GW2AR-LV18EQ144C8/I7, 100 MHz | Manual y `.cst` base; ejemplos en desarrollo |
 
 ## Al ayudar a alguien con estas placas · When helping someone use these boards

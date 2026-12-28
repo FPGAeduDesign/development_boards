@@ -19,7 +19,7 @@ Placas FPGA y ejemplos para aprender diseño digital en español, pensados para 
 | Placa | FPGA | Contenido |
 |---|---|---|
 | **Explorer Edge-9k** | GW1NR-9 | [Página](Explorer-Edge-9k/README.es.md) · [Manual](Explorer-Edge-9k/docs/Manual_Explorer_Edge-9k_v1.4_es.pdf) · [Ejemplos](Explorer-Edge-9k/examples/README.es.md) |
-| **Explorer Neo-5k** | — | [Manual](Explorer-Neo-5k/docs/UserManual_ExplorerNeo5K_es.pdf) · [Carpeta](Explorer-Neo-5k/) |
+| **Explorer Neo-5k** | GW1N-4 | [Manual](Explorer-Neo-5k/docs/UserManual_ExplorerNeo5K_es.pdf) · [Carpeta](Explorer-Neo-5k/) |
 | **Explorer Lite-1k** | GW1NZ-1 | [Manual](Explorer-Lite-1k/docs/UserManualExplorerLite1k.pdf) · [Carpeta](Explorer-Lite-1k/) |
 | **Kallpax Core-20k** | GW2AR-18 | [Página](Kallpax-Core-20k/README.es.md) · [Manual](Kallpax-Core-20k/docs/Manual_Kallpax_Core-20k_v1.2_es.pdf) |
 
