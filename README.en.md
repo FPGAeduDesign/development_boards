@@ -24,6 +24,15 @@ FPGA boards and examples to learn digital design, made for Latin American studen
 
 [Explorer series catalog (PDF)](catalog/catalog_explorer_series.pdf)
 
+## License
+
+| What | License |
+|---|---|
+| Source code and project files | [MIT](LICENSE): use it freely, keeping the copyright notice. |
+| Manuals, texts, photos, diagrams and covers | [CC BY-NC-SA 4.0](LICENSE-CC-BY-NC-SA-4.0.txt): credit FPGAeduDesign, non-commercial, share alike. |
+
+The FPGAeduDesign name and logo are not covered by these licenses. [Third-party notices](THIRD_PARTY_NOTICES.md).
+
 ## Community
 
 [Facebook](https://facebook.com/fpgaedudesign) · [YouTube](https://youtube.com/@FPGAeduDesign) · [TikTok](https://tiktok.com/@fpgaedudesign) · [Instagram](https://instagram.com/fpgaedudesign) · [X](https://twitter.com/fpgaedudesign) · [Kick](https://kick.com/fpgaedudesign)

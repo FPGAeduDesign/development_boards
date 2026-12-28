@@ -24,6 +24,15 @@ Placas FPGA y ejemplos para aprender diseño digital en español, pensados para 
 
 [Catálogo de la serie Explorer (PDF)](catalog/catalog_explorer_series.pdf)
 
+## Licencia
+
+| Qué | Licencia |
+|---|---|
+| Código y archivos de proyecto | [MIT](LICENSE): úsalo libremente conservando el aviso de autor. |
+| Manuales, textos, fotos, diagramas y portadas | [CC BY-NC-SA 4.0](LICENSE-CC-BY-NC-SA-4.0.txt): da crédito a FPGAeduDesign, sin uso comercial, y comparte igual. |
+
+El nombre y el logotipo de FPGAeduDesign no se incluyen en estas licencias. [Créditos de terceros](THIRD_PARTY_NOTICES.md).
+
 ## Comunidad
 
 [Facebook](https://facebook.com/fpgaedudesign) · [YouTube](https://youtube.com/@FPGAeduDesign) · [TikTok](https://tiktok.com/@fpgaedudesign) · [Instagram](https://instagram.com/fpgaedudesign) · [X](https://twitter.com/fpgaedudesign) · [Kick](https://kick.com/fpgaedudesign)
