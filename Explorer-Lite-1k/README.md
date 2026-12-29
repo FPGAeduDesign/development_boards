@@ -14,7 +14,7 @@ The entry board of the Explorer series, with a **Gowin GW1NZ-1** FPGA, for first
 
 ## Examples
 
-14 VHDL projects in three levels, tested on the board, each with its simulation and diagrams.
+15 VHDL projects in three levels, tested on the board, each with its simulation and diagrams.
 
 <table>
 <tr>
@@ -29,7 +29,7 @@ The entry board of the Explorer series, with a **Gowin GW1NZ-1** FPGA, for first
 </tr>
 </table>
 
-**[See all 14 examples →](examples/README.md)** · [Prebuilt bitstreams](prebuilt/README.md)
+**[See all 15 examples →](examples/README.md)** · [Prebuilt bitstreams](prebuilt/README.md)
 
 **Verilog** and **SystemVerilog** examples are in development.
 
@@ -45,6 +45,7 @@ The entry board of the Explorer series, with a **Gowin GW1NZ-1** FPGA, for first
 | RGB LED | R, G, B | 9 11 10 | [08](examples/vhdl/08_rgb_pwm/README.md) [09](examples/vhdl/09_semaforo/README.md) |
 | UART | CH340, 115200 | TX 10 · RX 11 | [10](examples/vhdl/10_uart_tx/README.md) [11](examples/vhdl/11_uart_rx/README.md) [12](examples/vhdl/12_escaner_i2c/README.md) |
 | I2C | OLED SSD1306, LCD | SCL 28 · SDA 27 | [12](examples/vhdl/12_escaner_i2c/README.md) [13](examples/vhdl/13_oled/README.md) [14](examples/vhdl/14_lcd_i2c/README.md) |
+| 4×4 keypad (external) | on the LCD header | rows 43 42 41 40 · columns 39 38 35 34 | [15](examples/vhdl/15_teclado/README.md) |
 | Parallel LCD | HD44780 | RS 31 · RW 32 · E 33 · D 34 35 38 39 40 41 42 43 | — |
 | PSRAM | 8 MB, optional | CS 42 · SCK 6 · SIO 40 39 38 41 | — |
 

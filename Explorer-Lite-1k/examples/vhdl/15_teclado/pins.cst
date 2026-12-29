@@ -1,0 +1,45 @@
+// Explorer Lite-1k V1.0 · teclado 4x4 en la fila del LCD (desde D7, pin 43) y display
+// Lógica positiva: filas en alto, columnas con pull-down
+
+IO_LOC  "clk" 47;
+IO_PORT "clk" IO_TYPE=LVCMOS33;
+IO_LOC  "tx" 10;
+IO_PORT "tx" IO_TYPE=LVCMOS33;
+IO_LOC  "fila[0]" 43;
+IO_PORT "fila[0]" IO_TYPE=LVCMOS33 DRIVE=4;
+IO_LOC  "fila[1]" 42;
+IO_PORT "fila[1]" IO_TYPE=LVCMOS33 DRIVE=4;
+IO_LOC  "fila[2]" 41;
+IO_PORT "fila[2]" IO_TYPE=LVCMOS33 DRIVE=4;
+IO_LOC  "fila[3]" 40;
+IO_PORT "fila[3]" IO_TYPE=LVCMOS33 DRIVE=4;
+IO_LOC  "col[0]" 39;
+IO_PORT "col[0]" IO_TYPE=LVCMOS33 PULL_MODE=DOWN;
+IO_LOC  "col[1]" 38;
+IO_PORT "col[1]" IO_TYPE=LVCMOS33 PULL_MODE=DOWN;
+IO_LOC  "col[2]" 35;
+IO_PORT "col[2]" IO_TYPE=LVCMOS33 PULL_MODE=DOWN;
+IO_LOC  "col4" 34;
+IO_PORT "col4" IO_TYPE=LVCMOS33 PULL_MODE=DOWN DRIVE=4;
+IO_LOC  "seg[0]" 32;
+IO_PORT "seg[0]" IO_TYPE=LVCMOS33;
+IO_LOC  "seg[1]" 30;
+IO_PORT "seg[1]" IO_TYPE=LVCMOS33;
+IO_LOC  "seg[2]" 29;
+IO_PORT "seg[2]" IO_TYPE=LVCMOS33;
+IO_LOC  "seg[3]" 28;
+IO_PORT "seg[3]" IO_TYPE=LVCMOS33;
+IO_LOC  "seg[4]" 33;
+IO_PORT "seg[4]" IO_TYPE=LVCMOS33;
+IO_LOC  "seg[5]" 31;
+IO_PORT "seg[5]" IO_TYPE=LVCMOS33;
+IO_LOC  "seg[6]" 27;
+IO_PORT "seg[6]" IO_TYPE=LVCMOS33;
+IO_LOC  "dig[0]" 24;
+IO_PORT "dig[0]" IO_TYPE=LVCMOS33;
+IO_LOC  "dig[1]" 23;
+IO_PORT "dig[1]" IO_TYPE=LVCMOS33;
+IO_LOC  "dig[2]" 22;
+IO_PORT "dig[2]" IO_TYPE=LVCMOS33;
+IO_LOC  "dig[3]" 21;
+IO_PORT "dig[3]" IO_TYPE=LVCMOS33;

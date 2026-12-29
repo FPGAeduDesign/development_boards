@@ -2,7 +2,7 @@
 
 [Español](README.es.md) · [Board](../README.md)
 
-**14 VHDL projects**, from the first gate to I2C displays. They are built and programmed with open tools from VS Code.
+**15 VHDL projects**, from the first gate to I2C displays. They are built and programmed with open tools from VS Code.
 
 Install [FPGAeduDesign HDL Workbench](https://github.com/FPGAeduDesign/FPGAeduDesign_VSCode), open an example folder and press **Build and Program**.
 
@@ -47,6 +47,6 @@ Install [FPGAeduDesign HDL Workbench](https://github.com/FPGAeduDesign/FPGAeduDe
 <tr>
 <td width="33%" valign="top"><a href="vhdl/13_oled/README.md"><img src="vhdl/13_oled/docs/portada.png" alt="Text on an OLED"></a><br><b><a href="vhdl/13_oled/README.md">13 · Text on an OLED</a></b></td>
 <td width="33%" valign="top"><a href="vhdl/14_lcd_i2c/README.md"><img src="vhdl/14_lcd_i2c/docs/portada.png" alt="Text on a 16×2 LCD"></a><br><b><a href="vhdl/14_lcd_i2c/README.md">14 · Text on a 16×2 LCD</a></b></td>
-<td width="33%"></td>
+<td width="33%" valign="top"><a href="vhdl/15_teclado/README.md"><img src="vhdl/15_teclado/docs/portada.png" alt="4×4 keypad"></a><br><b><a href="vhdl/15_teclado/README.md">15 · 4×4 keypad</a></b></td>
 </tr>
 </table>

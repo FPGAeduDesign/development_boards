@@ -1,6 +1,6 @@
 # 14 · 16x2 LCD over I2C
 
-[Español](README.es.md) · [← 13](../13_oled/README.md) · [All examples](../../README.md)
+[Español](README.es.md) · [← 13](../13_oled/README.md) · [All examples](../../README.md) · [15 →](../15_teclado/README.md)
 
 <img src="docs/portada.png" width="600" alt="LCD I2C">
 

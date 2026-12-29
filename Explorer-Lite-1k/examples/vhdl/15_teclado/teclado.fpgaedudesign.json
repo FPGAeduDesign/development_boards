@@ -1,0 +1,28 @@
+{
+    "name": "teclado",
+    "language": "vhdl",
+    "board": "explorer-lite-1k-v1",
+    "top": "teclado",
+    "includedFiles": [
+        "src/placa.vhd",
+        "src/transmisor.vhd",
+        "src/matriz.vhd",
+        "src/pantalla.vhd",
+        "src/letra_ascii.vhd",
+        "src/envio.vhd",
+        "src/teclado.vhd"
+    ],
+    "constraintsFile": "pins.cst",
+    "programMode": "ram",
+    "testBenches": [
+        "sim/tb_teclado.vhd"
+    ],
+    "ghdlOptions": [
+        "--std=08"
+    ],
+    "vhdlFrontend": "auto",
+    "simulation": {
+        "top": "tb_teclado",
+        "stopTime": "60us"
+    }
+}

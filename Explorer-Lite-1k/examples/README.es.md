@@ -2,7 +2,7 @@
 
 [English](README.md) · [La placa](../README.es.md)
 
-**14 proyectos en VHDL**, de la primera compuerta a las pantallas por I2C. Se compilan y cargan con herramientas libres desde VS Code.
+**15 proyectos en VHDL**, de la primera compuerta a las pantallas por I2C. Se compilan y cargan con herramientas libres desde VS Code.
 
 Instala la extensión [FPGAeduDesign HDL Workbench](https://github.com/FPGAeduDesign/FPGAeduDesign_VSCode), abre la carpeta de un ejemplo y pulsa **Build and Program**.
 
@@ -47,6 +47,6 @@ Instala la extensión [FPGAeduDesign HDL Workbench](https://github.com/FPGAeduDe
 <tr>
 <td width="33%" valign="top"><a href="vhdl/13_oled/README.es.md"><img src="vhdl/13_oled/docs/portada.png" alt="Texto en OLED"></a><br><b><a href="vhdl/13_oled/README.es.md">13 · Texto en OLED</a></b></td>
 <td width="33%" valign="top"><a href="vhdl/14_lcd_i2c/README.es.md"><img src="vhdl/14_lcd_i2c/docs/portada.png" alt="Texto en LCD 16×2"></a><br><b><a href="vhdl/14_lcd_i2c/README.es.md">14 · Texto en LCD 16×2</a></b></td>
-<td width="33%"></td>
+<td width="33%" valign="top"><a href="vhdl/15_teclado/README.es.md"><img src="vhdl/15_teclado/docs/portada.png" alt="Teclado 4×4"></a><br><b><a href="vhdl/15_teclado/README.es.md">15 · Teclado 4×4</a></b></td>
 </tr>
 </table>

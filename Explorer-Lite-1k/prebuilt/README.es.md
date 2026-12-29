@@ -2,7 +2,7 @@
 
 [English](README.md) · [La placa](../README.es.md)
 
-Los 14 [ejemplos](../examples/README.es.md) ya compilados, para probar la placa sin instalar todas las herramientas.
+Los 15 [ejemplos](../examples/README.es.md) ya compilados, para probar la placa sin instalar todas las herramientas.
 
 | Archivo | Qué hace | Código |
 |---|---|---|
@@ -20,6 +20,7 @@ Los 14 [ejemplos](../examples/README.es.md) ya compilados, para probar la placa 
 | [`12_escaner_i2c.fs`](12_escaner_i2c.fs) | Informa por UART qué hay en el bus I2C | [código](../examples/vhdl/12_escaner_i2c/README.es.md) |
 | [`13_oled.fs`](13_oled.fs) | Texto en OLED SSD1306 128×32 | [código](../examples/vhdl/13_oled/README.es.md) |
 | [`14_lcd_i2c.fs`](14_lcd_i2c.fs) | Texto en LCD 16×2 (HW-61 en 0x27, enchufado directo) | [código](../examples/vhdl/14_lcd_i2c/README.es.md) |
+| [`15_teclado.fs`](15_teclado.fs) | Teclado 4×4 en la fila del LCD (pines 43 a 34) | [código](../examples/vhdl/15_teclado/README.es.md) |
 
 ## Cómo cargarlos
 
