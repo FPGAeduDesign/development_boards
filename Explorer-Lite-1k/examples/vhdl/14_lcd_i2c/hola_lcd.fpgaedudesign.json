@@ -1,0 +1,26 @@
+{
+    "name": "hola_lcd",
+    "language": "vhdl",
+    "board": "explorer-lite-1k-v1",
+    "top": "hola_lcd",
+    "includedFiles": [
+        "src/placa.vhd",
+        "src/contador.vhd",
+        "src/i2c.vhd",
+        "src/lcd.vhd",
+        "src/hola_lcd.vhd"
+    ],
+    "constraintsFile": "pins.cst",
+    "programMode": "ram",
+    "testBenches": [
+        "sim/tb_hola_lcd.vhd"
+    ],
+    "ghdlOptions": [
+        "--std=08"
+    ],
+    "vhdlFrontend": "auto",
+    "simulation": {
+        "top": "tb_hola_lcd",
+        "stopTime": "1ms"
+    }
+}

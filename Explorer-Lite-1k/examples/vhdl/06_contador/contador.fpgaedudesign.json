@@ -1,0 +1,27 @@
+{
+    "name": "contador",
+    "language": "vhdl",
+    "board": "explorer-lite-1k-v1",
+    "top": "contador",
+    "includedFiles": [
+        "src/placa.vhd",
+        "src/divisor.vhd",
+        "src/bcd.vhd",
+        "src/deco7seg.vhd",
+        "src/display.vhd",
+        "src/contador.vhd"
+    ],
+    "constraintsFile": "pins.cst",
+    "programMode": "ram",
+    "testBenches": [
+        "sim/tb_contador.vhd"
+    ],
+    "ghdlOptions": [
+        "--std=08"
+    ],
+    "vhdlFrontend": "auto",
+    "simulation": {
+        "top": "tb_contador",
+        "stopTime": "200us"
+    }
+}

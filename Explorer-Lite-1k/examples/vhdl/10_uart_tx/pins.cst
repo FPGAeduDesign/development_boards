@@ -1,0 +1,6 @@
+// Explorer Lite-1k V1.0 · uart tx
+
+IO_LOC  "clk" 47;
+IO_PORT "clk" IO_TYPE=LVCMOS33;
+IO_LOC  "tx" 10;
+IO_PORT "tx" IO_TYPE=LVCMOS33;

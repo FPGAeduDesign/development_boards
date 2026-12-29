@@ -1,21 +1,52 @@
 # Explorer Lite-1k · Examples
 
-[Español](README.es.md)
+[Español](README.es.md) · [Board](../README.md)
 
-Projects for Gowin EDA.
+**14 VHDL projects**, from the first gate to I2C displays. They are built and programmed with open tools from VS Code.
 
-| Example | Language |
-|---|---|
-| [01 · Switches → LEDs](vhdl/01_interruptor_4bits/) | VHDL |
-| [02 · Blinking LEDs](vhdl/02_led_blink/) | VHDL |
+Install [FPGAeduDesign HDL Workbench](https://github.com/FPGAeduDesign/FPGAeduDesign_VSCode), open an example folder and press **Build and Program**.
 
-## Layout of each example
+## Level 1 · Logic and first timing
 
-```
-NN_name/
-├── src/          
-├── sim/          
-├── docs/         
-├── pins.cst
-└── README.md
-```
+<table>
+<tr>
+<td width="33%" valign="top"><a href="vhdl/01_interruptores/README.md"><img src="vhdl/01_interruptores/docs/portada.png" alt="Switches → LEDs"></a><br><b><a href="vhdl/01_interruptores/README.md">01 · Switches → LEDs</a></b></td>
+<td width="33%" valign="top"><a href="vhdl/02_compuertas/README.md"><img src="vhdl/02_compuertas/docs/portada.png" alt="Logic gates"></a><br><b><a href="vhdl/02_compuertas/README.md">02 · Logic gates</a></b></td>
+<td width="33%" valign="top"><a href="vhdl/03_binario_display/README.md"><img src="vhdl/03_binario_display/docs/portada.png" alt="Binary to display"></a><br><b><a href="vhdl/03_binario_display/README.md">03 · Binary to display</a></b></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a href="vhdl/04_parpadeo/README.md"><img src="vhdl/04_parpadeo/docs/portada.png" alt="Blinking an LED"></a><br><b><a href="vhdl/04_parpadeo/README.md">04 · Blinking an LED</a></b></td>
+<td width="33%"></td>
+<td width="33%"></td>
+</tr>
+</table>
+
+## Level 2 · Sequential circuits
+
+<table>
+<tr>
+<td width="33%" valign="top"><a href="vhdl/05_barrido/README.md"><img src="vhdl/05_barrido/docs/portada.png" alt="LED sweep"></a><br><b><a href="vhdl/05_barrido/README.md">05 · LED sweep</a></b></td>
+<td width="33%" valign="top"><a href="vhdl/06_contador/README.md"><img src="vhdl/06_contador/docs/portada.png" alt="Counter on the display"></a><br><b><a href="vhdl/06_contador/README.md">06 · Counter on the display</a></b></td>
+<td width="33%" valign="top"><a href="vhdl/07_pulsadores/README.md"><img src="vhdl/07_pulsadores/docs/portada.png" alt="Manual counter"></a><br><b><a href="vhdl/07_pulsadores/README.md">07 · Manual counter</a></b></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a href="vhdl/08_rgb_pwm/README.md"><img src="vhdl/08_rgb_pwm/docs/portada.png" alt="RGB LED with PWM"></a><br><b><a href="vhdl/08_rgb_pwm/README.md">08 · RGB LED with PWM</a></b></td>
+<td width="33%" valign="top"><a href="vhdl/09_semaforo/README.md"><img src="vhdl/09_semaforo/docs/portada.png" alt="Traffic light"></a><br><b><a href="vhdl/09_semaforo/README.md">09 · Traffic light</a></b></td>
+<td width="33%"></td>
+</tr>
+</table>
+
+## Level 3 · Communication and displays
+
+<table>
+<tr>
+<td width="33%" valign="top"><a href="vhdl/10_uart_tx/README.md"><img src="vhdl/10_uart_tx/docs/portada.png" alt="UART: transmit"></a><br><b><a href="vhdl/10_uart_tx/README.md">10 · UART: transmit</a></b></td>
+<td width="33%" valign="top"><a href="vhdl/11_uart_rx/README.md"><img src="vhdl/11_uart_rx/docs/portada.png" alt="UART: receive"></a><br><b><a href="vhdl/11_uart_rx/README.md">11 · UART: receive</a></b></td>
+<td width="33%" valign="top"><a href="vhdl/12_escaner_i2c/README.md"><img src="vhdl/12_escaner_i2c/docs/portada.png" alt="I2C scanner"></a><br><b><a href="vhdl/12_escaner_i2c/README.md">12 · I2C scanner</a></b></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a href="vhdl/13_oled/README.md"><img src="vhdl/13_oled/docs/portada.png" alt="Text on an OLED"></a><br><b><a href="vhdl/13_oled/README.md">13 · Text on an OLED</a></b></td>
+<td width="33%" valign="top"><a href="vhdl/14_lcd_i2c/README.md"><img src="vhdl/14_lcd_i2c/docs/portada.png" alt="Text on a 16×2 LCD"></a><br><b><a href="vhdl/14_lcd_i2c/README.md">14 · Text on a 16×2 LCD</a></b></td>
+<td width="33%"></td>
+</tr>
+</table>

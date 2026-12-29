@@ -38,4 +38,4 @@ Dispositivo: `GW1NZ-LV1`.
 
 ## Ejemplos
 
-Hay [ejemplos en VHDL](examples/vhdl/) para empezar; la colección está en desarrollo.
+[14 ejemplos en VHDL](examples/README.es.md), probados en la placa: LEDs, display, RGB, UART, I2C, OLED y LCD.

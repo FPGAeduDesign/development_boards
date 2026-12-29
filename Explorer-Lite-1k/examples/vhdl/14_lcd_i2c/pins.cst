@@ -1,0 +1,11 @@
+// Explorer Lite-1k V1.0 · reloj y LCD I2C (HW-61) enchufado directo al conector
+// El módulo viene como GND VCC SDA SCL y el conector como GND 3V3 SCL SDA,
+// por eso aquí SCL va al pin 27 y SDA al 28. Si conectas con cables, letra con
+// letra, usa SCL = 28 y SDA = 27.
+
+IO_LOC  "clk" 47;
+IO_PORT "clk" IO_TYPE=LVCMOS33;
+IO_LOC  "scl" 27;
+IO_PORT "scl" IO_TYPE=LVCMOS33 PULL_MODE=UP;
+IO_LOC  "sda" 28;
+IO_PORT "sda" IO_TYPE=LVCMOS33 PULL_MODE=UP;

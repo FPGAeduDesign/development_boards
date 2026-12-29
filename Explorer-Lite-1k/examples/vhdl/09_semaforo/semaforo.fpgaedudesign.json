@@ -1,0 +1,26 @@
+{
+    "name": "semaforo",
+    "language": "vhdl",
+    "board": "explorer-lite-1k-v1",
+    "top": "semaforo",
+    "includedFiles": [
+        "src/placa.vhd",
+        "src/divisor.vhd",
+        "src/deco7seg.vhd",
+        "src/control.vhd",
+        "src/semaforo.vhd"
+    ],
+    "constraintsFile": "pins.cst",
+    "programMode": "ram",
+    "testBenches": [
+        "sim/tb_semaforo.vhd"
+    ],
+    "ghdlOptions": [
+        "--std=08"
+    ],
+    "vhdlFrontend": "auto",
+    "simulation": {
+        "top": "tb_semaforo",
+        "stopTime": "5us"
+    }
+}

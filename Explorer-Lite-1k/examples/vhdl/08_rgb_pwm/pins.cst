@@ -1,0 +1,12 @@
+// Explorer Lite-1k V1.0 · rgb pwm
+
+IO_LOC  "clk" 47;
+IO_PORT "clk" IO_TYPE=LVCMOS33;
+IO_LOC  "rst" 13;
+IO_PORT "rst" IO_TYPE=LVCMOS33 PULL_MODE=DOWN;
+IO_LOC  "rgb[0]" 9;
+IO_PORT "rgb[0]" IO_TYPE=LVCMOS33;
+IO_LOC  "rgb[1]" 11;
+IO_PORT "rgb[1]" IO_TYPE=LVCMOS33 DRIVE=4;
+IO_LOC  "rgb[2]" 10;
+IO_PORT "rgb[2]" IO_TYPE=LVCMOS33;

@@ -1,0 +1,28 @@
+{
+    "name": "pulsadores",
+    "language": "vhdl",
+    "board": "explorer-lite-1k-v1",
+    "top": "pulsadores",
+    "includedFiles": [
+        "src/placa.vhd",
+        "src/divisor.vhd",
+        "src/antirrebote.vhd",
+        "src/bcd.vhd",
+        "src/deco7seg.vhd",
+        "src/display.vhd",
+        "src/pulsadores.vhd"
+    ],
+    "constraintsFile": "pins.cst",
+    "programMode": "ram",
+    "testBenches": [
+        "sim/tb_pulsadores.vhd"
+    ],
+    "ghdlOptions": [
+        "--std=08"
+    ],
+    "vhdlFrontend": "auto",
+    "simulation": {
+        "top": "tb_pulsadores",
+        "stopTime": "10us"
+    }
+}

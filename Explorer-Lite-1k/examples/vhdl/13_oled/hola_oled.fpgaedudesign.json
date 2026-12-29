@@ -1,0 +1,27 @@
+{
+    "name": "hola_oled",
+    "language": "vhdl",
+    "board": "explorer-lite-1k-v1",
+    "top": "hola_oled",
+    "includedFiles": [
+        "src/placa.vhd",
+        "src/contador.vhd",
+        "src/i2c.vhd",
+        "src/oled.vhd",
+        "src/pantalla.vhd",
+        "src/hola_oled.vhd"
+    ],
+    "constraintsFile": "pins.cst",
+    "programMode": "ram",
+    "testBenches": [
+        "sim/tb_hola_oled.vhd"
+    ],
+    "ghdlOptions": [
+        "--std=08"
+    ],
+    "vhdlFrontend": "auto",
+    "simulation": {
+        "top": "tb_hola_oled",
+        "stopTime": "2ms"
+    }
+}

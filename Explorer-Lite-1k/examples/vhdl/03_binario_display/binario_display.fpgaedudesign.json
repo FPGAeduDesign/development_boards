@@ -1,0 +1,23 @@
+{
+    "name": "binario_display",
+    "language": "vhdl",
+    "board": "explorer-lite-1k-v1",
+    "top": "binario_display",
+    "includedFiles": [
+        "src/deco7seg.vhd",
+        "src/binario_display.vhd"
+    ],
+    "constraintsFile": "pins.cst",
+    "programMode": "ram",
+    "testBenches": [
+        "sim/tb_binario_display.vhd"
+    ],
+    "ghdlOptions": [
+        "--std=08"
+    ],
+    "vhdlFrontend": "auto",
+    "simulation": {
+        "top": "tb_binario_display",
+        "stopTime": "200ns"
+    }
+}
