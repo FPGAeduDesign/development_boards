@@ -2,7 +2,7 @@
 
 [Español](README.es.md) · [Board](../README.md)
 
-The 16 [examples](../examples/README.md) already built, to try the board without installing the whole toolchain.
+The 18 [examples](../examples/README.md) already built, to try the board without installing the whole toolchain.
 
 | File | What it does | Source |
 |---|---|---|
@@ -22,6 +22,8 @@ The 16 [examples](../examples/README.md) already built, to try the board without
 | [`14_lcd_i2c.fs`](14_lcd_i2c.fs) | Text on a 16×2 LCD (HW-61 at 0x27, plugged in) | [code](../examples/vhdl/14_lcd_i2c/README.md) |
 | [`15_teclado.fs`](15_teclado.fs) | 4×4 keypad on the LCD header (pins 43 to 34) | [code](../examples/vhdl/15_teclado/README.md) |
 | [`16_oled_sh1106.fs`](16_oled_sh1106.fs) | Text on a 1.3 inch OLED (SH1106), rotated image | [code](../examples/vhdl/16_oled_sh1106/README.md) |
+| [`17_distancia.fs`](17_distancia.fs) | HC-SR04 distance on the display | [code](../examples/vhdl/17_distancia/README.md) |
+| [`18_distancia_oled.fs`](18_distancia_oled.fs) | HC-SR04 distance on a 1.3 inch OLED | [code](../examples/vhdl/18_distancia_oled/README.md) |
 
 ## How to load them
 

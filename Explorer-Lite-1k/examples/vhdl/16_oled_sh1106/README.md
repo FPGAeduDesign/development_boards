@@ -1,6 +1,6 @@
 # 16 · 1.3" OLED
 
-[Español](README.es.md) · [← 15](../15_teclado/README.md) · [All examples](../../README.md)
+[Español](README.es.md) · [← 15](../15_teclado/README.md) · [All examples](../../README.md) · [17 →](../17_distancia/README.md)
 
 <img src="docs/portada.png" width="600" alt="1.3" OLED">
 

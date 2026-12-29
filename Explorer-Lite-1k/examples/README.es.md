@@ -2,7 +2,7 @@
 
 [English](README.md) · [La placa](../README.es.md)
 
-**16 proyectos en VHDL**, de la primera compuerta a las pantallas por I2C. Se compilan y cargan con herramientas libres desde VS Code.
+**18 proyectos en VHDL**, de la primera compuerta a las pantallas por I2C. Se compilan y cargan con herramientas libres desde VS Code.
 
 Instala la extensión [FPGAeduDesign HDL Workbench](https://github.com/FPGAeduDesign/FPGAeduDesign_VSCode), abre la carpeta de un ejemplo y pulsa **Build and Program**.
 
@@ -51,7 +51,7 @@ Instala la extensión [FPGAeduDesign HDL Workbench](https://github.com/FPGAeduDe
 </tr>
 <tr>
 <td width="33%" valign="top"><a href="vhdl/16_oled_sh1106/README.es.md"><img src="vhdl/16_oled_sh1106/docs/portada.png" alt="OLED de 1,3&quot;"></a><br><b><a href="vhdl/16_oled_sh1106/README.es.md">16 · OLED de 1,3"</a></b></td>
-<td width="33%"></td>
-<td width="33%"></td>
+<td width="33%" valign="top"><a href="vhdl/17_distancia/README.es.md"><img src="vhdl/17_distancia/docs/portada.png" alt="Regla con ultrasonido"></a><br><b><a href="vhdl/17_distancia/README.es.md">17 · Regla con ultrasonido</a></b></td>
+<td width="33%" valign="top"><a href="vhdl/18_distancia_oled/README.es.md"><img src="vhdl/18_distancia_oled/docs/portada.png" alt="Regla con OLED"></a><br><b><a href="vhdl/18_distancia_oled/README.es.md">18 · Regla con OLED</a></b></td>
 </tr>
 </table>

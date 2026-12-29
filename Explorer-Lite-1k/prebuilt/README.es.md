@@ -2,7 +2,7 @@
 
 [English](README.md) · [La placa](../README.es.md)
 
-Los 16 [ejemplos](../examples/README.es.md) ya compilados, para probar la placa sin instalar todas las herramientas.
+Los 18 [ejemplos](../examples/README.es.md) ya compilados, para probar la placa sin instalar todas las herramientas.
 
 | Archivo | Qué hace | Código |
 |---|---|---|
@@ -22,6 +22,8 @@ Los 16 [ejemplos](../examples/README.es.md) ya compilados, para probar la placa 
 | [`14_lcd_i2c.fs`](14_lcd_i2c.fs) | Texto en LCD 16×2 (HW-61 en 0x27, enchufado directo) | [código](../examples/vhdl/14_lcd_i2c/README.es.md) |
 | [`15_teclado.fs`](15_teclado.fs) | Teclado 4×4 en la fila del LCD (pines 43 a 34) | [código](../examples/vhdl/15_teclado/README.es.md) |
 | [`16_oled_sh1106.fs`](16_oled_sh1106.fs) | Texto en OLED de 1,3 pulgadas (SH1106), imagen girada | [código](../examples/vhdl/16_oled_sh1106/README.es.md) |
+| [`17_distancia.fs`](17_distancia.fs) | Distancia con HC-SR04 en el display | [código](../examples/vhdl/17_distancia/README.es.md) |
+| [`18_distancia_oled.fs`](18_distancia_oled.fs) | Distancia con HC-SR04 en OLED de 1,3 pulgadas | [código](../examples/vhdl/18_distancia_oled/README.es.md) |
 
 ## Cómo cargarlos
 

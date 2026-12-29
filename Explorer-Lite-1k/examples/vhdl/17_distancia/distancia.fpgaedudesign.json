@@ -1,0 +1,28 @@
+{
+    "name": "distancia",
+    "language": "vhdl",
+    "board": "explorer-lite-1k-v1",
+    "top": "distancia",
+    "includedFiles": [
+        "src/placa.vhd",
+        "src/divisor.vhd",
+        "src/deco7seg.vhd",
+        "src/display.vhd",
+        "src/medidor.vhd",
+        "src/filtro.vhd",
+        "src/distancia.vhd"
+    ],
+    "constraintsFile": "pins.cst",
+    "programMode": "ram",
+    "testBenches": [
+        "sim/tb_distancia.vhd"
+    ],
+    "ghdlOptions": [
+        "--std=08"
+    ],
+    "vhdlFrontend": "auto",
+    "simulation": {
+        "top": "tb_distancia",
+        "stopTime": "900us"
+    }
+}

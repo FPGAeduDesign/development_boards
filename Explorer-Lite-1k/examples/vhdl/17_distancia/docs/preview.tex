@@ -1,0 +1,61 @@
+\documentclass[border=10mm,varwidth=17cm]{standalone}
+\input{../../../previews/minimalista.tex}
+\begin{document}
+\begin{minipage}{16cm}
+\cabecera{17}{Regla con ultrasonido}
+\begin{lamina}
+\begin{tikzpicture}[font=\small]
+\node[paso, minimum width=26mm] (a0) at (0,0.0) {Vcc};
+\node[paso, minimum width=26mm] (b0) at (7,0.0) {pin 40 (en alto)};
+\draw[<-] (a0)--(b0);
+\node[paso, minimum width=26mm] (a1) at (0,-0.8) {Trig};
+\node[paso, minimum width=26mm] (b1) at (7,-0.8) {pin 41};
+\draw[<-] (a1)--(b1);
+\node[paso, minimum width=26mm] (a2) at (0,-1.6) {Echo};
+\node[paso, minimum width=26mm] (b2) at (7,-1.6) {pin 42};
+\draw[->] (a2)--(b2);
+\node[paso, minimum width=26mm] (a3) at (0,-2.4000000000000004) {Gnd};
+\node[paso, minimum width=26mm] (b3) at (7,-2.4000000000000004) {pin 43 (en bajo)};
+\draw[<-] (a3)--(b3);
+\node[font=\scriptsize] at (0,0.7) {HC-SR04};
+\node[font=\scriptsize] at (7,0.7) {fila del LCD};
+\end{tikzpicture}
+\leyenda{El sensor va directo en la fila del LCD y toma la alimentación de dos pines. Solo módulos de 3,3 V.}
+\end{lamina}
+\begin{lamina}
+\begin{tikzpicture}[font=\small]
+\node {\begin{tikztimingtable}[timing/xunit=6mm,timing/yunit=5mm]
+  disparo & L 2H 12L\\
+  ultrasonido & 4L H L H L H L H 3L\\
+  eco & 4L 8H 3L\\
+\end{tikztimingtable}};
+\end{tikzpicture}
+\leyenda{Un pulso de 10\,$\mu$s dispara; el eco dura lo que el sonido tarda en ir y volver: 5,82\,$\mu$s por milímetro.}
+\end{lamina}
+\begin{lamina}
+\begin{tikzpicture}[font=\small]
+\node[paso, minimum width=28mm] (b0) at (0.0,0) {medidor};
+\node[paso, minimum width=28mm] (b1) at (3.8,0) {mediana};
+\draw[->] (b0)--(b1);
+\node[paso, minimum width=28mm] (b2) at (7.6,0) {display};
+\draw[->] (b1)--(b2);
+\node[paso, minimum width=28mm] (b3) at (11.399999999999999,0) {4 dígitos};
+\draw[->] (b2)--(b3);
+
+\end{tikzpicture}
+\leyenda{Diagrama de bloques.}
+\end{lamina}
+\begin{lamina}
+\small \begin{tabular}[t]{ll}\toprule Señal & Pin\\\midrule
+\texttt{clk} & 47\\
+\texttt{vcc} & 40\\
+\texttt{disparo} & 41\\
+\texttt{eco} & 42\\
+\texttt{gnd} & 43\\
+\texttt{seg[0..7]} & 34, 32, 30, 29, 28, 33, 31, 27\\
+\texttt{dig[0..3]} & 24, 23, 22, 21\\
+\bottomrule\end{tabular}
+\leyenda{Pines del diseño (\texttt{pins.cst}).}
+\end{lamina}
+\end{minipage}
+\end{document}

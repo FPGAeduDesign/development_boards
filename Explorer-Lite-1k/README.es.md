@@ -14,7 +14,7 @@ La placa de entrada de la serie Explorer, con una FPGA **Gowin GW1NZ-1**, para d
 
 ## Ejemplos
 
-16 proyectos en VHDL, en tres niveles, probados en la placa, cada uno con su simulación y sus diagramas.
+18 proyectos en VHDL, en tres niveles, probados en la placa, cada uno con su simulación y sus diagramas.
 
 <table>
 <tr>
@@ -29,7 +29,7 @@ La placa de entrada de la serie Explorer, con una FPGA **Gowin GW1NZ-1**, para d
 </tr>
 </table>
 
-**[Ver los 16 ejemplos →](examples/README.es.md)** · [Bitstreams listos para cargar](prebuilt/README.es.md)
+**[Ver los 18 ejemplos →](examples/README.es.md)** · [Bitstreams listos para cargar](prebuilt/README.es.md)
 
 Los ejemplos en **Verilog** y **SystemVerilog** están en desarrollo.
 
@@ -41,11 +41,12 @@ Los ejemplos en **Verilog** y **SystemVerilog** están en desarrollo.
 | 4 LEDs | activos en alto | 24 23 22 21 | [01](examples/vhdl/01_interruptores/README.es.md) [02](examples/vhdl/02_compuertas/README.es.md) [04](examples/vhdl/04_parpadeo/README.es.md) [05](examples/vhdl/05_barrido/README.es.md) |
 | 4 interruptores DIP | activos en alto | 20 19 18 17 | [01](examples/vhdl/01_interruptores/README.es.md) [02](examples/vhdl/02_compuertas/README.es.md) [03](examples/vhdl/03_binario_display/README.es.md) [06](examples/vhdl/06_contador/README.es.md) |
 | 2 pulsadores | SW1, SW2 | 13 44 | [06](examples/vhdl/06_contador/README.es.md) [07](examples/vhdl/07_pulsadores/README.es.md) [08](examples/vhdl/08_rgb_pwm/README.es.md) [09](examples/vhdl/09_semaforo/README.es.md) |
-| Display de 4 dígitos | multiplexado | segmentos 34 32 30 29 28 33 31 27 · dígitos 24 23 22 21 | [03](examples/vhdl/03_binario_display/README.es.md) [06](examples/vhdl/06_contador/README.es.md) [07](examples/vhdl/07_pulsadores/README.es.md) [09](examples/vhdl/09_semaforo/README.es.md) [11](examples/vhdl/11_uart_rx/README.es.md) |
+| Display de 4 dígitos | multiplexado | segmentos 34 32 30 29 28 33 31 27 · dígitos 24 23 22 21 | [03](examples/vhdl/03_binario_display/README.es.md) [06](examples/vhdl/06_contador/README.es.md) [07](examples/vhdl/07_pulsadores/README.es.md) [09](examples/vhdl/09_semaforo/README.es.md) [11](examples/vhdl/11_uart_rx/README.es.md) [17](examples/vhdl/17_distancia/README.es.md) |
 | LED RGB | R, G, B | 9 11 10 | [08](examples/vhdl/08_rgb_pwm/README.es.md) [09](examples/vhdl/09_semaforo/README.es.md) |
 | UART | CH340, 115200 | TX 10 · RX 11 | [10](examples/vhdl/10_uart_tx/README.es.md) [11](examples/vhdl/11_uart_rx/README.es.md) [12](examples/vhdl/12_escaner_i2c/README.es.md) |
-| I2C | OLED SSD1306, LCD | SCL 28 · SDA 27 | [12](examples/vhdl/12_escaner_i2c/README.es.md) [13](examples/vhdl/13_oled/README.es.md) [14](examples/vhdl/14_lcd_i2c/README.es.md) [16](examples/vhdl/16_oled_sh1106/README.es.md) |
+| I2C | OLED SSD1306, LCD | SCL 28 · SDA 27 | [12](examples/vhdl/12_escaner_i2c/README.es.md) [13](examples/vhdl/13_oled/README.es.md) [14](examples/vhdl/14_lcd_i2c/README.es.md) [16](examples/vhdl/16_oled_sh1106/README.es.md) [18](examples/vhdl/18_distancia_oled/README.es.md) |
 | Teclado 4×4 (externo) | en la fila del LCD | filas 43 42 41 40 · columnas 39 38 35 34 | [15](examples/vhdl/15_teclado/README.es.md) |
+| Sensor HC-SR04 (externo) | en la fila del LCD | Vcc 40 · Trig 41 · Echo 42 · GND 43 | [17](examples/vhdl/17_distancia/README.es.md) [18](examples/vhdl/18_distancia_oled/README.es.md) |
 | LCD paralelo | HD44780 | RS 31 · RW 32 · E 33 · D 34 35 38 39 40 41 42 43 | — |
 | PSRAM | 8 MB, opcional | CS 42 · SCK 6 · SIO 40 39 38 41 | — |
 

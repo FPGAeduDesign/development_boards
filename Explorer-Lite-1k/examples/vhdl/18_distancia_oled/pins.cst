@@ -1,0 +1,17 @@
+// Explorer Lite-1k V1.0 · HC-SR04 en la fila del LCD (pines 40 a 43) y OLED de 1,3" por I2C
+// El sensor toma la alimentación de dos pines: solo un módulo de 3,3 V (RCWL-9610A), 40 = Vcc, 43 = GND
+
+IO_LOC  "clk" 47;
+IO_PORT "clk" IO_TYPE=LVCMOS33;
+IO_LOC  "vcc" 40;
+IO_PORT "vcc" IO_TYPE=LVCMOS33 DRIVE=16;
+IO_LOC  "disparo" 41;
+IO_PORT "disparo" IO_TYPE=LVCMOS33 DRIVE=4;
+IO_LOC  "eco" 42;
+IO_PORT "eco" IO_TYPE=LVCMOS33 PULL_MODE=DOWN;
+IO_LOC  "gnd" 43;
+IO_PORT "gnd" IO_TYPE=LVCMOS33 DRIVE=16;
+IO_LOC  "scl" 28;
+IO_PORT "scl" IO_TYPE=LVCMOS33 PULL_MODE=UP;
+IO_LOC  "sda" 27;
+IO_PORT "sda" IO_TYPE=LVCMOS33 PULL_MODE=UP;

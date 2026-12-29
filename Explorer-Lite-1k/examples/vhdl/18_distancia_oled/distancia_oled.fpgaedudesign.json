@@ -1,0 +1,29 @@
+{
+    "name": "distancia_oled",
+    "language": "vhdl",
+    "board": "explorer-lite-1k-v1",
+    "top": "distancia_oled",
+    "includedFiles": [
+        "src/placa.vhd",
+        "src/divisor.vhd",
+        "src/medidor.vhd",
+        "src/i2c.vhd",
+        "src/oled.vhd",
+        "src/pantalla.vhd",
+        "src/filtro.vhd",
+        "src/distancia_oled.vhd"
+    ],
+    "constraintsFile": "pins.cst",
+    "programMode": "ram",
+    "testBenches": [
+        "sim/tb_distancia_oled.vhd"
+    ],
+    "ghdlOptions": [
+        "--std=08"
+    ],
+    "vhdlFrontend": "auto",
+    "simulation": {
+        "top": "tb_distancia_oled",
+        "stopTime": "1ms"
+    }
+}

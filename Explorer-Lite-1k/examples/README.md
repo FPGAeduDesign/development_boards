@@ -2,7 +2,7 @@
 
 [Español](README.es.md) · [Board](../README.md)
 
-**16 VHDL projects**, from the first gate to I2C displays. They are built and programmed with open tools from VS Code.
+**18 VHDL projects**, from the first gate to I2C displays. They are built and programmed with open tools from VS Code.
 
 Install [FPGAeduDesign HDL Workbench](https://github.com/FPGAeduDesign/FPGAeduDesign_VSCode), open an example folder and press **Build and Program**.
 
@@ -51,7 +51,7 @@ Install [FPGAeduDesign HDL Workbench](https://github.com/FPGAeduDesign/FPGAeduDe
 </tr>
 <tr>
 <td width="33%" valign="top"><a href="vhdl/16_oled_sh1106/README.md"><img src="vhdl/16_oled_sh1106/docs/portada.png" alt="1.3&quot; OLED"></a><br><b><a href="vhdl/16_oled_sh1106/README.md">16 · 1.3" OLED</a></b></td>
-<td width="33%"></td>
-<td width="33%"></td>
+<td width="33%" valign="top"><a href="vhdl/17_distancia/README.md"><img src="vhdl/17_distancia/docs/portada.png" alt="Ultrasonic ruler"></a><br><b><a href="vhdl/17_distancia/README.md">17 · Ultrasonic ruler</a></b></td>
+<td width="33%" valign="top"><a href="vhdl/18_distancia_oled/README.md"><img src="vhdl/18_distancia_oled/docs/portada.png" alt="Ruler on an OLED"></a><br><b><a href="vhdl/18_distancia_oled/README.md">18 · Ruler on an OLED</a></b></td>
 </tr>
 </table>
