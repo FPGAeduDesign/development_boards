@@ -12,7 +12,7 @@ FPGA boards and examples to learn digital design, made for Latin American studen
 
 1. Pick your board below and open its page and manual.
 2. **[Install the extension](https://github.com/FPGAeduDesign/FPGAeduDesign_VSCode/releases/latest)**: simulate, build and program from VS Code, with open-source tools.
-3. If you have the Edge-9k, follow the [21 VHDL examples](Explorer-Edge-9k/examples/README.md).
+3. Follow the VHDL examples for your board: [Edge-9k](Explorer-Edge-9k/examples/README.md) (21) · [Lite-1k](Explorer-Lite-1k/examples/README.md) (14).
 
 <table>
 <tr>
@@ -31,7 +31,7 @@ FPGA boards and examples to learn digital design, made for Latin American studen
 |---|---|---|
 | **Explorer Edge-9k** | GW1NR-9 | [Page](Explorer-Edge-9k/README.md) · [Manual](Explorer-Edge-9k/docs/Manual_Explorer_Edge-9k_v1.4_es.pdf) · [Examples](Explorer-Edge-9k/examples/README.md) |
 | **Explorer Neo-5k** | GW1N-4 | [Page](Explorer-Neo-5k/README.md) · [Manual](Explorer-Neo-5k/docs/UserManual_ExplorerNeo5K_es.pdf) |
-| **Explorer Lite-1k** | GW1NZ-1 | [Page](Explorer-Lite-1k/README.md) · [Manual](Explorer-Lite-1k/docs/UserManualExplorerLite1k.pdf) |
+| **Explorer Lite-1k** | GW1NZ-1 | [Page](Explorer-Lite-1k/README.md) · [Manual](Explorer-Lite-1k/docs/UserManualExplorerLite1k.pdf) · [Examples](Explorer-Lite-1k/examples/README.md) |
 | **Kallpax Core-20k** | GW2AR-18 | [Page](Kallpax-Core-20k/README.md) · [Manual](Kallpax-Core-20k/docs/Manual_Kallpax_Core-20k_v1.2_es.pdf) |
 
 [Explorer series catalog (PDF)](catalog/catalog_explorer_series.pdf)
