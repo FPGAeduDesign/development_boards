@@ -1,6 +1,6 @@
 # 15 · 4×4 keypad
 
-[Español](README.es.md) · [← 14](../14_lcd_i2c/README.md) · [All examples](../../README.md)
+[Español](README.es.md) · [← 14](../14_lcd_i2c/README.md) · [All examples](../../README.md) · [16 →](../16_oled_sh1106/README.md)
 
 <img src="docs/portada.png" width="600" alt="4×4 keypad">
 

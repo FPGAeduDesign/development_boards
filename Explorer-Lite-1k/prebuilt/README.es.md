@@ -2,7 +2,7 @@
 
 [English](README.md) · [La placa](../README.es.md)
 
-Los 15 [ejemplos](../examples/README.es.md) ya compilados, para probar la placa sin instalar todas las herramientas.
+Los 16 [ejemplos](../examples/README.es.md) ya compilados, para probar la placa sin instalar todas las herramientas.
 
 | Archivo | Qué hace | Código |
 |---|---|---|
@@ -21,6 +21,7 @@ Los 15 [ejemplos](../examples/README.es.md) ya compilados, para probar la placa 
 | [`13_oled.fs`](13_oled.fs) | Texto en OLED SSD1306 128×32 | [código](../examples/vhdl/13_oled/README.es.md) |
 | [`14_lcd_i2c.fs`](14_lcd_i2c.fs) | Texto en LCD 16×2 (HW-61 en 0x27, enchufado directo) | [código](../examples/vhdl/14_lcd_i2c/README.es.md) |
 | [`15_teclado.fs`](15_teclado.fs) | Teclado 4×4 en la fila del LCD (pines 43 a 34) | [código](../examples/vhdl/15_teclado/README.es.md) |
+| [`16_oled_sh1106.fs`](16_oled_sh1106.fs) | Texto en OLED de 1,3 pulgadas (SH1106), imagen girada | [código](../examples/vhdl/16_oled_sh1106/README.es.md) |
 
 ## Cómo cargarlos
 

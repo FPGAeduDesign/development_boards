@@ -1,6 +1,6 @@
 # 15 · Teclado 4×4
 
-[English](README.md) · [← 14](../14_lcd_i2c/README.es.md) · [Todos los ejemplos](../../README.es.md)
+[English](README.md) · [← 14](../14_lcd_i2c/README.es.md) · [Todos los ejemplos](../../README.es.md) · [16 →](../16_oled_sh1106/README.es.md)
 
 <img src="docs/portada.png" width="600" alt="Teclado 4×4">
 

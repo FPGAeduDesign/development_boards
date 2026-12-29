@@ -1,0 +1,8 @@
+// Explorer Lite-1k V1.0 · reloj y I2C
+
+IO_LOC  "clk" 47;
+IO_PORT "clk" IO_TYPE=LVCMOS33;
+IO_LOC  "scl" 28;
+IO_PORT "scl" IO_TYPE=LVCMOS33 PULL_MODE=UP;
+IO_LOC  "sda" 27;
+IO_PORT "sda" IO_TYPE=LVCMOS33 PULL_MODE=UP;

@@ -2,7 +2,7 @@
 
 [Español](README.es.md) · [Board](../README.md)
 
-The 15 [examples](../examples/README.md) already built, to try the board without installing the whole toolchain.
+The 16 [examples](../examples/README.md) already built, to try the board without installing the whole toolchain.
 
 | File | What it does | Source |
 |---|---|---|
@@ -21,6 +21,7 @@ The 15 [examples](../examples/README.md) already built, to try the board without
 | [`13_oled.fs`](13_oled.fs) | Text on a 128×32 SSD1306 OLED | [code](../examples/vhdl/13_oled/README.md) |
 | [`14_lcd_i2c.fs`](14_lcd_i2c.fs) | Text on a 16×2 LCD (HW-61 at 0x27, plugged in) | [code](../examples/vhdl/14_lcd_i2c/README.md) |
 | [`15_teclado.fs`](15_teclado.fs) | 4×4 keypad on the LCD header (pins 43 to 34) | [code](../examples/vhdl/15_teclado/README.md) |
+| [`16_oled_sh1106.fs`](16_oled_sh1106.fs) | Text on a 1.3 inch OLED (SH1106), rotated image | [code](../examples/vhdl/16_oled_sh1106/README.md) |
 
 ## How to load them
 
