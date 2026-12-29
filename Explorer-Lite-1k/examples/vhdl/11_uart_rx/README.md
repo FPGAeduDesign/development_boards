@@ -46,6 +46,12 @@ What you type in the serial monitor (115200, the **UART** USB-C port) reaches th
 
 Make the `c` key clear the display.
 
+<details><summary><b>How it works, in figures (in Spanish)</b></summary>
+
+<img src="docs/preview.png" width="620" alt="Figures">
+
+</details>
+
 <details><summary><b>Pins</b></summary>
 
 | Signal | On the board | Pin |

@@ -42,6 +42,12 @@ LED4 is on for half a second and off for half a second. The FPGA counts 27 milli
 
 Change `CLK_HZ / 2` to `CLK_HZ / 10`. How many times per second does it blink?
 
+<details><summary><b>How it works, in figures (in Spanish)</b></summary>
+
+<img src="docs/preview.png" width="620" alt="Figures">
+
+</details>
+
 <details><summary><b>Pins</b></summary>
 
 | Signal | On the board | Pin |

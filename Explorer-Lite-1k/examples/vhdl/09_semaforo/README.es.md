@@ -58,6 +58,12 @@
 
 Cambia los tiempos en `control.vhd`.
 
+<details><summary><b>Cómo funciona, en figuras</b></summary>
+
+<img src="docs/preview.png" width="620" alt="Figuras">
+
+</details>
+
 <details><summary><b>Pines</b></summary>
 
 | Señal | En la placa | Pin |

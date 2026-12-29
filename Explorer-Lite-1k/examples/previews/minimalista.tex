@@ -1,0 +1,60 @@
+% FPGAeduDesign · estilo minimalista de las previsualizaciones
+\usepackage[T1]{fontenc}
+\usepackage{libertine}
+\usepackage{circuitikz}
+\usepackage{tikz-timing}
+\usepackage{booktabs}
+\usetikzlibrary{arrows.meta,positioning}
+\definecolor{ac}{HTML}{0077B6}
+\definecolor{rojo}{HTML}{D62828}
+\ctikzset{seven seg/color on=rojo, seven seg/color off=black!9, seven seg/width=0.32, seven seg/thickness=2.4pt}
+\tikzset{b/.style={draw, minimum height=8mm, minimum width=22mm}, >={Stealth}}
+% \encabezado{número}{nombre}{ancho en cm}
+\newcommand{\encabezado}[3]{%
+  \node[anchor=west, font=\LARGE] at (0,0.7) {#2};
+  \node[anchor=east, text=ac] at (#3,0.7) {\textsc{ejemplo #1 · explorer lite-1k}};
+  \draw[line width=0.5pt] (0,0.2) -- (#3,0.2);}
+\newcommand{\figura}[3]{\node at (#1,#2) {\textit{Fig.} #3};}
+% display de cuatro dígitos con displays de circuitikz: \cuatro{x}{y}{d1}{d2}{d3}{d4}
+\newcommand{\cuatro}[6]{%
+  \foreach \v [count=\i from 0] in {#3,#4,#5,#6} {
+    \node[bare7seg, circuitikz/seven seg/value=\v, circuitikz/seven seg/dot=none, circuitikz/seven seg/box=off] at (#1+0.62*\i,#2) {};}
+  \draw[black!45, rounded corners=2pt] (#1-0.42,#2-0.6) rectangle (#1+2.28,#2+0.6);}
+% --- piezas comunes de las figuras ---
+\usepackage{caption}
+\captionsetup{font=small, labelfont=it, labelsep=period}
+\definecolor{verde}{HTML}{2A9D3A}
+\definecolor{azul}{HTML}{1D4ED8}
+\definecolor{ambar}{HTML}{F4A100}
+% \cabecera{número}{nombre}
+\newcommand{\cabecera}[2]{\noindent{\LARGE #2}\hfill{\color{ac}\textsc{ejemplo #1 · explorer lite-1k}}\par\vspace{-4pt}\noindent\rule{\linewidth}{0.5pt}\par}
+\newenvironment{lamina}{\par\vspace{5mm}\begin{center}}{\end{center}}
+\newcommand{\leyenda}[1]{\par\vspace{1mm}\captionof{figure}{#1}}
+% \ledsb{x}{y}{bits de LD1 a LD8, separados por comas}
+\newcommand{\ledsb}[3]{\edef\listaleds{#3}\foreach \v [count=\i from 0] in \listaleds {
+  \ifnum\v=1 \fill[rojo] (#1+0.45*\i,#2) circle (4.2pt); \else \fill[black!10] (#1+0.45*\i,#2) circle (4.2pt); \fi
+  \draw[black!50] (#1+0.45*\i,#2) circle (4.2pt);}}
+% \dips{x}{y}{valores de DIP 1 en adelante}
+\newcommand{\dips}[3]{\foreach \v [count=\i from 0] in {#3} {
+  \fill[black!8, rounded corners=1pt] (#1+0.55*\i-0.18,#2-0.45) rectangle (#1+0.55*\i+0.18,#2+0.45);
+  \fill[ac] (#1+0.55*\i-0.13,#2-0.4+0.45*\v) rectangle (#1+0.55*\i+0.13,#2-0.05+0.45*\v);
+  \node[font=\scriptsize] at (#1+0.55*\i,#2-0.72) {\the\numexpr\i+1\relax};}}
+\newcommand{\monitor}[4]{\fill[black!85, rounded corners=3pt] (#1-0.15,#2-0.15) rectangle (#1+#3+0.15,#2+#4+0.15);
+  \draw[black!85, line width=3pt] (#1+#3/2,#2-0.15) -- (#1+#3/2,#2-0.55) (#1+#3/2-1,#2-0.55) -- (#1+#3/2+1,#2-0.55);}
+\newcommand{\mano}{%
+  \fill[orange!50!brown] (-0.55,-1.9) -- (-0.55,-0.6) .. controls (-1.2,0) and (-1.3,0.3) .. (-1.0,0.35) -- (-0.55,-0.05)
+   -- (-0.55,1.0) .. controls (-0.5,1.25) and (-0.25,1.25) .. (-0.22,1.0) -- (-0.2,0.25) -- (-0.15,1.35) .. controls (-0.08,1.6) and (0.16,1.6) .. (0.18,1.35)
+   -- (0.18,0.25) -- (0.25,1.2) .. controls (0.32,1.45) and (0.56,1.45) .. (0.57,1.2) -- (0.55,0.15) -- (0.66,0.75) .. controls (0.75,0.98) and (0.98,0.95) .. (0.96,0.7)
+   -- (0.75,-0.7) -- (0.6,-1.0) -- (0.6,-1.9) -- cycle;}
+% mano cortada en franjas (tearing)
+\newcommand{\manocortada}[2]{\foreach \y/\d in {-1.9/0,-1.4/0.3,-0.9/-0.25,-0.4/0.4,0.1/-0.35,0.6/0.3,1.1/-0.2} {
+  \begin{scope}\clip (#1-2,#2+\y) rectangle (#1+2,#2+\y+0.5); \begin{scope}[shift={(#1+\d,#2)}]\mano\end{scope}\end{scope}}}
+\tikzset{paso/.style={draw, rounded corners=2pt, minimum height=8mm, minimum width=20mm, align=center, font=\small}}
+% cuatro dígitos; 'off' deja un dígito apagado
+\newcommand{\cuatroh}[3]{\foreach \v [count=\i from 0] in {#3} {
+  \def\vacio{off}\def\letraA{a}
+  \ifx\v\vacio \node[bare7seg, circuitikz/seven seg/bits=0000000, circuitikz/seven seg/dot=none, circuitikz/seven seg/box=off] at (#1+0.62*\i,#2) {};
+  \else\ifx\v\letraA \node[bare7seg, circuitikz/seven seg/bits=1110111, circuitikz/seven seg/dot=none, circuitikz/seven seg/box=off] at (#1+0.62*\i,#2) {};
+  \else \node[bare7seg, circuitikz/seven seg/value=\v, circuitikz/seven seg/dot=none, circuitikz/seven seg/box=off] at (#1+0.62*\i,#2) {};\fi\fi}
+  \draw[black!45, rounded corners=2pt] (#1-0.42,#2-0.6) rectangle (#1+2.28,#2+0.6);}
+\AtBeginDocument{\renewcommand{\figurename}{Fig.}}

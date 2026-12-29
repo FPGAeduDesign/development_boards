@@ -72,6 +72,12 @@ Viene preparado para 128×32. Si la tuya es de 128×64, cambia `OLED_FILAS` en `
 
 [SVG](docs/fsm_oled_estado.svg)
 
+<details><summary><b>Cómo funciona, en figuras</b></summary>
+
+<img src="docs/preview.png" width="620" alt="Figuras">
+
+</details>
+
 <details><summary><b>Pines</b></summary>
 
 | Señal | En la placa | Pin |

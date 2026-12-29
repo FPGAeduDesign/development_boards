@@ -46,6 +46,12 @@ El LED RGB sube de apagado a máximo brillo en rojo, luego en verde y luego en a
 
 Enciende dos colores a la vez para obtener amarillo, cian o magenta.
 
+<details><summary><b>Cómo funciona, en figuras</b></summary>
+
+<img src="docs/preview.png" width="620" alt="Figuras">
+
+</details>
+
 <details><summary><b>Pines</b></summary>
 
 | Señal | En la placa | Pin |

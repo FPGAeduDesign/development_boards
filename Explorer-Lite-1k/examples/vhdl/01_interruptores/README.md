@@ -36,6 +36,12 @@ Each DIP switch lights its LED: DIP 1 to 4 drive LED4 to LED7. It checks that th
 
 - [`interruptores.vhd`](src/interruptores.vhd)
 
+<details><summary><b>How it works, in figures (in Spanish)</b></summary>
+
+<img src="docs/preview.png" width="620" alt="Figures">
+
+</details>
+
 <details><summary><b>Pins</b></summary>
 
 | Signal | On the board | Pin |

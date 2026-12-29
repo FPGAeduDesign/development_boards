@@ -44,6 +44,12 @@ The display counts from 0000 to 9999, 33 numbers per second. With DIP 4 on it co
 - [`divisor.vhd`](src/divisor.vhd)
 - [`placa.vhd`](src/placa.vhd)
 
+<details><summary><b>How it works, in figures (in Spanish)</b></summary>
+
+<img src="docs/preview.png" width="620" alt="Figures">
+
+</details>
+
 <details><summary><b>Pins</b></summary>
 
 | Signal | On the board | Pin |

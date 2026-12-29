@@ -43,6 +43,12 @@ Los LEDs se llenan de LED4 a LED7, se apagan y se llenan de LED7 a LED4.
 
 Cambia `CICLOS_PASO` para que vaya más rápido o más lento.
 
+<details><summary><b>Cómo funciona, en figuras</b></summary>
+
+<img src="docs/preview.png" width="620" alt="Figuras">
+
+</details>
+
 <details><summary><b>Pines</b></summary>
 
 | Señal | En la placa | Pin |

@@ -76,3 +76,10 @@ The two signals **end up swapped** because the backpack and the board order them
 ## Try it
 
 Change `LINEA1` in `lcd.vhd` to your name (exactly 16 characters).
+
+<details><summary><b>How it works, in figures (in Spanish)</b></summary>
+
+<img src="docs/preview.png" width="620" alt="Figures">
+
+</details>
+

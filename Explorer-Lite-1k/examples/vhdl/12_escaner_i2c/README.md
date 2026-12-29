@@ -62,6 +62,12 @@ It is the first thing to try when a display or sensor does not answer. The name 
 
 [SVG](docs/fsm_escaner_estado.svg)
 
+<details><summary><b>How it works, in figures (in Spanish)</b></summary>
+
+<img src="docs/preview.png" width="620" alt="Figures">
+
+</details>
+
 <details><summary><b>Pins</b></summary>
 
 | Signal | On the board | Pin |

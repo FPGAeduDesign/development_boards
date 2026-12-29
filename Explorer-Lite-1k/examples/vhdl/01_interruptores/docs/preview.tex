@@ -1,0 +1,31 @@
+\documentclass[border=10mm,varwidth=17cm]{standalone}
+\input{../../../previews/minimalista.tex}
+\begin{document}
+\begin{minipage}{16cm}
+\cabecera{01}{Interruptores a LEDs}
+\begin{lamina}
+\begin{tikzpicture}[font=\small]
+\dips{0}{0}{1,0,1,0}\node at (0.8,0.85) {interruptores DIP};
+\draw[->] (2.6,0)--(4,0);
+\ledsb{4.8}{0}{1,0,1,0}\node at (5.5,0.85) {LED4 a LED7};
+\end{tikzpicture}
+\leyenda{DIP 1 a 4 encienden LED4 a LED7: cada interruptor, su LED.}
+\end{lamina}
+\begin{lamina}
+\begin{tikzpicture}[font=\small]
+\node[paso, minimum width=28mm] (b0) at (0.0,0.0) {DIP 1..4};
+\node[paso, minimum width=28mm] (b1) at (3.8,0.0) {cable directo};
+\draw[->] (b0)--(b1);
+\node[paso, minimum width=28mm] (b2) at (7.6,0.0) {LED4..LED7};
+\draw[->] (b1)--(b2);
+\end{tikzpicture}
+\leyenda{Diagrama de bloques.}
+\end{lamina}
+\begin{lamina}
+\small \begin{tabular}[t]{ll}\toprule Señal & Pin\\\midrule
+\texttt{sw[0..3]} & 20, 19, 18, 17\\
+\texttt{led[0..3]} & 24, 23, 22, 21\\\bottomrule\end{tabular}
+\leyenda{Pines del diseño (\texttt{pins.cst}).}
+\end{lamina}
+\end{minipage}
+\end{document}

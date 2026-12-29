@@ -62,6 +62,12 @@ Es lo primero que conviene probar cuando una pantalla o un sensor no responde. E
 
 [SVG](docs/fsm_escaner_estado.svg)
 
+<details><summary><b>Cómo funciona, en figuras</b></summary>
+
+<img src="docs/preview.png" width="620" alt="Figuras">
+
+</details>
+
 <details><summary><b>Pines</b></summary>
 
 | Señal | En la placa | Pin |

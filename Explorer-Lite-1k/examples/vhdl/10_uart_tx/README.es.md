@@ -46,6 +46,12 @@ El azul del LED RGB comparte este pin: es normal verlo parpadear.
 
 Cambia `TEXTO` en `mensaje.vhd` por tu nombre.
 
+<details><summary><b>Cómo funciona, en figuras</b></summary>
+
+<img src="docs/preview.png" width="620" alt="Figuras">
+
+</details>
+
 <details><summary><b>Pines</b></summary>
 
 | Señal | En la placa | Pin |

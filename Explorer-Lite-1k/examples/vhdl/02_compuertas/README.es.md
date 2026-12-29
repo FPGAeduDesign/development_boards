@@ -43,6 +43,12 @@ DIP 1 es `a` y DIP 2 es `b`. Cada LED muestra una compuerta.
 
 - [`compuertas.vhd`](src/compuertas.vhd)
 
+<details><summary><b>Cómo funciona, en figuras</b></summary>
+
+<img src="docs/preview.png" width="620" alt="Figuras">
+
+</details>
+
 <details><summary><b>Pines</b></summary>
 
 | Señal | En la placa | Pin |

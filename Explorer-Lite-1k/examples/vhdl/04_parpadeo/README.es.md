@@ -42,6 +42,12 @@ LED4 se enciende medio segundo y se apaga medio segundo. La FPGA cuenta 27 millo
 
 Cambia `CLK_HZ / 2` por `CLK_HZ / 10`. ¿Cuántas veces parpadea por segundo?
 
+<details><summary><b>Cómo funciona, en figuras</b></summary>
+
+<img src="docs/preview.png" width="620" alt="Figuras">
+
+</details>
+
 <details><summary><b>Pines</b></summary>
 
 | Señal | En la placa | Pin |

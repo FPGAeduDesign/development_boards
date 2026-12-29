@@ -44,6 +44,12 @@ Con los cuatro interruptores formas un número y el dígito de la derecha lo mue
 
 Cambia `dig` para mostrar el número en otro dígito.
 
+<details><summary><b>Cómo funciona, en figuras</b></summary>
+
+<img src="docs/preview.png" width="620" alt="Figuras">
+
+</details>
+
 <details><summary><b>Pines</b></summary>
 
 | Señal | En la placa | Pin |

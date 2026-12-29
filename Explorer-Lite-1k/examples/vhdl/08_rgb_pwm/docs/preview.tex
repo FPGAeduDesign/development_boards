@@ -1,0 +1,45 @@
+\documentclass[border=10mm,varwidth=17cm]{standalone}
+\input{../../../previews/minimalista.tex}
+\begin{document}
+\begin{minipage}{16cm}
+\cabecera{08}{LED RGB con PWM}
+\begin{lamina}
+\begin{tikzpicture}[font=\small]
+\foreach \c/\x/\n in {rojo/0/rojo, verde/3.2/verde, azul/6.4/azul} {
+  \fill[\c!25] (\x,0)--(\x+3,2)--(\x+3,0)--cycle; \draw[\c,line width=1.2pt] (\x,0)--(\x+3,2)--(\x+3,0);
+  \fill[\c] (\x+1.5,-0.55) circle (6pt); \node[font=\scriptsize] at (\x+1.5,-1.05) {\n, 1 s};}
+\draw[->] (-0.2,0)--(-0.2,2.3) node[above,font=\scriptsize]{brillo}; \draw[->] (-0.2,0)--(10,0) node[right,font=\scriptsize]{tiempo};
+\end{tikzpicture}
+\leyenda{El brillo sube de cero al máximo en cada color; SW1 vuelve a rojo. Desconecta el cable UART: comparte el pin del verde.}
+\end{lamina}
+\begin{lamina}
+\begin{tikzpicture}[font=\small]
+\node {\begin{tikztimingtable}[timing/xunit=5mm,timing/yunit=5mm]
+ 10\,\% & 0.4H 3.6L 0.4H 3.6L 0.4H 3.6L\\
+ 50\,\% & 2H 2L 2H 2L 2H 2L\\
+ 90\,\% & 3.6H 0.4L 3.6H 0.4L 3.6H 0.4L\\
+\end{tikztimingtable}};
+\end{tikzpicture}
+\leyenda{PWM: cuanto más tiempo en alto, más brillo.}
+\end{lamina}
+\begin{lamina}
+\begin{tikzpicture}[font=\small]
+\node[paso, minimum width=28mm] (b0) at (0.0,0.0) {divisor};
+\node[paso, minimum width=28mm] (b1) at (3.8,0.0) {rampa};
+\draw[->] (b0)--(b1);
+\node[paso, minimum width=28mm] (b2) at (7.6,0.0) {PWM};
+\draw[->] (b1)--(b2);
+\node[paso, minimum width=28mm] (b3) at (11.4,0.0) {LED RGB};
+\draw[->] (b2)--(b3);
+\end{tikzpicture}
+\leyenda{Diagrama de bloques.}
+\end{lamina}
+\begin{lamina}
+\small \begin{tabular}[t]{ll}\toprule Señal & Pin\\\midrule
+\texttt{clk} & 47\\
+\texttt{rst} & 13\\
+\texttt{rgb[0..2]} & 9, 11, 10\\\bottomrule\end{tabular}
+\leyenda{Pines del diseño (\texttt{pins.cst}).}
+\end{lamina}
+\end{minipage}
+\end{document}

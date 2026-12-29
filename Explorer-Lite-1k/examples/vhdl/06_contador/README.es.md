@@ -44,6 +44,12 @@ El display cuenta de 0000 a 9999, 33 números por segundo. Con DIP 4 arriba cuen
 - [`divisor.vhd`](src/divisor.vhd)
 - [`placa.vhd`](src/placa.vhd)
 
+<details><summary><b>Cómo funciona, en figuras</b></summary>
+
+<img src="docs/preview.png" width="620" alt="Figuras">
+
+</details>
+
 <details><summary><b>Pines</b></summary>
 
 | Señal | En la placa | Pin |

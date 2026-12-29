@@ -46,6 +46,12 @@ Lo que escribes en el monitor serie (115200, puerto del USB-C **UART**) llega a 
 
 Haz que la tecla `c` ponga el display en cero.
 
+<details><summary><b>Cómo funciona, en figuras</b></summary>
+
+<img src="docs/preview.png" width="620" alt="Figuras">
+
+</details>
+
 <details><summary><b>Pines</b></summary>
 
 | Señal | En la placa | Pin |

@@ -44,6 +44,12 @@ The four switches form a number and the rightmost digit shows it in hexadecimal,
 
 Change `dig` to show the number on another digit.
 
+<details><summary><b>How it works, in figures (in Spanish)</b></summary>
+
+<img src="docs/preview.png" width="620" alt="Figures">
+
+</details>
+
 <details><summary><b>Pins</b></summary>
 
 | Signal | On the board | Pin |

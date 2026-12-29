@@ -43,6 +43,12 @@ DIP 1 is `a` and DIP 2 is `b`. Each LED shows one gate.
 
 - [`compuertas.vhd`](src/compuertas.vhd)
 
+<details><summary><b>How it works, in figures (in Spanish)</b></summary>
+
+<img src="docs/preview.png" width="620" alt="Figures">
+
+</details>
+
 <details><summary><b>Pins</b></summary>
 
 | Signal | On the board | Pin |

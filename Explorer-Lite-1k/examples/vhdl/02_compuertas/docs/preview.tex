@@ -1,0 +1,50 @@
+\documentclass[border=10mm,varwidth=17cm]{standalone}
+\input{../../../previews/minimalista.tex}
+\begin{document}
+\begin{minipage}{16cm}
+\cabecera{02}{Compuertas lógicas}
+\begin{lamina}
+\begin{circuitikz}[font=\small]
+\ctikzset{logic ports=ieee}
+\def\xa{0}\def\xb{0.7}
+\foreach \tipo/\nombre/\sal [count=\i from 0] in {and/AND/4, or/OR/5, xor/XOR/6, nand/NAND/7} {
+  \pgfmathsetmacro\y{-1.45*\i}
+  \node[\tipo\space port, anchor=in 1, scale=0.8] (p\i) at (3,\y) {};
+  \draw (\xa,0|-p\i.in 1) to[short,*-] (p\i.in 1);
+  \draw (\xb,0|-p\i.in 2) to[short,*-] (p\i.in 2);
+  \draw (p\i.out) -- (6,0|-p\i.out) node[ocirc]{};
+  \node[anchor=west] at (6.15,0|-p\i.out) {LED\sal};
+  \node[anchor=west, font=\bfseries\small] at (7.5,0|-p\i.out) {\nombre};}
+\draw (\xa,0.9) node[above]{a (DIP 1)} -- (\xa,-4.6);
+\draw (\xb,0.9) -- (\xb,-4.9);
+\node[anchor=south west] at (\xb-0.1,0.9) {b (DIP 2)};
+\end{circuitikz}
+\leyenda{El circuito completo: las mismas dos entradas llegan a las cuatro compuertas.}
+\end{lamina}
+\begin{lamina}
+\small\begin{tabular}{cc|cccc}\toprule
+a & b & AND & OR & XOR & NAND\\
+  &   & LED4 & LED5 & LED6 & LED7\\\midrule
+0&0&0&0&0&1\\ 0&1&0&1&1&1\\ 1&0&0&1&1&1\\ 1&1&1&1&0&0\\\bottomrule
+\end{tabular}
+\leyenda{Tabla de verdad.}
+\end{lamina}
+\begin{lamina}
+\begin{tikzpicture}[font=\small]
+\node[paso, minimum width=28mm] (b0) at (0.0,0) {DIP 1, DIP 2};
+\node[paso, minimum width=28mm] (b1) at (3.8,0) {4 compuertas};
+\draw[->] (b0)--(b1);
+\node[paso, minimum width=28mm] (b2) at (7.6,0) {LED4..LED7};
+\draw[->] (b1)--(b2);
+\end{tikzpicture}
+\leyenda{Diagrama de bloques.}
+\end{lamina}
+\begin{lamina}
+\small \begin{tabular}[t]{ll}\toprule Señal & Pin\\\midrule
+\texttt{a} & 20\\
+\texttt{b} & 19\\
+\texttt{led[0..3]} & 24, 23, 22, 21\\\bottomrule\end{tabular}
+\leyenda{Pines del diseño (\texttt{pins.cst}).}
+\end{lamina}
+\end{minipage}
+\end{document}

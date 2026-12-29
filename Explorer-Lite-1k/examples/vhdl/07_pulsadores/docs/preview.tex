@@ -1,0 +1,44 @@
+\documentclass[border=10mm,varwidth=17cm]{standalone}
+\input{../../../previews/minimalista.tex}
+\begin{document}
+\begin{minipage}{16cm}
+\cabecera{07}{Contador manual}
+\begin{lamina}
+\begin{tikzpicture}[font=\small]
+\foreach \x/\w/\t in {0/0/inicio,3.9/1/SW1,7.8/2/SW1,11.7/1/SW2} {\cuatro{\x}{0}{0}{0}{0}{\w}\node[font=\footnotesize] at (\x+0.93,0.85) {\t};}
+\end{tikzpicture}
+\leyenda{SW1 suma 1 y SW2 resta 1; los dos a la vez vuelven a \texttt{0000}.}
+\end{lamina}
+\begin{lamina}
+\begin{tikzpicture}[font=\small]
+\node {\begin{tikztimingtable}[timing/xunit=6mm,timing/yunit=5mm]
+  pulsador & 2L HLHL 6H LH 3L\\
+  filtrado & 8L 6H 3L\\
+  pulso    & 8L 0.5H 8.5L\\
+\end{tikztimingtable}};
+\end{tikzpicture}
+\leyenda{El pulsador rebota; el filtro deja un solo pulso.}
+\end{lamina}
+\begin{lamina}
+\begin{tikzpicture}[font=\small]
+\node[paso, minimum width=28mm] (b0) at (0.0,0) {SW1, SW2};
+\node[paso, minimum width=28mm] (b1) at (3.8,0) {antirrebote};
+\draw[->] (b0)--(b1);
+\node[paso, minimum width=28mm] (b2) at (7.6,0) {BCD $\times4$};
+\draw[->] (b1)--(b2);
+\node[paso, minimum width=28mm] (b3) at (11.399999999999999,0) {display};
+\draw[->] (b2)--(b3);
+\end{tikzpicture}
+\leyenda{Diagrama de bloques.}
+\end{lamina}
+\begin{lamina}
+\small \begin{tabular}[t]{ll}\toprule Señal & Pin\\\midrule
+\texttt{clk} & 47\\
+\texttt{seg[0..7]} & 34, 32, 30, 29, 28, 33, 31, 27\\
+\texttt{dig[0..3]} & 24, 23, 22, 21\\
+\texttt{inc} & 13\\
+\texttt{dec} & 44\\\bottomrule\end{tabular}
+\leyenda{Pines del diseño (\texttt{pins.cst}).}
+\end{lamina}
+\end{minipage}
+\end{document}

@@ -1,0 +1,41 @@
+\documentclass[border=10mm,varwidth=17cm]{standalone}
+\input{../../../previews/minimalista.tex}
+\begin{document}
+\begin{minipage}{16cm}
+\cabecera{10}{UART: transmitir}
+\begin{lamina}
+\begin{tikzpicture}[font=\small]
+\node[draw, fill=black!88, text=green!70, font=\ttfamily\small, align=left, inner sep=8pt, rounded corners=3pt]
+ {Hola desde la Explorer Lite-1k\\Hola desde la Explorer Lite-1k\\Hola desde la Explorer Lite-1k};
+\end{tikzpicture}
+\leyenda{El monitor serie de la PC a 115200 baudios: un mensaje por segundo.}
+\end{lamina}
+\begin{lamina}
+\begin{tikzpicture}[font=\small]
+\node {\begin{tikztimingtable}[timing/xunit=9mm,timing/yunit=6mm]
+ tx & H 0.5H L LLLHLLHL H 0.5H\\
+\end{tikztimingtable}};
+ \foreach \t [count=\i from 0] in {inicio,0,0,0,1,0,0,1,0,parada} \node[font=\scriptsize] at (-3.1+0.9*\i,-0.65) {\t};
+\end{tikzpicture}
+\leyenda{La letra \texttt{H} (0x48): inicio, 8 bits empezando por el menor y parada.}
+\end{lamina}
+\begin{lamina}
+\begin{tikzpicture}[font=\small]
+\node[paso, minimum width=28mm] (b0) at (0.0,0.0) {divisor (1 s)};
+\node[paso, minimum width=28mm] (b1) at (3.8,0.0) {mensaje};
+\draw[->] (b0)--(b1);
+\node[paso, minimum width=28mm] (b2) at (7.6,0.0) {transmisor};
+\draw[->] (b1)--(b2);
+\node[paso, minimum width=28mm] (b3) at (11.4,0.0) {PC};
+\draw[->] (b2)--(b3);
+\end{tikzpicture}
+\leyenda{Diagrama de bloques.}
+\end{lamina}
+\begin{lamina}
+\small \begin{tabular}[t]{ll}\toprule Señal & Pin\\\midrule
+\texttt{clk} & 47\\
+\texttt{tx} & 10\\\bottomrule\end{tabular}
+\leyenda{Pines del diseño (\texttt{pins.cst}).}
+\end{lamina}
+\end{minipage}
+\end{document}

@@ -76,3 +76,10 @@ Las dos señales **quedan cruzadas** porque el módulo y la placa las ordenan di
 ## Prueba tú
 
 Cambia `LINEA1` en `lcd.vhd` por tu nombre (exactamente 16 caracteres).
+
+<details><summary><b>Cómo funciona, en figuras</b></summary>
+
+<img src="docs/preview.png" width="620" alt="Figuras">
+
+</details>
+

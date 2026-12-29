@@ -1,0 +1,49 @@
+\documentclass[border=10mm,varwidth=17cm]{standalone}
+\input{../../../previews/minimalista.tex}
+\begin{document}
+\begin{minipage}{16cm}
+\cabecera{06}{Contador en el display}
+\begin{lamina}
+\begin{tikzpicture}[font=\small]
+\cuatro{0}{0}{0}{0}{0}{0}\draw[->](2.6,0)--(3.2,0);\cuatro{3.8}{0}{0}{0}{0}{1}\draw[->](6.4,0)--(7,0);
+\node at (7.4,0) {$\cdots$};\draw[->](7.8,0)--(8.4,0);\cuatro{9}{0}{9}{9}{9}{9}
+\end{tikzpicture}
+\leyenda{Cuenta de \texttt{0000} a \texttt{9999}, 33 números por segundo.}
+\end{lamina}
+\begin{lamina}
+\begin{tikzpicture}[font=\small]
+\dips{0}{0}{0,0,0,1}\node[anchor=west] at (2.3,0) {DIP 4 en ON: cuenta hacia atrás};
+ \node[paso] at (9,0) {SW1: vuelve a cero};
+\end{tikzpicture}
+\leyenda{Controles.}
+\end{lamina}
+\begin{lamina}
+\begin{tikzpicture}[font=\small]
+\foreach \i/\n in {0/millares,1/centenas,2/decenas,3/unidades} \node[paso] (b\i) at (\i*3.2,0) {BCD\\\n};
+ \draw[<-] (b0)--(b1); \draw[<-] (b1)--(b2); \draw[<-] (b2)--(b3); \draw[<-] (b3)--++(1.9,0) node[right]{pulso};
+\end{tikzpicture}
+\leyenda{Cada dígito avisa al siguiente al pasar de 9 a 0.}
+\end{lamina}
+\begin{lamina}
+\begin{tikzpicture}[font=\small]
+\node[paso, minimum width=28mm] (b0) at (0.0,0.0) {divisor};
+\node[paso, minimum width=28mm] (b1) at (3.8,0.0) {BCD $\times4$};
+\draw[->] (b0)--(b1);
+\node[paso, minimum width=28mm] (b2) at (7.6,0.0) {multiplexado};
+\draw[->] (b1)--(b2);
+\node[paso, minimum width=28mm] (b3) at (11.4,0.0) {4 dígitos};
+\draw[->] (b2)--(b3);
+\end{tikzpicture}
+\leyenda{Diagrama de bloques.}
+\end{lamina}
+\begin{lamina}
+\small \begin{tabular}[t]{ll}\toprule Señal & Pin\\\midrule
+\texttt{clk} & 47\\
+\texttt{rst} & 13\\
+\texttt{dir} & 17\\
+\texttt{seg[0..7]} & 34, 32, 30, 29, 28, 33, 31, 27\\
+\texttt{dig[0..3]} & 24, 23, 22, 21\\\bottomrule\end{tabular}
+\leyenda{Pines del diseño (\texttt{pins.cst}).}
+\end{lamina}
+\end{minipage}
+\end{document}

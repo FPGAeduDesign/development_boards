@@ -1,0 +1,42 @@
+\documentclass[border=10mm,varwidth=17cm]{standalone}
+\input{../../../previews/minimalista.tex}
+\begin{document}
+\begin{minipage}{16cm}
+\cabecera{12}{Escáner I2C}
+\begin{lamina}
+\begin{tikzpicture}[font=\small]
+\fill[black!90, rounded corners=3pt] (0,0) rectangle (6.4,1.6);
+\node[anchor=west, text=cyan!50, font=\ttfamily\footnotesize, align=left] at (0.2,0.8) {Bus I2C (SCL 28, SDA 27)\\\ \ 0x3C\ \ OLED SSD1306};
+\node[font=\scriptsize] at (3.2,-0.35) {Monitor serie, 115200 baudios};
+\end{tikzpicture}
+\leyenda{Cada dispositivo que responde, con su dirección.}
+\end{lamina}
+\begin{lamina}
+\begin{tikzpicture}[font=\small]
+\node[paso, minimum width=24mm] (f) at (0,0) {FPGA};
+\node[paso, minimum width=34mm] (o) at (6.4,0) {Conector I2C};
+\draw[<->] (f)--node[above,font=\scriptsize]{SCL 28, SDA 27}(o);
+\end{tikzpicture}
+\leyenda{El bus que se revisa.}
+\end{lamina}
+\begin{lamina}
+\begin{tikzpicture}[font=\small]
+\node[paso, minimum width=24mm] (a) at (0,0) {Inicio};
+\node[paso, minimum width=28mm] (b) at (3.6,0) {Dirección};
+\node[paso, minimum width=24mm] (c) at (7.4,0) {¿ACK?};
+\node[paso, minimum width=24mm] (d) at (11,0) {Parada};
+\draw[->] (a)--(b); \draw[->] (b)--(c); \draw[->] (c)--(d);
+\draw[->] (d.south) -- ++(0,-0.6) -| node[near start,below,font=\scriptsize]{siguiente dirección, de 0x08 a 0x77} (a.south);
+\end{tikzpicture}
+\leyenda{Lo que se hace en cada dirección.}
+\end{lamina}
+\begin{lamina}
+\small \begin{tabular}[t]{ll}\toprule Señal & Pin\\\midrule
+\texttt{clk} & 47\\
+\texttt{scl} & 28\\
+\texttt{sda} & 27\\
+\texttt{tx} & 10\\\bottomrule\end{tabular}
+\leyenda{Pines del diseño (\texttt{pins.cst}).}
+\end{lamina}
+\end{minipage}
+\end{document}

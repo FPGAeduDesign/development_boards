@@ -43,6 +43,12 @@ The LEDs fill from LED4 to LED7, turn off and fill from LED7 to LED4.
 
 Change `CICLOS_PASO` to go faster or slower.
 
+<details><summary><b>How it works, in figures (in Spanish)</b></summary>
+
+<img src="docs/preview.png" width="620" alt="Figures">
+
+</details>
+
 <details><summary><b>Pins</b></summary>
 
 | Signal | On the board | Pin |

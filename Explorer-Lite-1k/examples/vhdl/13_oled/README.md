@@ -72,6 +72,12 @@ It is set up for 128×32. For a 128×64 panel, change `OLED_FILAS` in `src/placa
 
 [SVG](docs/fsm_oled_estado.svg)
 
+<details><summary><b>How it works, in figures (in Spanish)</b></summary>
+
+<img src="docs/preview.png" width="620" alt="Figures">
+
+</details>
+
 <details><summary><b>Pins</b></summary>
 
 | Signal | On the board | Pin |

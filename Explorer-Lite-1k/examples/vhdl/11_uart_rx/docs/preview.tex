@@ -1,0 +1,45 @@
+\documentclass[border=10mm,varwidth=17cm]{standalone}
+\input{../../../previews/minimalista.tex}
+\begin{document}
+\begin{minipage}{16cm}
+\cabecera{11}{UART: recibir}
+\begin{lamina}
+\begin{tikzpicture}[font=\small]
+\node[draw, fill=black!88, text=green!70, font=\ttfamily, inner sep=8pt, rounded corners=3pt] (t) at (0,0) {2026\_};
+\node[below=1mm of t, font=\scriptsize] {lo que tecleas};
+\draw[->] (1.2,0)--(3,0); \cuatro{3.8}{0}{2}{0}{2}{6}
+\end{tikzpicture}
+\leyenda{Cada número entra por la derecha y empuja a los anteriores.}
+\end{lamina}
+\begin{lamina}
+\begin{tikzpicture}[font=\small]
+\node[paso](a){PC}; \node[paso,right=18mm of a](b){CH340\\(en la placa)}; \node[paso,right=28mm of b](c){FPGA};
+ \draw[<->](a)--node[above,font=\scriptsize]{USB-C}(b);
+ \draw[->]([yshift=2mm]b.east)--node[above,font=\scriptsize]{pin 11 (rx)}([yshift=2mm]c.west);
+ \draw[<-]([yshift=-2mm]b.east)--node[below,font=\scriptsize]{pin 10 (tx)}([yshift=-2mm]c.west);
+\end{tikzpicture}
+\leyenda{Basta el USB-C marcado UART: no hace falta ningún módulo.}
+\end{lamina}
+\begin{lamina}
+\begin{tikzpicture}[font=\small]
+\node[paso, minimum width=28mm] (b0) at (0.0,0.0) {receptor};
+\node[paso, minimum width=28mm] (b1) at (3.8,0.0) {registro de\\4 dígitos};
+\draw[->] (b0)--(b1);
+\node[paso, minimum width=28mm] (b2) at (7.6,0.0) {display};
+\draw[->] (b1)--(b2);
+\node[paso, minimum width=28mm] (b3) at (11.4,0.0) {transmisor\\(eco)};
+\draw[->] (b2)--(b3);
+\end{tikzpicture}
+\leyenda{Diagrama de bloques.}
+\end{lamina}
+\begin{lamina}
+\small \begin{tabular}[t]{ll}\toprule Señal & Pin\\\midrule
+\texttt{clk} & 47\\
+\texttt{seg[0..7]} & 34, 32, 30, 29, 28, 33, 31, 27\\
+\texttt{dig[0..3]} & 24, 23, 22, 21\\
+\texttt{rx} & 11\\
+\texttt{tx} & 10\\\bottomrule\end{tabular}
+\leyenda{Pines del diseño (\texttt{pins.cst}).}
+\end{lamina}
+\end{minipage}
+\end{document}

@@ -1,0 +1,47 @@
+\documentclass[border=10mm,varwidth=17cm]{standalone}
+\input{../../../previews/minimalista.tex}
+\begin{document}
+\begin{minipage}{16cm}
+\cabecera{14}{Texto en un LCD 16×2 por I2C}
+\begin{lamina}
+\begin{tikzpicture}[font=\small]
+\fill[blue!75!black, rounded corners=3pt] (0,0) rectangle (6,1.6);
+\node[text=white, font=\ttfamily] at (3,1.1) {Explorer Lite-1k};
+\node[text=white, font=\ttfamily] at (3,0.5) {Segundos:\ \ \ 0012};
+\end{tikzpicture}
+\leyenda{Lo que aparece en el LCD.}
+\end{lamina}
+\begin{lamina}
+\begin{tikzpicture}[font=\small]
+\foreach \i/\t in {0/D7,1/D6,2/D5,3/D4,4/luz,5/E,6/RW,7/RS} {
+  \draw (\i*1.2,0) rectangle ++(1.2,0.8); \node at (\i*1.2+0.6,0.4) {\t};
+  \node[font=\scriptsize] at (\i*1.2+0.6,1.05) {P\the\numexpr7-\i\relax};}
+\end{tikzpicture}
+\leyenda{Cada byte I2C mueve las 8 salidas del PCF8574.}
+\end{lamina}
+\begin{lamina}
+\begin{tikzpicture}[font=\small]
+\node {\begin{tikztimingtable}[timing/xunit=8mm,timing/yunit=5mm]
+  D7--D4 & 4D{mitad alta} 4D{mitad baja}\\
+  E      & L 2H 2L 2H L\\
+\end{tikztimingtable}};
+\end{tikzpicture}
+\leyenda{El LCD toma cada mitad del byte cuando E baja.}
+\end{lamina}
+\begin{lamina}
+\begin{tikzpicture}[font=\small]
+\foreach \i/\a/\b in {0/GND/GND,1/VCC/3V3,2/SDA/SCL (28),3/SCL/SDA (27)} {
+  \node[paso,minimum width=20mm] (m\i) at (0,-\i) {\a}; \node[paso,minimum width=24mm] (p\i) at (5,-\i) {\b}; \draw (m\i)--(p\i);}
+\node[font=\scriptsize] at (0,0.75) {HW-61}; \node[font=\scriptsize] at (5,0.75) {placa};
+\end{tikzpicture}
+\leyenda{Enchufado directo, SDA y SCL quedan cruzados; \texttt{pins.cst} ya lo corrige.}
+\end{lamina}
+\begin{lamina}
+\small \begin{tabular}[t]{ll}\toprule Señal & Pin\\\midrule
+\texttt{clk} & 47\\
+\texttt{scl} & 27\\
+\texttt{sda} & 28\\\bottomrule\end{tabular}
+\leyenda{Pines del diseño (\texttt{pins.cst}).}
+\end{lamina}
+\end{minipage}
+\end{document}
