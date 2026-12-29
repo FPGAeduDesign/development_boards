@@ -17,8 +17,8 @@ Proyecto básico en VHDL para la placa Explorer Lite-1k donde 4 LEDs parpadean a
 ├── sim/
 │   └── tb_led_blink.vhd
 ├── src/
-│   ├── led_blink.vhd
-│   └── 02_led_blink.cst
+│   └── led_blink.vhd
+├── pins.cst
 ├── 02_led_blink.gprj
 └── README.md
 ```
@@ -96,7 +96,7 @@ El reloj de 27 MHz está conectado al pin 47 de la FPGA.
 El siguiente esquemático muestra el diseño generado en Gowin EDA.
 
 <p align="center">
-  <img src="../01_interruptor_4bits/docs/led_blink-esq.png" width="700">
+  <img src="docs/led_blink-esq.png" width="700">
 </p>
 
 ---

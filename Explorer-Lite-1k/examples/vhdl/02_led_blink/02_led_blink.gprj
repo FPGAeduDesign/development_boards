@@ -7,7 +7,7 @@
     <FileList>
         <File path="sim/tb_led_blink.vhd" type="file.vhdl" enable="1"/>
         <File path="src/led_blink.vhd" type="file.vhdl" enable="1"/>
-        <File path="src/02_led_blink.cst" type="file.cst" enable="1"/>
+        <File path="pins.cst" type="file.cst" enable="1"/>
         <File path="src/02_led_blink.sdc" type="file.sdc" enable="1"/>
     </FileList>
 </Project>

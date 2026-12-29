@@ -8,8 +8,7 @@ Proyecto básico en VHDL para la placa Explorer Lite-1k donde el estado de 4 int
 
 ```text
 01_interruptor_4bits
-├── constraints
-│   └── 01_interruptor_4bits.cst
+├── pins.cst
 ├── docs
 │   ├── interruptor_4bits-esq.png
 │   ├── interruptor_4bits-sim.png
