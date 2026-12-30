@@ -11,7 +11,7 @@ FPGA boards and examples to learn digital design, made for Latin American studen
 ## Start here
 
 1. Pick your board below and open its page and manual.
-2. **[Install the extension](https://github.com/FPGAeduDesign/FPGAeduDesign_VSCode/releases/latest)**: simulate, build and program from VS Code, with open-source tools.
+2. **[Install the extension](https://github.com/FPGAeduDesign/FPGAeduDesign_VSCode/releases/latest)**: simulate, build and program from VS Code, with open-source tools. You will see your design in [five schematic views](https://github.com/FPGAeduDesign/FPGAeduDesign_VSCode#vistas-del-esquemático), with its state diagrams and waveforms.
 3. Follow the VHDL examples for your board: [Edge-9k](Explorer-Edge-9k/examples/README.md) (21) · [Lite-1k](Explorer-Lite-1k/examples/README.md) (18).
 
 <table>

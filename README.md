@@ -11,7 +11,7 @@ Placas FPGA y ejemplos para aprender diseño digital en español, pensados para 
 ## Empieza aquí
 
 1. Elige tu placa abajo y abre su página y su manual.
-2. **[Instala la extensión](https://github.com/FPGAeduDesign/FPGAeduDesign_VSCode/releases/latest)**: simula, compila y programa desde VS Code, con software libre.
+2. **[Instala la extensión](https://github.com/FPGAeduDesign/FPGAeduDesign_VSCode/releases/latest)**: simula, compila y programa desde VS Code, con software libre. Verás tu diseño en [cinco vistas del esquemático](https://github.com/FPGAeduDesign/FPGAeduDesign_VSCode#vistas-del-esquemático), con sus diagramas de estados y ondas.
 3. Sigue los ejemplos en VHDL de tu placa: [Edge-9k](Explorer-Edge-9k/examples/README.es.md) (21) · [Lite-1k](Explorer-Lite-1k/examples/README.es.md) (18).
 
 <table>
