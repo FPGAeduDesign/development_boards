@@ -1,0 +1,29 @@
+{
+    "name": "vumetro",
+    "language": "vhdl",
+    "board": "kallpax-core-20k-v1",
+    "top": "vumetro",
+    "includedFiles": [
+        "src/placa.vhd",
+        "src/entrada_i2s.vhd",
+        "src/salida_i2s.vhd",
+        "src/volumen.vhd",
+        "src/nivel.vhd",
+        "src/promedio.vhd",
+        "src/transmisor.vhd",
+        "src/vumetro.vhd"
+    ],
+    "constraintsFile": "pins.cst",
+    "programMode": "ram",
+    "testBenches": [
+        "sim/tb_vumetro.vhd"
+    ],
+    "ghdlOptions": [
+        "--std=08"
+    ],
+    "vhdlFrontend": "auto",
+    "simulation": {
+        "top": "tb_vumetro",
+        "stopTime": "2ms"
+    }
+}

@@ -10,9 +10,6 @@
 
 Keys **1** to **8** on the PC play the notes from C to C. The board returns the sound over the same UART and lights the LED of the note.
 
-> [!NOTE]
-> Checked in simulation. Still to be tried on the board with a speaker.
-
 ## What you learn
 
 - Receiving commands and sending audio at the same time.

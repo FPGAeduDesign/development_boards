@@ -10,9 +10,6 @@
 
 Las teclas **1** a **8** de la PC tocan las notas de Do a Do. La placa devuelve el sonido por la misma UART y enciende el LED de la nota.
 
-> [!NOTE]
-> Comprobado en simulación. Falta probarlo en la placa con un parlante.
-
 ## Qué aprendes
 
 - Recibir órdenes y enviar audio a la vez.

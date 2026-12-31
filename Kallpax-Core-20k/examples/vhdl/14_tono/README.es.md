@@ -10,9 +10,6 @@
 
 Cada interruptor es una nota: **SW1** Do, hasta **SW8** Do agudo. Si subes varios, suena el de número más bajo. Con todos abajo, el amplificador se apaga.
 
-> [!NOTE]
-> Comprobado en simulación. Falta probarlo en la placa con un parlante.
-
 ## Qué aprendes
 
 - Generar una frecuencia con un acumulador de fase.
@@ -20,7 +17,7 @@ Cada interruptor es una nota: **SW1** Do, hasta **SW8** Do agudo. Si subes vario
 
 ## Qué necesitas
 
-- Parlante de 4 u 8 Ω en el conector rojo **SPK**.
+- Parlante de 4 a 16 Ω en el conector rojo **SPK**.
 
 ## Cómo usarlo
 

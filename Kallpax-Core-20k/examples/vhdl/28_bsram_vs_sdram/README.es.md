@@ -1,6 +1,6 @@
 # 28 · BSRAM contra SDRAM
 
-[English](README.md) · [← 27](../27_ov7670_sdram/README.es.md) · [Todos los ejemplos](../../README.es.md)
+[English](README.md) · [← 27](../27_ov7670_sdram/README.es.md) · [Todos los ejemplos](../../README.es.md) · [29 →](../29_vumetro/README.es.md)
 
 <img src="docs/portada.png" width="600" alt="BSRAM contra SDRAM">
 

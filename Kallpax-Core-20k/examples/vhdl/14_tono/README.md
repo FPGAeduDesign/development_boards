@@ -10,9 +10,6 @@
 
 Each switch is a note: **SW1** is C, up to **SW8**, the next C. If several are up, the lowest number plays. With all down, the amplifier turns off.
 
-> [!NOTE]
-> Checked in simulation. Still to be tried on the board with a speaker.
-
 ## What you learn
 
 - Generating a frequency with a phase accumulator.
@@ -20,7 +17,7 @@ Each switch is a note: **SW1** is C, up to **SW8**, the next C. If several are u
 
 ## What you need
 
-- 4 or 8 Ω speaker on the red **SPK** connector.
+- 4 to 16 Ω speaker on the red **SPK** connector.
 
 ## How to use it
 

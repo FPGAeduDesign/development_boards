@@ -10,9 +10,6 @@
 
 It plays “Twinkle, Twinkle, Little Star” in a loop. Each LED is the note playing: **LD1** C, **LD2** D, and so on. You can also hear it without a speaker: the board sends the sound to the PC over the UART.
 
-> [!NOTE]
-> Tested with the sound that reaches the PC. Still to be tried with a speaker on the board.
-
 ## What you learn
 
 - Storing a song in a table.

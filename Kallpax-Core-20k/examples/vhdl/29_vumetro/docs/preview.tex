@@ -1,0 +1,37 @@
+\documentclass[border=10mm,varwidth=17cm]{standalone}
+\input{../../../previews/minimalista.tex}
+\begin{document}
+\begin{minipage}{16cm}
+\cabecera{29}{Vúmetro con tu música}
+\begin{lamina}
+\begin{tikzpicture}\foreach \h [count=\i from 1] in {0.4,0.8,1.2,1.6,2.0} \fill[ac] (0.8*\i,0) rectangle (0.8*\i+0.55,\h); \foreach \h [count=\i from 6] in {2.4,2.8,3.2} \draw (0.8*\i,0) rectangle (0.8*\i+0.55,\h); \foreach \i in {1,...,8} \node[font=\scriptsize] at (0.8*\i+0.27,-0.3) {LD\i};\end{tikzpicture}
+\leyenda{Cada LED enciende con el doble de señal que el anterior.}
+\end{lamina}
+\begin{lamina}
+\begin{tikzpicture}[font=\small]
+\node[paso, minimum width=28mm] (b0) at (0.0,0) {PCM1808};
+\node[paso, minimum width=28mm] (b1) at (3.8,0) {entrada\_i2s};
+\draw[->] (b0)--(b1);
+\node[paso, minimum width=28mm] (b2) at (7.6,0) {nivel y volumen};
+\draw[->] (b1)--(b2);
+\node[paso, minimum width=28mm] (b3) at (11.4,0) {LEDs, parlante\\y PC};
+\draw[->] (b2)--(b3);
+\end{tikzpicture}
+\leyenda{Diagrama de bloques.}
+\end{lamina}
+\begin{lamina}
+\small \begin{tabular}[t]{ll}\toprule Señal & Pin\\\midrule \texttt{clk} & 6\\
+\texttt{scki} & 51\\
+\texttt{bck} & 50\\
+\texttt{lrck} & 52\\
+\texttt{dout} & 49\\
+\texttt{sw[0..2]} & 7, 10, 12\\\bottomrule\end{tabular}\qquad \begin{tabular}[t]{ll}\toprule Señal & Pin\\\midrule \texttt{bclk} & 46\\
+\texttt{lrclk} & 45\\
+\texttt{din} & 47\\
+\texttt{sd\_mode} & 48\\
+\texttt{tx} & 4\\
+\texttt{led[0..7]} & 9, 11, 15, 24, 26, 28, 30, 33\\\bottomrule\end{tabular}
+\leyenda{Pines en la placa.}
+\end{lamina}
+\end{minipage}
+\end{document}

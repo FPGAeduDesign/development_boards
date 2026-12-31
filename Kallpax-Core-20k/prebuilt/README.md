@@ -2,7 +2,7 @@
 
 [Español](README.es.md) · [The board](../README.md)
 
-The 26 [examples](../examples/README.md) already built, to try the board without installing every tool.
+The 27 [examples](../examples/README.md) already built, to try the board without installing every tool.
 
 | File | What it does | Code |
 |---|---|---|
@@ -32,6 +32,7 @@ The 26 [examples](../examples/README.md) already built, to try the board without
 | [`26_ov7670_color.fs`](26_ov7670_color.fs) | OV7670 camera in color over HDMI; SW1 gray, SW2 filter | [code](../examples/vhdl/26_ov7670_color/README.md) |
 | [`27_ov7670_sdram.fs`](27_ov7670_sdram.fs) | OV7670 camera at 640×480 with the SDRAM; SW3 freezes | [code](../examples/vhdl/27_ov7670_sdram/README.md) |
 | [`28_bsram_vs_sdram.fs`](28_bsram_vs_sdram.fs) | Split screen: BSRAM on the left, SDRAM on the right | [code](../examples/vhdl/28_bsram_vs_sdram/README.md) |
+| [`29_vumetro.fs`](29_vumetro.fs) | Music from the jack on the LEDs, the speaker and the PC | [code](../examples/vhdl/29_vumetro/README.md) |
 
 ## How to load them
 
@@ -43,4 +44,4 @@ openFPGALoader -c ft2232 04_parpadeo.fs
 
 It loads to SRAM: after a power cycle the design stored in flash comes back.
 
-22 are tested on the board. 14, 15 and 16 (speaker sound) and 18 (microSD) are checked in simulation and still need a test with the speaker and the card.
+26 are tested on the board. 18 (microSD) is checked in simulation and still needs a test with a card.

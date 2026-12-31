@@ -2,7 +2,7 @@
 
 [English](README.md) · [La placa](../README.es.md)
 
-Los 26 [ejemplos](../examples/README.es.md) ya compilados, para probar la placa sin instalar todas las herramientas.
+Los 27 [ejemplos](../examples/README.es.md) ya compilados, para probar la placa sin instalar todas las herramientas.
 
 | Archivo | Qué hace | Código |
 |---|---|---|
@@ -32,6 +32,7 @@ Los 26 [ejemplos](../examples/README.es.md) ya compilados, para probar la placa 
 | [`26_ov7670_color.fs`](26_ov7670_color.fs) | Cámara OV7670 a color por HDMI; SW1 grises, SW2 filtro | [código](../examples/vhdl/26_ov7670_color/README.es.md) |
 | [`27_ov7670_sdram.fs`](27_ov7670_sdram.fs) | Cámara OV7670 a 640×480 con la SDRAM; SW3 congela | [código](../examples/vhdl/27_ov7670_sdram/README.es.md) |
 | [`28_bsram_vs_sdram.fs`](28_bsram_vs_sdram.fs) | Pantalla partida: BSRAM a la izquierda, SDRAM a la derecha | [código](../examples/vhdl/28_bsram_vs_sdram/README.es.md) |
+| [`29_vumetro.fs`](29_vumetro.fs) | La música del jack en los LEDs, el parlante y la PC | [código](../examples/vhdl/29_vumetro/README.es.md) |
 
 ## Cómo cargarlos
 
@@ -43,4 +44,4 @@ openFPGALoader -c ft2232 04_parpadeo.fs
 
 Se carga en la SRAM: al apagar la placa vuelve el diseño que tenía en la Flash.
 
-22 están probados en la placa. El 14, el 15 y el 16 (sonido por parlante) y el 18 (microSD) están comprobados en simulación y falta probarlos con el parlante y la tarjeta.
+26 están probados en la placa. El 18 (microSD) está comprobado en simulación y falta probarlo con una tarjeta.

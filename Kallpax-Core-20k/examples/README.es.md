@@ -2,11 +2,11 @@
 
 [English](README.md) · [La placa](../README.es.md)
 
-**26 proyectos en VHDL**, de la primera compuerta a una cámara a 640×480. Se compilan y cargan con herramientas libres desde VS Code.
+**27 proyectos en VHDL**, de la primera compuerta a una cámara a 640×480. Se compilan y cargan con herramientas libres desde VS Code.
 
 Instala la extensión [FPGAeduDesign HDL Workbench](https://github.com/FPGAeduDesign/FPGAeduDesign_VSCode) (0.26.0 o posterior), abre la carpeta de un ejemplo y pulsa **Build and Program**.
 
-22 están probados en la placa. El 14, el 15 y el 16 (sonido por parlante) y el 18 (microSD) están comprobados en simulación y falta probarlos con el parlante y la tarjeta.
+26 están probados en la placa. El 18 (microSD) está comprobado en simulación y falta probarlo con una tarjeta.
 
 ## Nivel 1 · Lógica y primeros tiempos
 
@@ -61,6 +61,11 @@ Instala la extensión [FPGAeduDesign HDL Workbench](https://github.com/FPGAeduDe
 <td width="33%" valign="top"><a href="vhdl/21_sdram/README.es.md"><img src="vhdl/21_sdram/docs/portada.png" alt="Prueba de la SDRAM"></a><br><b><a href="vhdl/21_sdram/README.es.md">21 · Prueba de la SDRAM</a></b><br><sub>8 MB dentro del chip</sub></td>
 <td width="33%" valign="top"><a href="vhdl/22_flash/README.es.md"><img src="vhdl/22_flash/docs/portada.png" alt="Memoria Flash"></a><br><b><a href="vhdl/22_flash/README.es.md">22 · Memoria Flash</a></b><br><sub>Identificar y leer por SPI</sub></td>
 </tr>
+<tr>
+<td width="33%" valign="top"><a href="vhdl/29_vumetro/README.es.md"><img src="vhdl/29_vumetro/docs/portada.png" alt="Vúmetro con tu música"></a><br><b><a href="vhdl/29_vumetro/README.es.md">29 · Vúmetro con tu música</a></b><br><sub>Entrada de audio</sub></td>
+<td width="33%"></td>
+<td width="33%"></td>
+</tr>
 </table>
 
 ## Nivel 4 · Video y cámara
@@ -82,13 +87,14 @@ Instala la extensión [FPGAeduDesign HDL Workbench](https://github.com/FPGAeduDe
 
 | Periférico | Ejemplos |
 |---|---|
-| LEDs | [01](vhdl/01_interruptores/README.es.md) [02](vhdl/02_compuertas/README.es.md) [03](vhdl/03_binario_oled/README.es.md) [04](vhdl/04_parpadeo/README.es.md) [05](vhdl/05_barrido/README.es.md) [06](vhdl/06_contador/README.es.md) [07](vhdl/07_pulsadores/README.es.md) [08](vhdl/08_pwm/README.es.md) [09](vhdl/09_semaforo/README.es.md) [11](vhdl/11_uart_rx/README.es.md) [13](vhdl/13_adc_oled/README.es.md) [14](vhdl/14_tono/README.es.md) [15](vhdl/15_estrellita/README.es.md) [16](vhdl/16_uart_teclas/README.es.md) [18](vhdl/18_microsd/README.es.md) [19](vhdl/19_ethernet/README.es.md) [20](vhdl/20_ping/README.es.md) [21](vhdl/21_sdram/README.es.md) [22](vhdl/22_flash/README.es.md) |
-| Interruptores | [01](vhdl/01_interruptores/README.es.md) [02](vhdl/02_compuertas/README.es.md) [03](vhdl/03_binario_oled/README.es.md) [06](vhdl/06_contador/README.es.md) [13](vhdl/13_adc_oled/README.es.md) [14](vhdl/14_tono/README.es.md) [25](vhdl/25_ov7670_gris/README.es.md) [26](vhdl/26_ov7670_color/README.es.md) [27](vhdl/27_ov7670_sdram/README.es.md) [28](vhdl/28_bsram_vs_sdram/README.es.md) |
+| LEDs | [01](vhdl/01_interruptores/README.es.md) [02](vhdl/02_compuertas/README.es.md) [03](vhdl/03_binario_oled/README.es.md) [04](vhdl/04_parpadeo/README.es.md) [05](vhdl/05_barrido/README.es.md) [06](vhdl/06_contador/README.es.md) [07](vhdl/07_pulsadores/README.es.md) [08](vhdl/08_pwm/README.es.md) [09](vhdl/09_semaforo/README.es.md) [11](vhdl/11_uart_rx/README.es.md) [13](vhdl/13_adc_oled/README.es.md) [14](vhdl/14_tono/README.es.md) [15](vhdl/15_estrellita/README.es.md) [16](vhdl/16_uart_teclas/README.es.md) [18](vhdl/18_microsd/README.es.md) [19](vhdl/19_ethernet/README.es.md) [20](vhdl/20_ping/README.es.md) [21](vhdl/21_sdram/README.es.md) [22](vhdl/22_flash/README.es.md) [29](vhdl/29_vumetro/README.es.md) |
+| Interruptores | [01](vhdl/01_interruptores/README.es.md) [02](vhdl/02_compuertas/README.es.md) [03](vhdl/03_binario_oled/README.es.md) [06](vhdl/06_contador/README.es.md) [13](vhdl/13_adc_oled/README.es.md) [14](vhdl/14_tono/README.es.md) [25](vhdl/25_ov7670_gris/README.es.md) [26](vhdl/26_ov7670_color/README.es.md) [27](vhdl/27_ov7670_sdram/README.es.md) [28](vhdl/28_bsram_vs_sdram/README.es.md) [29](vhdl/29_vumetro/README.es.md) |
 | Pulsadores | [06](vhdl/06_contador/README.es.md) [07](vhdl/07_pulsadores/README.es.md) [09](vhdl/09_semaforo/README.es.md) [18](vhdl/18_microsd/README.es.md) [22](vhdl/22_flash/README.es.md) |
 | Pantalla OLED | [03](vhdl/03_binario_oled/README.es.md) [06](vhdl/06_contador/README.es.md) [09](vhdl/09_semaforo/README.es.md) [12](vhdl/12_oled/README.es.md) [13](vhdl/13_adc_oled/README.es.md) [18](vhdl/18_microsd/README.es.md) [19](vhdl/19_ethernet/README.es.md) [20](vhdl/20_ping/README.es.md) [21](vhdl/21_sdram/README.es.md) [22](vhdl/22_flash/README.es.md) |
-| UART | [10](vhdl/10_uart_tx/README.es.md) [11](vhdl/11_uart_rx/README.es.md) [15](vhdl/15_estrellita/README.es.md) [16](vhdl/16_uart_teclas/README.es.md) [20](vhdl/20_ping/README.es.md) [21](vhdl/21_sdram/README.es.md) [22](vhdl/22_flash/README.es.md) |
+| UART | [10](vhdl/10_uart_tx/README.es.md) [11](vhdl/11_uart_rx/README.es.md) [15](vhdl/15_estrellita/README.es.md) [16](vhdl/16_uart_teclas/README.es.md) [20](vhdl/20_ping/README.es.md) [21](vhdl/21_sdram/README.es.md) [22](vhdl/22_flash/README.es.md) [29](vhdl/29_vumetro/README.es.md) |
 | ADC | [13](vhdl/13_adc_oled/README.es.md) |
-| Audio | [14](vhdl/14_tono/README.es.md) [15](vhdl/15_estrellita/README.es.md) [16](vhdl/16_uart_teclas/README.es.md) |
+| Salida de audio | [14](vhdl/14_tono/README.es.md) [15](vhdl/15_estrellita/README.es.md) [16](vhdl/16_uart_teclas/README.es.md) [29](vhdl/29_vumetro/README.es.md) |
+| Entrada de audio | [29](vhdl/29_vumetro/README.es.md) |
 | microSD | [18](vhdl/18_microsd/README.es.md) |
 | Ethernet | [19](vhdl/19_ethernet/README.es.md) [20](vhdl/20_ping/README.es.md) |
 | SDRAM | [21](vhdl/21_sdram/README.es.md) [27](vhdl/27_ov7670_sdram/README.es.md) [28](vhdl/28_bsram_vs_sdram/README.es.md) |

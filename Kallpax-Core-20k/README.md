@@ -14,7 +14,7 @@ A board with a **Gowin GW2AR-18** FPGA for video, audio, networking and full-sys
 
 ## Examples
 
-26 VHDL projects, in four levels, each with its diagrams. 22 are tested on the board. 14, 15 and 16 (speaker sound) and 18 (microSD) are checked in simulation and still need a test with the speaker and the card.
+27 VHDL projects, in four levels, each with its diagrams. 26 are tested on the board. 18 (microSD) is checked in simulation and still needs a test with a card.
 
 <table>
 <tr>
@@ -29,21 +29,21 @@ A board with a **Gowin GW2AR-18** FPGA for video, audio, networking and full-sys
 </tr>
 </table>
 
-**[See all 26 examples →](examples/README.md)** · [Ready-to-load bitstreams](prebuilt/README.md)
+**[See all 27 examples →](examples/README.md)** · [Ready-to-load bitstreams](prebuilt/README.md)
 
 ## Peripherals and pins
 
 | Peripheral | Detail | FPGA pins | Examples |
 |---|---|---|---|
 | Clock | 100 MHz | 6 | — |
-| 8 LEDs | LD1 to LD8, active high | 9 11 15 24 26 28 30 33 | [01](examples/vhdl/01_interruptores/README.md) [02](examples/vhdl/02_compuertas/README.md) [03](examples/vhdl/03_binario_oled/README.md) [04](examples/vhdl/04_parpadeo/README.md) [05](examples/vhdl/05_barrido/README.md) [06](examples/vhdl/06_contador/README.md) [07](examples/vhdl/07_pulsadores/README.md) [08](examples/vhdl/08_pwm/README.md) [09](examples/vhdl/09_semaforo/README.md) [11](examples/vhdl/11_uart_rx/README.md) [13](examples/vhdl/13_adc_oled/README.md) [14](examples/vhdl/14_tono/README.md) [15](examples/vhdl/15_estrellita/README.md) [16](examples/vhdl/16_uart_teclas/README.md) [18](examples/vhdl/18_microsd/README.md) [19](examples/vhdl/19_ethernet/README.md) [20](examples/vhdl/20_ping/README.md) [21](examples/vhdl/21_sdram/README.md) [22](examples/vhdl/22_flash/README.md) |
-| 8 switches | SW1 to SW8, active high | 7 10 12 23 25 27 29 32 | [01](examples/vhdl/01_interruptores/README.md) [02](examples/vhdl/02_compuertas/README.md) [03](examples/vhdl/03_binario_oled/README.md) [06](examples/vhdl/06_contador/README.md) [13](examples/vhdl/13_adc_oled/README.md) [14](examples/vhdl/14_tono/README.md) [25](examples/vhdl/25_ov7670_gris/README.md) [26](examples/vhdl/26_ov7670_color/README.md) [27](examples/vhdl/27_ov7670_sdram/README.md) [28](examples/vhdl/28_bsram_vs_sdram/README.md) |
+| 8 LEDs | LD1 to LD8, active high | 9 11 15 24 26 28 30 33 | [01](examples/vhdl/01_interruptores/README.md) [02](examples/vhdl/02_compuertas/README.md) [03](examples/vhdl/03_binario_oled/README.md) [04](examples/vhdl/04_parpadeo/README.md) [05](examples/vhdl/05_barrido/README.md) [06](examples/vhdl/06_contador/README.md) [07](examples/vhdl/07_pulsadores/README.md) [08](examples/vhdl/08_pwm/README.md) [09](examples/vhdl/09_semaforo/README.md) [11](examples/vhdl/11_uart_rx/README.md) [13](examples/vhdl/13_adc_oled/README.md) [14](examples/vhdl/14_tono/README.md) [15](examples/vhdl/15_estrellita/README.md) [16](examples/vhdl/16_uart_teclas/README.md) [18](examples/vhdl/18_microsd/README.md) [19](examples/vhdl/19_ethernet/README.md) [20](examples/vhdl/20_ping/README.md) [21](examples/vhdl/21_sdram/README.md) [22](examples/vhdl/22_flash/README.md) [29](examples/vhdl/29_vumetro/README.md) |
+| 8 switches | SW1 to SW8, active high | 7 10 12 23 25 27 29 32 | [01](examples/vhdl/01_interruptores/README.md) [02](examples/vhdl/02_compuertas/README.md) [03](examples/vhdl/03_binario_oled/README.md) [06](examples/vhdl/06_contador/README.md) [13](examples/vhdl/13_adc_oled/README.md) [14](examples/vhdl/14_tono/README.md) [25](examples/vhdl/25_ov7670_gris/README.md) [26](examples/vhdl/26_ov7670_color/README.md) [27](examples/vhdl/27_ov7670_sdram/README.md) [28](examples/vhdl/28_bsram_vs_sdram/README.md) [29](examples/vhdl/29_vumetro/README.md) |
 | 3 buttons | S1 to S3; S3 is shared with the microSD | 34 35 38 | [06](examples/vhdl/06_contador/README.md) [07](examples/vhdl/07_pulsadores/README.md) [09](examples/vhdl/09_semaforo/README.md) [18](examples/vhdl/18_microsd/README.md) [22](examples/vhdl/22_flash/README.md) |
 | OLED | SSD1306 128×64, I2C (0x3C) | SCL 43 · SDA 44 | [03](examples/vhdl/03_binario_oled/README.md) [06](examples/vhdl/06_contador/README.md) [09](examples/vhdl/09_semaforo/README.md) [12](examples/vhdl/12_oled/README.md) [13](examples/vhdl/13_adc_oled/README.md) [18](examples/vhdl/18_microsd/README.md) [19](examples/vhdl/19_ethernet/README.md) [20](examples/vhdl/20_ping/README.md) [21](examples/vhdl/21_sdram/README.md) [22](examples/vhdl/22_flash/README.md) |
-| UART | second serial port of the USB-C, up to 1.5 Mbps | TX 4 · RX 3 | [10](examples/vhdl/10_uart_tx/README.md) [11](examples/vhdl/11_uart_rx/README.md) [15](examples/vhdl/15_estrellita/README.md) [16](examples/vhdl/16_uart_teclas/README.md) [20](examples/vhdl/20_ping/README.md) [21](examples/vhdl/21_sdram/README.md) [22](examples/vhdl/22_flash/README.md) |
+| UART | second serial port of the USB-C, up to 1.5 Mbps | TX 4 · RX 3 | [10](examples/vhdl/10_uart_tx/README.md) [11](examples/vhdl/11_uart_rx/README.md) [15](examples/vhdl/15_estrellita/README.md) [16](examples/vhdl/16_uart_teclas/README.md) [20](examples/vhdl/20_ping/README.md) [21](examples/vhdl/21_sdram/README.md) [22](examples/vhdl/22_flash/README.md) [29](examples/vhdl/29_vumetro/README.md) |
 | ADC | MCP3208, 8 channels, 12 bits, 0 to 3.3 V | CS 64 · MOSI 65 · MISO 66 · CLK 67 | [13](examples/vhdl/13_adc_oled/README.md) |
-| Audio output | MAX98357A (I2S), for a speaker | BCLK 46 · LRCLK 45 · DIN 47 · SD_MODE 48 | [14](examples/vhdl/14_tono/README.md) [15](examples/vhdl/15_estrellita/README.md) [16](examples/vhdl/16_uart_teclas/README.md) |
-| Audio input | PCM1808 (I2S) | SCKI 51 · BCK 50 · LRCK 52 · DOUT 49 | — |
+| Audio output | MAX98357A (I2S), for a speaker | BCLK 46 · LRCLK 45 · DIN 47 · SD_MODE 48 | [14](examples/vhdl/14_tono/README.md) [15](examples/vhdl/15_estrellita/README.md) [16](examples/vhdl/16_uart_teclas/README.md) [29](examples/vhdl/29_vumetro/README.md) |
+| Audio input | PCM1808 (I2S), 3.5 mm jack | SCKI 51 · BCK 50 · LRCK 52 · DOUT 49 | [29](examples/vhdl/29_vumetro/README.md) |
 | microSD | SPI | CS 41 · MOSI 40 · CLK 39 · MISO 38 | [18](examples/vhdl/18_microsd/README.md) |
 | Ethernet | LAN8742A, 10/100 (RMII) | REFCLK 58 · TXEN 57 · TXD 56 54 · RXD 62 63 · CRS_DV 61 · MDC 59 · MDIO 60 | [19](examples/vhdl/19_ethernet/README.md) [20](examples/vhdl/20_ping/README.md) |
 | HDMI | output, 4 differential pairs (P/N) | CK 134/133 · D0 136/135 · D1 138/137 · D2 140/139 | [17](examples/vhdl/17_hdmi_barras/README.md) [25](examples/vhdl/25_ov7670_gris/README.md) [26](examples/vhdl/26_ov7670_color/README.md) [27](examples/vhdl/27_ov7670_sdram/README.md) [28](examples/vhdl/28_bsram_vs_sdram/README.md) |

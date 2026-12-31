@@ -10,9 +10,6 @@
 
 Suena «Estrellita» y se repite. Cada LED es la nota que suena: **LD1** Do, **LD2** Re, y así. Sin parlante también puedes oírla: la placa envía el sonido a la PC por la UART.
 
-> [!NOTE]
-> Probado con el sonido que llega a la PC. Falta probarlo con un parlante en la placa.
-
 ## Qué aprendes
 
 - Guardar una canción en una tabla.

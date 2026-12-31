@@ -1,0 +1,47 @@
+// Kallpax Core-20k · reloj, entrada de audio PCM1808, amplificador I2S, SW1 a SW3, UART hacia la PC y LEDs
+IO_LOC  "clk" 6;
+IO_PORT "clk" IO_TYPE=LVCMOS33;
+
+IO_LOC  "scki" 51;
+IO_PORT "scki" IO_TYPE=LVCMOS33;
+IO_LOC  "bck" 50;
+IO_PORT "bck" IO_TYPE=LVCMOS33;
+IO_LOC  "lrck" 52;
+IO_PORT "lrck" IO_TYPE=LVCMOS33;
+IO_LOC  "dout" 49;
+IO_PORT "dout" IO_TYPE=LVCMOS33;
+
+IO_LOC  "sw[0]" 7;
+IO_PORT "sw[0]" IO_TYPE=LVCMOS33;
+IO_LOC  "sw[1]" 10;
+IO_PORT "sw[1]" IO_TYPE=LVCMOS33;
+IO_LOC  "sw[2]" 12;
+IO_PORT "sw[2]" IO_TYPE=LVCMOS33;
+IO_LOC  "bclk" 46;
+IO_PORT "bclk" IO_TYPE=LVCMOS33;
+IO_LOC  "lrclk" 45;
+IO_PORT "lrclk" IO_TYPE=LVCMOS33;
+IO_LOC  "din" 47;
+IO_PORT "din" IO_TYPE=LVCMOS33;
+IO_LOC  "sd_mode" 48;
+IO_PORT "sd_mode" IO_TYPE=LVCMOS33;
+
+IO_LOC  "tx" 4;
+IO_PORT "tx" IO_TYPE=LVCMOS33;
+
+IO_LOC  "led[0]" 9;
+IO_PORT "led[0]" IO_TYPE=LVCMOS33;
+IO_LOC  "led[1]" 11;
+IO_PORT "led[1]" IO_TYPE=LVCMOS33;
+IO_LOC  "led[2]" 15;
+IO_PORT "led[2]" IO_TYPE=LVCMOS33;
+IO_LOC  "led[3]" 24;
+IO_PORT "led[3]" IO_TYPE=LVCMOS33;
+IO_LOC  "led[4]" 26;
+IO_PORT "led[4]" IO_TYPE=LVCMOS33;
+IO_LOC  "led[5]" 28;
+IO_PORT "led[5]" IO_TYPE=LVCMOS33;
+IO_LOC  "led[6]" 30;
+IO_PORT "led[6]" IO_TYPE=LVCMOS33;
+IO_LOC  "led[7]" 33;
+IO_PORT "led[7]" IO_TYPE=LVCMOS33;
