@@ -25,9 +25,10 @@ IO_LOC "sw[5]" 27; IO_PORT "sw[5]" IO_TYPE=LVCMOS33;
 IO_LOC "sw[6]" 29; IO_PORT "sw[6]" IO_TYPE=LVCMOS33;
 IO_LOC "sw[7]" 32; IO_PORT "sw[7]" IO_TYPE=LVCMOS33;
 
-// Pulsadores SWT1 y SWT2
+// Pulsadores S1, S2 y S3 (S3 comparte pin con sd_miso: no usar ambos)
 IO_LOC "btn[0]" 34; IO_PORT "btn[0]" IO_TYPE=LVCMOS33;
 IO_LOC "btn[1]" 35; IO_PORT "btn[1]" IO_TYPE=LVCMOS33;
+IO_LOC "btn[2]" 38; IO_PORT "btn[2]" IO_TYPE=LVCMOS33 PULL_MODE=DOWN;
 
 // UART (rx: desde la PC)
 IO_LOC "uart_rx" 3; IO_PORT "uart_rx" IO_TYPE=LVCMOS33;
