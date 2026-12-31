@@ -188,7 +188,7 @@ openFPGALoader --list-boards
 
 ## 📞 ¿Necesitas Ayuda?
 
-- 📖 Consulta el [README](../../README.es.md) principal para canales de soporte
+- 📖 Consulta el [README](../../README.md) principal para canales de soporte
 - 🐛 ¿Encontraste un problema? Abre un issue en GitHub
 - 💬 Únete a nuestro Discord para soporte de la comunidad
 - 📧 Email: support@fpgaedudesign.com
