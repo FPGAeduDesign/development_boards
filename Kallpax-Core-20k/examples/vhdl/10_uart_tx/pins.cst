@@ -1,0 +1,6 @@
+// Kallpax Core-20k · reloj y UART hacia la PC
+
+IO_LOC  "clk" 6;
+IO_PORT "clk" IO_TYPE=LVCMOS33;
+IO_LOC  "tx" 4;
+IO_PORT "tx" IO_TYPE=LVCMOS33;
