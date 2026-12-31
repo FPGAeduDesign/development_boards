@@ -1,0 +1,7 @@
+// Kallpax Core-20k · reloj y LEDs
+
+IO_LOC  "clk" 6;
+IO_PORT "clk" IO_TYPE=LVCMOS33;
+
+IO_LOC  "led" 9;
+IO_PORT "led" IO_TYPE=LVCMOS33;
