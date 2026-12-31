@@ -1,0 +1,8 @@
+// Kallpax Core-20k · reloj y OLED I2C (dirección 0x78)
+
+IO_LOC  "clk" 6;
+IO_PORT "clk" IO_TYPE=LVCMOS33;
+IO_LOC  "oled_scl" 43;
+IO_PORT "oled_scl" IO_TYPE=LVCMOS33 PULL_MODE=UP;
+IO_LOC  "oled_sda" 44;
+IO_PORT "oled_sda" IO_TYPE=LVCMOS33 PULL_MODE=UP;
