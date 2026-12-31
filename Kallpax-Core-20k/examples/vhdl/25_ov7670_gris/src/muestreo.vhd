@@ -3,7 +3,7 @@
 -- Roly S. Gutierrez Benito · MIT
 -- Guía: https://github.com/FPGAeduDesign/development_boards
 
--- El PCLK de la cámara entra por un pin que no es de reloj, así que no se usa como reloj: se
+-- El PCLK de la cámara no se usa como reloj, para que todo el diseño trabaje con uno solo: se
 -- mira con el de 100 MHz (8 muestras por byte) y, al verlo subir, se entrega el byte.
 
 library ieee;

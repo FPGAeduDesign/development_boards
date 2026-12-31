@@ -1,0 +1,41 @@
+{
+    "name": "ov7670_gris",
+    "language": "vhdl",
+    "board": "kallpax-core-20k-v1",
+    "top": "ov7670_gris",
+    "includedFiles": [
+        "src/placa.vhd",
+        "src/muestreo.vhd",
+        "src/captura.vhd",
+        "src/filtro.vhd",
+        "src/i2c.vhd",
+        "src/memoria.vhd",
+        "src/ov7670_tabla.vhd",
+        "src/ov7670.vhd",
+        "src/reloj.vhd",
+        "src/video.vhd",
+        "src/tmds.vhd",
+        "src/serial.vhd",
+        "src/ov7670_gris.vhd"
+    ],
+    "constraintsFile": "pins.cst",
+    "programMode": "ram",
+    "testBenches": [
+        "sim/esclavo_i2c.vhd",
+        "sim/tb_ov7670_gris.vhd"
+    ],
+    "ghdlOptions": [
+        "--std=08"
+    ],
+    "vhdlFrontend": "auto",
+    "simulation": {
+        "top": "tb_ov7670_gris",
+        "stopTime": "2ms"
+    },
+    "nextPnrGowinOptions": [
+        "--sdc",
+        "clocks.sdc",
+        "--seed",
+        "3"
+    ]
+}

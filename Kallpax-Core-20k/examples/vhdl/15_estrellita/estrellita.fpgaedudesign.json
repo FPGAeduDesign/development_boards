@@ -1,0 +1,27 @@
+{
+    "name": "estrellita",
+    "language": "vhdl",
+    "board": "kallpax-core-20k-v1",
+    "top": "estrellita",
+    "includedFiles": [
+        "src/placa.vhd",
+        "src/melodia.vhd",
+        "src/i2s.vhd",
+        "src/transmisor.vhd",
+        "src/sonido.vhd",
+        "src/estrellita.vhd"
+    ],
+    "constraintsFile": "pins.cst",
+    "programMode": "ram",
+    "testBenches": [
+        "sim/tb_estrellita.vhd"
+    ],
+    "ghdlOptions": [
+        "--std=08"
+    ],
+    "vhdlFrontend": "auto",
+    "simulation": {
+        "top": "tb_estrellita",
+        "stopTime": "100us"
+    }
+}

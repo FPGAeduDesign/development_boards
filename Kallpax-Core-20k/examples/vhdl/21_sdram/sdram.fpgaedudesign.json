@@ -1,0 +1,31 @@
+{
+    "name": "sdram",
+    "language": "vhdl",
+    "board": "kallpax-core-20k-v1",
+    "top": "sdram_prueba",
+    "includedFiles": [
+        "src/placa.vhd",
+        "src/i2c.vhd",
+        "src/oled.vhd",
+        "src/pantalla.vhd",
+        "src/probador.vhd",
+        "src/receptor.vhd",
+        "src/sdram.vhd",
+        "src/transmisor.vhd",
+        "src/sdram_prueba.vhd"
+    ],
+    "constraintsFile": "pins.cst",
+    "programMode": "ram",
+    "testBenches": [
+        "sim/modelos.vhd",
+        "sim/tb_sdram_prueba.vhd"
+    ],
+    "ghdlOptions": [
+        "--std=08"
+    ],
+    "vhdlFrontend": "auto",
+    "simulation": {
+        "top": "tb_sdram_prueba",
+        "stopTime": "1ms"
+    }
+}

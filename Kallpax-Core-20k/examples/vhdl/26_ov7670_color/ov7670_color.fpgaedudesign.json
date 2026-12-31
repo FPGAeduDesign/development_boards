@@ -1,0 +1,42 @@
+{
+    "name": "ov7670_color",
+    "language": "vhdl",
+    "board": "kallpax-core-20k-v1",
+    "top": "ov7670_color",
+    "includedFiles": [
+        "src/placa.vhd",
+        "src/a_rgb.vhd",
+        "src/muestreo.vhd",
+        "src/captura.vhd",
+        "src/croma.vhd",
+        "src/filtro.vhd",
+        "src/i2c.vhd",
+        "src/memoria.vhd",
+        "src/memoria_color.vhd",
+        "src/ov7670_tabla.vhd",
+        "src/ov7670.vhd",
+        "src/reloj.vhd",
+        "src/video.vhd",
+        "src/tmds.vhd",
+        "src/serial.vhd",
+        "src/ov7670_color.vhd"
+    ],
+    "constraintsFile": "pins.cst",
+    "programMode": "ram",
+    "testBenches": [
+        "sim/esclavo_i2c.vhd",
+        "sim/tb_ov7670_color.vhd"
+    ],
+    "ghdlOptions": [
+        "--std=08"
+    ],
+    "vhdlFrontend": "auto",
+    "simulation": {
+        "top": "tb_ov7670_color",
+        "stopTime": "2ms"
+    },
+    "nextPnrGowinOptions": [
+        "--sdc",
+        "clocks.sdc"
+    ]
+}

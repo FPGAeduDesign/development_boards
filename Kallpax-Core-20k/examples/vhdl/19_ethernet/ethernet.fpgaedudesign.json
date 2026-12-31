@@ -1,0 +1,29 @@
+{
+    "name": "ethernet",
+    "language": "vhdl",
+    "board": "kallpax-core-20k-v1",
+    "top": "ethernet",
+    "includedFiles": [
+        "src/placa.vhd",
+        "src/mdio.vhd",
+        "src/phy.vhd",
+        "src/pantalla.vhd",
+        "src/i2c.vhd",
+        "src/oled.vhd",
+        "src/ethernet.vhd"
+    ],
+    "constraintsFile": "pins.cst",
+    "programMode": "ram",
+    "testBenches": [
+        "sim/esclavo_i2c.vhd",
+        "sim/tb_ethernet.vhd"
+    ],
+    "ghdlOptions": [
+        "--std=08"
+    ],
+    "vhdlFrontend": "auto",
+    "simulation": {
+        "top": "tb_ethernet",
+        "stopTime": "200us"
+    }
+}

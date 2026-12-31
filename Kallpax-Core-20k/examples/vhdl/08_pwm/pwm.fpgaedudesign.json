@@ -1,0 +1,24 @@
+{
+    "name": "pwm",
+    "language": "vhdl",
+    "board": "kallpax-core-20k-v1",
+    "top": "ola",
+    "includedFiles": [
+        "src/placa.vhd",
+        "src/pwm.vhd",
+        "src/ola.vhd"
+    ],
+    "constraintsFile": "pins.cst",
+    "programMode": "ram",
+    "testBenches": [
+        "sim/tb_ola.vhd"
+    ],
+    "ghdlOptions": [
+        "--std=08"
+    ],
+    "vhdlFrontend": "auto",
+    "simulation": {
+        "top": "tb_ola",
+        "stopTime": "2us"
+    }
+}

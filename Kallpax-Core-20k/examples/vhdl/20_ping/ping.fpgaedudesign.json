@@ -1,0 +1,35 @@
+{
+    "name": "ping",
+    "language": "vhdl",
+    "board": "kallpax-core-20k-v1",
+    "top": "ping",
+    "includedFiles": [
+        "src/placa.vhd",
+        "src/mdio.vhd",
+        "src/ajusta.vhd",
+        "src/contador.vhd",
+        "src/i2c.vhd",
+        "src/memoria.vhd",
+        "src/oled.vhd",
+        "src/pantalla.vhd",
+        "src/recibe.vhd",
+        "src/responde.vhd",
+        "src/receptor.vhd",
+        "src/transmisor.vhd",
+        "src/ping.vhd"
+    ],
+    "constraintsFile": "pins.cst",
+    "programMode": "ram",
+    "testBenches": [
+        "sim/esclavo_i2c.vhd",
+        "sim/tb_ping.vhd"
+    ],
+    "ghdlOptions": [
+        "--std=08"
+    ],
+    "vhdlFrontend": "auto",
+    "simulation": {
+        "top": "tb_ping",
+        "stopTime": "50us"
+    }
+}

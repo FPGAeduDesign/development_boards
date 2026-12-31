@@ -1,0 +1,16 @@
+{
+    "name": "interruptores",
+    "language": "vhdl",
+    "board": "kallpax-core-20k-v1",
+    "top": "interruptores",
+    "includedFiles": [
+        "src/interruptores.vhd"
+    ],
+    "constraintsFile": "pins.cst",
+    "programMode": "ram",
+    "testBenches": [],
+    "ghdlOptions": [
+        "--std=08"
+    ],
+    "vhdlFrontend": "auto"
+}

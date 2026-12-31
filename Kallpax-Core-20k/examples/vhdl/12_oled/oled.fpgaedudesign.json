@@ -1,0 +1,27 @@
+{
+    "name": "oled",
+    "language": "vhdl",
+    "board": "kallpax-core-20k-v1",
+    "top": "oled_texto",
+    "includedFiles": [
+        "src/placa.vhd",
+        "src/i2c.vhd",
+        "src/oled.vhd",
+        "src/pantalla.vhd",
+        "src/oled_texto.vhd"
+    ],
+    "constraintsFile": "pins.cst",
+    "programMode": "ram",
+    "testBenches": [
+        "sim/esclavo_i2c.vhd",
+        "sim/tb_oled_texto.vhd"
+    ],
+    "ghdlOptions": [
+        "--std=08"
+    ],
+    "vhdlFrontend": "auto",
+    "simulation": {
+        "top": "tb_oled_texto",
+        "stopTime": "1ms"
+    }
+}

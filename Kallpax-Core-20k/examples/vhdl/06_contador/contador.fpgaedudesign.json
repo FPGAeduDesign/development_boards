@@ -1,0 +1,29 @@
+{
+    "name": "contador",
+    "language": "vhdl",
+    "board": "kallpax-core-20k-v1",
+    "top": "contador",
+    "includedFiles": [
+        "src/placa.vhd",
+        "src/bcd.vhd",
+        "src/divisor.vhd",
+        "src/textos.vhd",
+        "src/i2c.vhd",
+        "src/oled.vhd",
+        "src/letras.vhd",
+        "src/contador.vhd"
+    ],
+    "constraintsFile": "pins.cst",
+    "programMode": "ram",
+    "testBenches": [
+        "sim/tb_contador.vhd"
+    ],
+    "ghdlOptions": [
+        "--std=08"
+    ],
+    "vhdlFrontend": "auto",
+    "simulation": {
+        "top": "tb_contador",
+        "stopTime": "3us"
+    }
+}

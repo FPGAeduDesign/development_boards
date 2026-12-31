@@ -1,0 +1,27 @@
+{
+    "name": "uart_teclas",
+    "language": "vhdl",
+    "board": "kallpax-core-20k-v1",
+    "top": "uart_teclas",
+    "includedFiles": [
+        "src/placa.vhd",
+        "src/i2s.vhd",
+        "src/receptor.vhd",
+        "src/transmisor.vhd",
+        "src/sonido.vhd",
+        "src/uart_teclas.vhd"
+    ],
+    "constraintsFile": "pins.cst",
+    "programMode": "ram",
+    "testBenches": [
+        "sim/tb_uart_teclas.vhd"
+    ],
+    "ghdlOptions": [
+        "--std=08"
+    ],
+    "vhdlFrontend": "auto",
+    "simulation": {
+        "top": "tb_uart_teclas",
+        "stopTime": "2ms"
+    }
+}

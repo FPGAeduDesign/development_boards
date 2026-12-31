@@ -1,0 +1,25 @@
+{
+    "name": "uart_rx",
+    "language": "vhdl",
+    "board": "kallpax-core-20k-v1",
+    "top": "uart_rx",
+    "includedFiles": [
+        "src/placa.vhd",
+        "src/receptor.vhd",
+        "src/transmisor.vhd",
+        "src/uart_rx.vhd"
+    ],
+    "constraintsFile": "pins.cst",
+    "programMode": "ram",
+    "testBenches": [
+        "sim/tb_uart_rx.vhd"
+    ],
+    "ghdlOptions": [
+        "--std=08"
+    ],
+    "vhdlFrontend": "auto",
+    "simulation": {
+        "top": "tb_uart_rx",
+        "stopTime": "600us"
+    }
+}

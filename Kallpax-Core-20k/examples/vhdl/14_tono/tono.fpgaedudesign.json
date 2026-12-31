@@ -1,0 +1,24 @@
+{
+    "name": "tono",
+    "language": "vhdl",
+    "board": "kallpax-core-20k-v1",
+    "top": "tono",
+    "includedFiles": [
+        "src/placa.vhd",
+        "src/i2s.vhd",
+        "src/tono.vhd"
+    ],
+    "constraintsFile": "pins.cst",
+    "programMode": "ram",
+    "testBenches": [
+        "sim/tb_tono.vhd"
+    ],
+    "ghdlOptions": [
+        "--std=08"
+    ],
+    "vhdlFrontend": "auto",
+    "simulation": {
+        "top": "tb_tono",
+        "stopTime": "7ms"
+    }
+}

@@ -1,0 +1,45 @@
+{
+    "name": "ov7670_sdram",
+    "language": "vhdl",
+    "board": "kallpax-core-20k-v1",
+    "top": "ov7670_sdram",
+    "includedFiles": [
+        "src/placa.vhd",
+        "src/a_rgb.vhd",
+        "src/muestreo.vhd",
+        "src/captura.vhd",
+        "src/empaqueta.vhd",
+        "src/filtro.vhd",
+        "src/gestor.vhd",
+        "src/i2c.vhd",
+        "src/lineas.vhd",
+        "src/ov7670_tabla.vhd",
+        "src/ov7670.vhd",
+        "src/sdram.vhd",
+        "src/pantalla.vhd",
+        "src/reloj.vhd",
+        "src/video.vhd",
+        "src/tmds.vhd",
+        "src/serial.vhd",
+        "src/ov7670_sdram.vhd"
+    ],
+    "constraintsFile": "pins.cst",
+    "programMode": "ram",
+    "testBenches": [
+        "sim/esclavo_i2c.vhd",
+        "sim/modelos.vhd",
+        "sim/tb_ov7670_sdram.vhd"
+    ],
+    "ghdlOptions": [
+        "--std=08"
+    ],
+    "vhdlFrontend": "auto",
+    "simulation": {
+        "top": "tb_ov7670_sdram",
+        "stopTime": "1ms"
+    },
+    "nextPnrGowinOptions": [
+        "--sdc",
+        "clocks.sdc"
+    ]
+}

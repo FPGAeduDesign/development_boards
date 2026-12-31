@@ -1,0 +1,28 @@
+{
+    "name": "binario_oled",
+    "language": "vhdl",
+    "board": "kallpax-core-20k-v1",
+    "top": "binario_oled",
+    "includedFiles": [
+        "src/placa.vhd",
+        "src/bin_bcd.vhd",
+        "src/textos.vhd",
+        "src/i2c.vhd",
+        "src/oled.vhd",
+        "src/letras.vhd",
+        "src/binario_oled.vhd"
+    ],
+    "constraintsFile": "pins.cst",
+    "programMode": "ram",
+    "testBenches": [
+        "sim/tb_binario_oled.vhd"
+    ],
+    "ghdlOptions": [
+        "--std=08"
+    ],
+    "vhdlFrontend": "auto",
+    "simulation": {
+        "top": "tb_binario_oled",
+        "stopTime": "100us"
+    }
+}

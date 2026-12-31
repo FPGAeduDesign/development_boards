@@ -1,0 +1,26 @@
+{
+    "name": "uart_tx",
+    "language": "vhdl",
+    "board": "kallpax-core-20k-v1",
+    "top": "uart_tx",
+    "includedFiles": [
+        "src/placa.vhd",
+        "src/divisor.vhd",
+        "src/mensaje.vhd",
+        "src/transmisor.vhd",
+        "src/uart_tx.vhd"
+    ],
+    "constraintsFile": "pins.cst",
+    "programMode": "ram",
+    "testBenches": [
+        "sim/tb_uart_tx.vhd"
+    ],
+    "ghdlOptions": [
+        "--std=08"
+    ],
+    "vhdlFrontend": "auto",
+    "simulation": {
+        "top": "tb_uart_tx",
+        "stopTime": "3ms"
+    }
+}

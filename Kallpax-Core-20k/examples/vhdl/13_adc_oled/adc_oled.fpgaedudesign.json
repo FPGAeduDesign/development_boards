@@ -1,0 +1,29 @@
+{
+    "name": "adc_oled",
+    "language": "vhdl",
+    "board": "kallpax-core-20k-v1",
+    "top": "adc_oled",
+    "includedFiles": [
+        "src/placa.vhd",
+        "src/mcp3208.vhd",
+        "src/bin_bcd.vhd",
+        "src/pantalla.vhd",
+        "src/i2c.vhd",
+        "src/oled.vhd",
+        "src/adc_oled.vhd"
+    ],
+    "constraintsFile": "pins.cst",
+    "programMode": "ram",
+    "testBenches": [
+        "sim/esclavo_i2c.vhd",
+        "sim/tb_adc_oled.vhd"
+    ],
+    "ghdlOptions": [
+        "--std=08"
+    ],
+    "vhdlFrontend": "auto",
+    "simulation": {
+        "top": "tb_adc_oled",
+        "stopTime": "700us"
+    }
+}

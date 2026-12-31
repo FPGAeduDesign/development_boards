@@ -1,0 +1,29 @@
+{
+    "name": "microsd",
+    "language": "vhdl",
+    "board": "kallpax-core-20k-v1",
+    "top": "microsd",
+    "includedFiles": [
+        "src/placa.vhd",
+        "src/i2c.vhd",
+        "src/spi.vhd",
+        "src/sd.vhd",
+        "src/pantalla.vhd",
+        "src/oled.vhd",
+        "src/microsd.vhd"
+    ],
+    "constraintsFile": "pins.cst",
+    "programMode": "ram",
+    "testBenches": [
+        "sim/esclavo_i2c.vhd",
+        "sim/tb_microsd.vhd"
+    ],
+    "ghdlOptions": [
+        "--std=08"
+    ],
+    "vhdlFrontend": "auto",
+    "simulation": {
+        "top": "tb_microsd",
+        "stopTime": "500us"
+    }
+}

@@ -1,0 +1,31 @@
+{
+    "name": "flash",
+    "language": "vhdl",
+    "board": "kallpax-core-20k-v1",
+    "top": "flash",
+    "includedFiles": [
+        "src/placa.vhd",
+        "src/spi.vhd",
+        "src/lector.vhd",
+        "src/pantalla.vhd",
+        "src/i2c.vhd",
+        "src/oled.vhd",
+        "src/receptor.vhd",
+        "src/transmisor.vhd",
+        "src/flash.vhd"
+    ],
+    "constraintsFile": "pins.cst",
+    "programMode": "ram",
+    "testBenches": [
+        "sim/modelo_flash.vhd",
+        "sim/tb_flash.vhd"
+    ],
+    "ghdlOptions": [
+        "--std=08"
+    ],
+    "vhdlFrontend": "auto",
+    "simulation": {
+        "top": "tb_flash",
+        "stopTime": "3ms"
+    }
+}
