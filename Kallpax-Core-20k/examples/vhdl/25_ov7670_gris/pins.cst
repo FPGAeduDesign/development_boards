@@ -1,0 +1,59 @@
+// Kallpax Core-20k · reloj, cámara OV7670, SW1, SW2, LD1 y HDMI
+// Cada par diferencial: el pin positivo (_p) y el negativo (_n) van en líneas separadas
+
+IO_LOC  "clk" 6;
+IO_PORT "clk" IO_TYPE=LVCMOS33;
+
+IO_LOC  "tmds_clk_p" 134;
+IO_PORT "tmds_clk_p" IO_TYPE=LVDS25 PULL_MODE=NONE DRIVE=3.5;
+IO_LOC  "tmds_clk_n" 133;
+IO_PORT "tmds_clk_n" IO_TYPE=LVDS25 PULL_MODE=NONE DRIVE=3.5;
+IO_LOC  "tmds_data_p[0]" 136;
+IO_PORT "tmds_data_p[0]" IO_TYPE=LVCMOS33D PULL_MODE=NONE DRIVE=8;
+IO_LOC  "tmds_data_n[0]" 135;
+IO_PORT "tmds_data_n[0]" IO_TYPE=LVCMOS33D PULL_MODE=NONE DRIVE=8;
+IO_LOC  "tmds_data_p[1]" 138;
+IO_PORT "tmds_data_p[1]" IO_TYPE=LVDS25 PULL_MODE=NONE DRIVE=3.5;
+IO_LOC  "tmds_data_n[1]" 137;
+IO_PORT "tmds_data_n[1]" IO_TYPE=LVDS25 PULL_MODE=NONE DRIVE=3.5;
+IO_LOC  "tmds_data_p[2]" 140;
+IO_PORT "tmds_data_p[2]" IO_TYPE=LVDS25 PULL_MODE=NONE DRIVE=3.5;
+IO_LOC  "tmds_data_n[2]" 139;
+IO_PORT "tmds_data_n[2]" IO_TYPE=LVDS25 PULL_MODE=NONE DRIVE=3.5;
+
+IO_LOC  "sw[0]" 7;
+IO_PORT "sw[0]" IO_TYPE=LVCMOS33 PULL_MODE=DOWN;
+IO_LOC  "sw[1]" 10;
+IO_PORT "sw[1]" IO_TYPE=LVCMOS33 PULL_MODE=DOWN;
+IO_LOC  "led" 9;
+IO_PORT "led" IO_TYPE=LVCMOS33;
+
+// Cámara DVP: cam_data[0..7] son las líneas PDATA2..PDATA9 del conector
+IO_LOC  "cam_scl" 131;
+IO_PORT "cam_scl" IO_TYPE=LVCMOS33 PULL_MODE=UP;
+IO_LOC  "cam_sda" 132;
+IO_PORT "cam_sda" IO_TYPE=LVCMOS33 PULL_MODE=UP;
+IO_LOC  "cam_vsync" 130;
+IO_PORT "cam_vsync" IO_TYPE=LVCMOS33;
+IO_LOC  "cam_href" 129;
+IO_PORT "cam_href" IO_TYPE=LVCMOS33;
+IO_LOC  "cam_pclk" 123;
+IO_PORT "cam_pclk" IO_TYPE=LVCMOS33;
+IO_LOC  "cam_xclk" 126;
+IO_PORT "cam_xclk" IO_TYPE=LVCMOS33;
+IO_LOC  "cam_data[0]" 121;
+IO_PORT "cam_data[0]" IO_TYPE=LVCMOS33;
+IO_LOC  "cam_data[1]" 119;
+IO_PORT "cam_data[1]" IO_TYPE=LVCMOS33;
+IO_LOC  "cam_data[2]" 118;
+IO_PORT "cam_data[2]" IO_TYPE=LVCMOS33;
+IO_LOC  "cam_data[3]" 120;
+IO_PORT "cam_data[3]" IO_TYPE=LVCMOS33;
+IO_LOC  "cam_data[4]" 122;
+IO_PORT "cam_data[4]" IO_TYPE=LVCMOS33;
+IO_LOC  "cam_data[5]" 124;
+IO_PORT "cam_data[5]" IO_TYPE=LVCMOS33;
+IO_LOC  "cam_data[6]" 125;
+IO_PORT "cam_data[6]" IO_TYPE=LVCMOS33;
+IO_LOC  "cam_data[7]" 128;
+IO_PORT "cam_data[7]" IO_TYPE=LVCMOS33;
