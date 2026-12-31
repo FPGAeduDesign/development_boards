@@ -1,0 +1,31 @@
+\documentclass[border=10mm,varwidth=17cm]{standalone}
+\input{../../../previews/minimalista.tex}
+\begin{document}
+\begin{minipage}{16cm}
+\cabecera{07}{Contador manual}
+\begin{lamina}
+\begin{tikztimingtable}[timing/wscale=1.4,timing/rowdist=2.4ex]S1 & 2L0.2H0.2L0.3H0.2L8H0.2L0.2H4L\\estado & 5L8H3L\\pulso & 5L0.4H10.6L\\\end{tikztimingtable}
+\leyenda{Los rebotes se ignoran hasta que la señal es estable.}
+\end{lamina}
+\begin{lamina}
+\begin{tikzpicture}[font=\small]
+\node[paso, minimum width=28mm] (b0) at (0.0,0) {S1, S2};
+\node[paso, minimum width=28mm] (b1) at (3.8,0) {antirrebote (10 ms)};
+\draw[->] (b0)--(b1);
+\node[paso, minimum width=28mm] (b2) at (7.6,0) {contador};
+\draw[->] (b1)--(b2);
+\node[paso, minimum width=28mm] (b3) at (11.4,0) {LD1 a LD8};
+\draw[->] (b2)--(b3);
+\end{tikzpicture}
+\leyenda{Diagrama de bloques.}
+\end{lamina}
+\begin{lamina}
+\small \begin{tabular}[t]{ll}\toprule Señal & Pin\\\midrule \texttt{clk} & 6\\
+\texttt{inc} & 34\\
+\texttt{dec} & 35\\
+\texttt{rst} & 38\\
+\texttt{led[0..7]} & 9, 11, 15, 24, 26, 28, 30, 33\\\bottomrule\end{tabular}
+\leyenda{Pines en la placa.}
+\end{lamina}
+\end{minipage}
+\end{document}

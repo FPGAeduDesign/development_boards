@@ -1,0 +1,41 @@
+\documentclass[border=10mm,varwidth=17cm]{standalone}
+\input{../../../previews/minimalista.tex}
+\begin{document}
+\begin{minipage}{16cm}
+\cabecera{28}{BSRAM contra SDRAM}
+\begin{lamina}
+\begin{tikzpicture}[font=\small]\monitor{0}{0}{9}{4.4}\fill[blue!12] (0,0) rectangle (9,4.4);
+\begin{scope}\clip (0,0) rectangle (4.5,4.4); \manocortada{2.25}{2}\end{scope}\begin{scope}[shift={(6.75,2)}]\mano\end{scope}\draw[white,line width=2pt] (4.5,0)--(4.5,4.4);
+\foreach \x/\t in {2.25/BSRAM, 6.75/SDRAM} \node[fill=black,text=white,font=\ttfamily\bfseries] at (\x,4) {\t};\end{tikzpicture}
+\leyenda{Al mover la mano: a la izquierda 160$\times$120 con cortes; a la derecha 640$\times$480 sin ellos.}
+\end{lamina}
+\begin{lamina}
+\begin{tikzpicture}[font=\small]
+\node[paso, minimum width=28mm] (b0) at (0.0,0) {captura};
+\node[paso, minimum width=28mm] (b1) at (3.8,0) {BSRAM: 1 cuadro\\SDRAM: 3 cuadros};
+\draw[->] (b0)--(b1);
+\node[paso, minimum width=28mm] (b2) at (7.6,0) {comparador};
+\draw[->] (b1)--(b2);
+\node[paso, minimum width=28mm] (b3) at (11.4,0) {HDMI};
+\draw[->] (b2)--(b3);
+\end{tikzpicture}
+\leyenda{Diagrama de bloques.}
+\end{lamina}
+\begin{lamina}
+\small \begin{tabular}[t]{ll}\toprule Señal & Pin\\\midrule \texttt{clk} & 6\\
+\texttt{tmds\_clk\_p} & 134\\
+\texttt{tmds\_clk\_n} & 133\\
+\texttt{tmds\_data\_p[0..2]} & 136, 138, 140\\
+\texttt{tmds\_data\_n[0..2]} & 135, 137, 139\\
+\texttt{sw[0..2]} & 7, 10, 12\\
+\texttt{led} & 9\\\bottomrule\end{tabular}\qquad \begin{tabular}[t]{ll}\toprule Señal & Pin\\\midrule \texttt{cam\_scl} & 131\\
+\texttt{cam\_sda} & 132\\
+\texttt{cam\_vsync} & 130\\
+\texttt{cam\_href} & 129\\
+\texttt{cam\_pclk} & 123\\
+\texttt{cam\_xclk} & 126\\
+\texttt{cam\_data[0..7]} & 121, 119, 118, 120, 122, 124, 125, 128\\\bottomrule\end{tabular}
+\leyenda{Pines en la placa.}
+\end{lamina}
+\end{minipage}
+\end{document}

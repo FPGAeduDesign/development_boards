@@ -1,0 +1,36 @@
+\documentclass[border=10mm,varwidth=17cm]{standalone}
+\input{../../../previews/minimalista.tex}
+\begin{document}
+\begin{minipage}{16cm}
+\cabecera{22}{Memoria Flash}
+\begin{lamina}
+\begin{tikztimingtable}[timing/wscale=1.4,timing/rowdist=2.4ex]cs\_n & 1H16L1H\\mosi & 1H4D{9F}12U1H\\miso & 1Z4U4D{68}4D{40}4D{17}1Z\\\end{tikztimingtable}
+\leyenda{La orden 9F devuelve fabricante, tipo y tamaño.}
+\end{lamina}
+\begin{lamina}
+\begin{tikzpicture}[font=\small]
+\node[paso, minimum width=28mm] (b0) at (0.0,0) {Flash SPI};
+\node[paso, minimum width=28mm] (b1) at (3.8,0) {spi};
+\draw[->] (b0)--(b1);
+\node[paso, minimum width=28mm] (b2) at (7.6,0) {lector};
+\draw[->] (b1)--(b2);
+\node[paso, minimum width=28mm] (b3) at (11.4,0) {pantalla (OLED)};
+\draw[->] (b2)--(b3);
+\end{tikzpicture}
+\leyenda{Diagrama de bloques.}
+\end{lamina}
+\begin{lamina}
+\small \begin{tabular}[t]{ll}\toprule Señal & Pin\\\midrule \texttt{clk} & 6\\
+\texttt{btn} & 34\\
+\texttt{rx} & 3\\
+\texttt{tx} & 4\\
+\texttt{flash\_sclk} & 93\\
+\texttt{flash\_cs\_n} & 94\\\bottomrule\end{tabular}\qquad \begin{tabular}[t]{ll}\toprule Señal & Pin\\\midrule \texttt{flash\_mosi} & 95\\
+\texttt{flash\_miso} & 96\\
+\texttt{oled\_scl} & 43\\
+\texttt{oled\_sda} & 44\\
+\texttt{led[0..7]} & 9, 11, 15, 24, 26, 28, 30, 33\\\bottomrule\end{tabular}
+\leyenda{Pines en la placa.}
+\end{lamina}
+\end{minipage}
+\end{document}

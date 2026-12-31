@@ -1,0 +1,26 @@
+\documentclass[border=10mm,varwidth=17cm]{standalone}
+\input{../../../previews/minimalista.tex}
+\begin{document}
+\begin{minipage}{16cm}
+\cabecera{01}{Interruptores $\rightarrow$ LEDs}
+\begin{lamina}
+\begin{tikzpicture}\dips{0}{0}{1,0,1,1,0,0,1,0}\draw[->] (4.6,0)--(5.8,0);\ledsb{6.6}{0}{1,0,1,1,0,0,1,0}\end{tikzpicture}
+\leyenda{Cada LED copia a su interruptor.}
+\end{lamina}
+\begin{lamina}
+\begin{tikzpicture}[font=\small]
+\node[paso, minimum width=28mm] (b0) at (0.0,0) {SW1 a SW8};
+\node[paso, minimum width=28mm] (b1) at (5.1,0) {FPGA};
+\draw[->] (b0)--(b1);
+\node[paso, minimum width=28mm] (b2) at (10.1,0) {LD1 a LD8};
+\draw[->] (b1)--(b2);
+\end{tikzpicture}
+\leyenda{Diagrama de bloques.}
+\end{lamina}
+\begin{lamina}
+\small \begin{tabular}[t]{ll}\toprule Señal & Pin\\\midrule \texttt{sw[0..7]} & 7, 10, 12, 23, 25, 27, 29, 32\\
+\texttt{led[0..7]} & 9, 11, 15, 24, 26, 28, 30, 33\\\bottomrule\end{tabular}
+\leyenda{Pines en la placa.}
+\end{lamina}
+\end{minipage}
+\end{document}

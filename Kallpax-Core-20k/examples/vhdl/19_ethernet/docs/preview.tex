@@ -1,0 +1,33 @@
+\documentclass[border=10mm,varwidth=17cm]{standalone}
+\input{../../../previews/minimalista.tex}
+\begin{document}
+\begin{minipage}{16cm}
+\cabecera{19}{El chip de red}
+\begin{lamina}
+\begin{tikztimingtable}[timing/wscale=1.4,timing/rowdist=2.4ex]mdc & 20{0.5L0.5H}\\mdio & 4H2D{01}2D{10}3D{chip}3D{registro}1Z5D{16 bits}\\\end{tikztimingtable}
+\leyenda{Una lectura MDIO: se pide un registro y el chip contesta.}
+\end{lamina}
+\begin{lamina}
+\begin{tikzpicture}[font=\small]
+\node[paso, minimum width=28mm] (b0) at (0.0,0) {LAN8742A};
+\node[paso, minimum width=28mm] (b1) at (3.8,0) {mdio};
+\draw[->] (b0)--(b1);
+\node[paso, minimum width=28mm] (b2) at (7.6,0) {phy};
+\draw[->] (b1)--(b2);
+\node[paso, minimum width=28mm] (b3) at (11.4,0) {pantalla (OLED)};
+\draw[->] (b2)--(b3);
+\end{tikzpicture}
+\leyenda{Diagrama de bloques.}
+\end{lamina}
+\begin{lamina}
+\small \begin{tabular}[t]{ll}\toprule Señal & Pin\\\midrule \texttt{clk} & 6\\
+\texttt{rmii\_mdc} & 59\\
+\texttt{rmii\_mdio} & 60\\
+\texttt{rmii\_tx\_en} & 57\\\bottomrule\end{tabular}\qquad \begin{tabular}[t]{ll}\toprule Señal & Pin\\\midrule \texttt{rmii\_txd[0..1]} & 56, 54\\
+\texttt{oled\_scl} & 43\\
+\texttt{oled\_sda} & 44\\
+\texttt{led[0..7]} & 9, 11, 15, 24, 26, 28, 30, 33\\\bottomrule\end{tabular}
+\leyenda{Pines en la placa.}
+\end{lamina}
+\end{minipage}
+\end{document}

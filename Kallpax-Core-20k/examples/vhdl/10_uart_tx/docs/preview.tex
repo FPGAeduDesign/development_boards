@@ -1,0 +1,28 @@
+\documentclass[border=10mm,varwidth=17cm]{standalone}
+\input{../../../previews/minimalista.tex}
+\begin{document}
+\begin{minipage}{16cm}
+\cabecera{10}{UART: transmitir}
+\begin{lamina}
+\begin{tikztimingtable}[timing/wscale=1.4,timing/rowdist=2.4ex]tx & 2H1L1L1L1L1H1L1L1H1L2H\\\end{tikztimingtable}\par\small reposo · inicio · 8 datos (primero el bit 0) · parada
+\leyenda{La letra «H» (0x48) en la línea serie.}
+\end{lamina}
+\begin{lamina}
+\begin{tikzpicture}[font=\small]
+\node[paso, minimum width=28mm] (b0) at (0.0,0) {divisor (1 s)};
+\node[paso, minimum width=28mm] (b1) at (3.8,0) {mensaje};
+\draw[->] (b0)--(b1);
+\node[paso, minimum width=28mm] (b2) at (7.6,0) {transmisor};
+\draw[->] (b1)--(b2);
+\node[paso, minimum width=28mm] (b3) at (11.4,0) {PC};
+\draw[->] (b2)--(b3);
+\end{tikzpicture}
+\leyenda{Diagrama de bloques.}
+\end{lamina}
+\begin{lamina}
+\small \begin{tabular}[t]{ll}\toprule Señal & Pin\\\midrule \texttt{clk} & 6\\
+\texttt{tx} & 4\\\bottomrule\end{tabular}
+\leyenda{Pines en la placa.}
+\end{lamina}
+\end{minipage}
+\end{document}

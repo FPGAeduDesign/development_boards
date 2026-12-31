@@ -1,0 +1,31 @@
+\documentclass[border=10mm,varwidth=17cm]{standalone}
+\input{../../../previews/minimalista.tex}
+\begin{document}
+\begin{minipage}{16cm}
+\cabecera{17}{HDMI: barras de color}
+\begin{lamina}
+\begin{tikzpicture}\monitor{0}{0}{8}{4}\foreach \c [count=\i from 0] in {white,yellow,cyan,green,magenta,red,blue,black} {\fill[\c] (\i,0) rectangle (\i+1,4);}\end{tikzpicture}
+\leyenda{Ocho barras de 80 píxeles en 640$\times$480.}
+\end{lamina}
+\begin{lamina}
+\begin{tikzpicture}[font=\small]
+\node[paso, minimum width=28mm] (b0) at (0.0,0) {video};
+\node[paso, minimum width=28mm] (b1) at (3.8,0) {barras};
+\draw[->] (b0)--(b1);
+\node[paso, minimum width=28mm] (b2) at (7.6,0) {tmds (10 bits)};
+\draw[->] (b1)--(b2);
+\node[paso, minimum width=28mm] (b3) at (11.4,0) {serial y HDMI};
+\draw[->] (b2)--(b3);
+\end{tikzpicture}
+\leyenda{Diagrama de bloques.}
+\end{lamina}
+\begin{lamina}
+\small \begin{tabular}[t]{ll}\toprule Señal & Pin\\\midrule \texttt{clk} & 6\\
+\texttt{tmds\_clk\_p} & 134\\
+\texttt{tmds\_clk\_n} & 133\\
+\texttt{tmds\_data\_p[0..2]} & 136, 138, 140\\
+\texttt{tmds\_data\_n[0..2]} & 135, 137, 139\\\bottomrule\end{tabular}
+\leyenda{Pines en la placa.}
+\end{lamina}
+\end{minipage}
+\end{document}

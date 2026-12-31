@@ -1,0 +1,29 @@
+\documentclass[border=10mm,varwidth=17cm]{standalone}
+\input{../../../previews/minimalista.tex}
+\begin{document}
+\begin{minipage}{16cm}
+\cabecera{12}{Texto en la OLED}
+\begin{lamina}
+\begin{tikzpicture}\pantallita{0}{0}{FPGAEDUDESIGN}{KALLPAX}{CUSCO - PERU}\node[right] at (3,0.3) {128 columnas $\times$ 8 páginas}; \node[right] at (3,-0.3) {cada byte son 8 puntos en vertical};\end{tikzpicture}
+\leyenda{Cómo está organizada la pantalla.}
+\end{lamina}
+\begin{lamina}
+\begin{tikzpicture}[font=\small]
+\node[paso, minimum width=28mm] (b0) at (0.0,0) {pantalla};
+\node[paso, minimum width=28mm] (b1) at (3.8,0) {oled};
+\draw[->] (b0)--(b1);
+\node[paso, minimum width=28mm] (b2) at (7.6,0) {i2c};
+\draw[->] (b1)--(b2);
+\node[paso, minimum width=28mm] (b3) at (11.4,0) {SSD1306};
+\draw[->] (b2)--(b3);
+\end{tikzpicture}
+\leyenda{Diagrama de bloques.}
+\end{lamina}
+\begin{lamina}
+\small \begin{tabular}[t]{ll}\toprule Señal & Pin\\\midrule \texttt{clk} & 6\\
+\texttt{oled\_scl} & 43\\
+\texttt{oled\_sda} & 44\\\bottomrule\end{tabular}
+\leyenda{Pines en la placa.}
+\end{lamina}
+\end{minipage}
+\end{document}

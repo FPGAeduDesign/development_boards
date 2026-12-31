@@ -1,0 +1,37 @@
+\documentclass[border=10mm,varwidth=17cm]{standalone}
+\input{../../../previews/minimalista.tex}
+\begin{document}
+\begin{minipage}{16cm}
+\cabecera{20}{Responder a un ping}
+\begin{lamina}
+\begin{tikzpicture}[font=\small]\node[paso] (p) at (0,1) {PC}; \node[paso] (k) at (9,1) {Kallpax}; \draw (0,0.5)--(0,-2.6) (9,0.5)--(9,-2.6); \draw[->] (0,0)--node[above]{ARP: ¿quién es 192.168.100.50?}(9,0); \draw[<-] (0,-0.8)--node[above]{ARP: soy yo, esta es mi MAC}(9,-0.8); \draw[->] (0,-1.6)--node[above]{ping}(9,-1.6); \draw[<-] (0,-2.4)--node[above]{respuesta, con los mismos datos}(9,-2.4);\end{tikzpicture}
+\leyenda{La conversación de un ping.}
+\end{lamina}
+\begin{lamina}
+\begin{tikzpicture}[font=\small]
+\node[paso, minimum width=28mm] (b0) at (0.0,0) {recibe (RMII)};
+\node[paso, minimum width=28mm] (b1) at (3.8,0) {memoria};
+\draw[->] (b0)--(b1);
+\node[paso, minimum width=28mm] (b2) at (7.6,0) {responde\\(ARP, ICMP)};
+\draw[->] (b1)--(b2);
+\node[paso, minimum width=28mm] (b3) at (11.4,0) {RMII};
+\draw[->] (b2)--(b3);
+\end{tikzpicture}
+\leyenda{Diagrama de bloques.}
+\end{lamina}
+\begin{lamina}
+\small \begin{tabular}[t]{ll}\toprule Señal & Pin\\\midrule \texttt{rmii\_refclk} & 58\\
+\texttt{rmii\_crs\_dv} & 61\\
+\texttt{rmii\_rxd[0..1]} & 62, 63\\
+\texttt{rmii\_tx\_en} & 57\\
+\texttt{rmii\_txd[0..1]} & 56, 54\\
+\texttt{rmii\_mdc} & 59\\\bottomrule\end{tabular}\qquad \begin{tabular}[t]{ll}\toprule Señal & Pin\\\midrule \texttt{rmii\_mdio} & 60\\
+\texttt{rx} & 3\\
+\texttt{tx} & 4\\
+\texttt{oled\_scl} & 43\\
+\texttt{oled\_sda} & 44\\
+\texttt{led[0..7]} & 9, 11, 15, 24, 26, 28, 30, 33\\\bottomrule\end{tabular}
+\leyenda{Pines en la placa.}
+\end{lamina}
+\end{minipage}
+\end{document}

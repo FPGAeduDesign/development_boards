@@ -1,0 +1,30 @@
+\documentclass[border=10mm,varwidth=17cm]{standalone}
+\input{../../../previews/minimalista.tex}
+\begin{document}
+\begin{minipage}{16cm}
+\cabecera{11}{UART: recibir}
+\begin{lamina}
+\begin{tikzpicture}\node[paso] (a) at (0,0) {tecla «A»}; \draw[->] (a)--(2.6,0);\ledsb{3.2}{0}{1,0,0,0,0,0,1,0}\node at (4.8,-0.7) {0x41 (LD1 es el bit 0)};\end{tikzpicture}
+\leyenda{El código de la letra en los LEDs.}
+\end{lamina}
+\begin{lamina}
+\begin{tikzpicture}[font=\small]
+\node[paso, minimum width=28mm] (b0) at (0.0,0) {PC};
+\node[paso, minimum width=28mm] (b1) at (3.8,0) {receptor};
+\draw[->] (b0)--(b1);
+\node[paso, minimum width=28mm] (b2) at (7.6,0) {transmisor (eco)};
+\draw[->] (b1)--(b2);
+\node[paso, minimum width=28mm] (b3) at (11.4,0) {PC};
+\draw[->] (b2)--(b3);
+\end{tikzpicture}
+\leyenda{Diagrama de bloques.}
+\end{lamina}
+\begin{lamina}
+\small \begin{tabular}[t]{ll}\toprule Señal & Pin\\\midrule \texttt{clk} & 6\\
+\texttt{rx} & 3\\
+\texttt{tx} & 4\\
+\texttt{led[0..7]} & 9, 11, 15, 24, 26, 28, 30, 33\\\bottomrule\end{tabular}
+\leyenda{Pines en la placa.}
+\end{lamina}
+\end{minipage}
+\end{document}

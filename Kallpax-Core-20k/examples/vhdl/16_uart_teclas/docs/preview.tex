@@ -1,0 +1,33 @@
+\documentclass[border=10mm,varwidth=17cm]{standalone}
+\input{../../../previews/minimalista.tex}
+\begin{document}
+\begin{minipage}{16cm}
+\cabecera{16}{Piano desde la PC}
+\begin{lamina}
+\begin{tikzpicture}\foreach \n [count=\i from 1] in {Do,Re,Mi,Fa,Sol,La,Si,Do} {\draw[rounded corners=2pt] (1.1*\i,0) rectangle (1.1*\i+0.9,0.9); \node at (1.1*\i+0.45,0.45) {\i}; \node at (1.1*\i+0.45,-0.35) {\n};}\end{tikzpicture}
+\leyenda{Teclas de la PC y sus notas.}
+\end{lamina}
+\begin{lamina}
+\begin{tikzpicture}[font=\small]
+\node[paso, minimum width=28mm] (b0) at (0.0,0) {PC (teclas)};
+\node[paso, minimum width=28mm] (b1) at (3.8,0) {receptor};
+\draw[->] (b0)--(b1);
+\node[paso, minimum width=28mm] (b2) at (7.6,0) {sonido};
+\draw[->] (b1)--(b2);
+\node[paso, minimum width=28mm] (b3) at (11.4,0) {parlante y PC};
+\draw[->] (b2)--(b3);
+\end{tikzpicture}
+\leyenda{Diagrama de bloques.}
+\end{lamina}
+\begin{lamina}
+\small \begin{tabular}[t]{ll}\toprule Señal & Pin\\\midrule \texttt{clk} & 6\\
+\texttt{rx} & 3\\
+\texttt{tx} & 4\\
+\texttt{bclk} & 46\\\bottomrule\end{tabular}\qquad \begin{tabular}[t]{ll}\toprule Señal & Pin\\\midrule \texttt{lrclk} & 45\\
+\texttt{din} & 47\\
+\texttt{sd\_mode} & 48\\
+\texttt{led[0..7]} & 9, 11, 15, 24, 26, 28, 30, 33\\\bottomrule\end{tabular}
+\leyenda{Pines en la placa.}
+\end{lamina}
+\end{minipage}
+\end{document}

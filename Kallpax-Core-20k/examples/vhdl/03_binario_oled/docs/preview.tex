@@ -1,0 +1,31 @@
+\documentclass[border=10mm,varwidth=17cm]{standalone}
+\input{../../../previews/minimalista.tex}
+\begin{document}
+\begin{minipage}{16cm}
+\cabecera{03}{Binario en la OLED}
+\begin{lamina}
+\begin{tikzpicture}\dips{0}{0}{1,0,1,0,0,1,0,1}\draw[->] (4.6,0)--(5.8,0);\pantallita{8.2}{0}{BINARIO 10100101}{HEXADECIMAL A5}{DECIMAL 165}\end{tikzpicture}
+\leyenda{SW1 es el bit 0 y SW8 el bit 7.}
+\end{lamina}
+\begin{lamina}
+\begin{tikzpicture}[font=\small]
+\node[paso, minimum width=28mm] (b0) at (0.0,0) {SW1 a SW8};
+\node[paso, minimum width=28mm] (b1) at (3.8,0) {bin\_bcd};
+\draw[->] (b0)--(b1);
+\node[paso, minimum width=28mm] (b2) at (7.6,0) {textos y letras};
+\draw[->] (b1)--(b2);
+\node[paso, minimum width=28mm] (b3) at (11.4,0) {OLED (I2C)};
+\draw[->] (b2)--(b3);
+\end{tikzpicture}
+\leyenda{Diagrama de bloques.}
+\end{lamina}
+\begin{lamina}
+\small \begin{tabular}[t]{ll}\toprule Señal & Pin\\\midrule \texttt{clk} & 6\\
+\texttt{sw[0..7]} & 7, 10, 12, 23, 25, 27, 29, 32\\
+\texttt{oled\_scl} & 43\\
+\texttt{oled\_sda} & 44\\
+\texttt{led[0..7]} & 9, 11, 15, 24, 26, 28, 30, 33\\\bottomrule\end{tabular}
+\leyenda{Pines en la placa.}
+\end{lamina}
+\end{minipage}
+\end{document}

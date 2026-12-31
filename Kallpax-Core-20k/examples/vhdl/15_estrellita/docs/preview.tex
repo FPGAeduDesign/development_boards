@@ -1,0 +1,32 @@
+\documentclass[border=10mm,varwidth=17cm]{standalone}
+\input{../../../previews/minimalista.tex}
+\begin{document}
+\begin{minipage}{16cm}
+\cabecera{15}{Estrellita}
+\begin{lamina}
+\begin{tikzpicture}\foreach \n/\y [count=\i from 0] in {Do/0,Do/0,Sol/4,Sol/4,La/5,La/5,Sol/4} {\fill[ac] (1.4*\i,0.3*\y) rectangle (1.4*\i+\ifnum\i=6 2.2\else 1.1\fi,0.3*\y+0.25); \node at (1.4*\i+0.5,-0.5) {\n};}\end{tikzpicture}
+\leyenda{La primera frase: siete notas; la última dura el doble.}
+\end{lamina}
+\begin{lamina}
+\begin{tikzpicture}[font=\small]
+\node[paso, minimum width=28mm] (b0) at (0.0,0) {melodia};
+\node[paso, minimum width=28mm] (b1) at (3.8,0) {sonido};
+\draw[->] (b0)--(b1);
+\node[paso, minimum width=28mm] (b2) at (7.6,0) {i2s y UART};
+\draw[->] (b1)--(b2);
+\node[paso, minimum width=28mm] (b3) at (11.4,0) {parlante y PC};
+\draw[->] (b2)--(b3);
+\end{tikzpicture}
+\leyenda{Diagrama de bloques.}
+\end{lamina}
+\begin{lamina}
+\small \begin{tabular}[t]{ll}\toprule Señal & Pin\\\midrule \texttt{clk} & 6\\
+\texttt{tx} & 4\\
+\texttt{bclk} & 46\\
+\texttt{lrclk} & 45\\\bottomrule\end{tabular}\qquad \begin{tabular}[t]{ll}\toprule Señal & Pin\\\midrule \texttt{din} & 47\\
+\texttt{sd\_mode} & 48\\
+\texttt{led[0..7]} & 9, 11, 15, 24, 26, 28, 30, 33\\\bottomrule\end{tabular}
+\leyenda{Pines en la placa.}
+\end{lamina}
+\end{minipage}
+\end{document}

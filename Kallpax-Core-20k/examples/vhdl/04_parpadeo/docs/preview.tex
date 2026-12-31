@@ -1,0 +1,28 @@
+\documentclass[border=10mm,varwidth=17cm]{standalone}
+\input{../../../previews/minimalista.tex}
+\begin{document}
+\begin{minipage}{16cm}
+\cabecera{04}{Parpadeo de un LED}
+\begin{lamina}
+\begin{tikztimingtable}[timing/wscale=1.4,timing/rowdist=2.4ex]pulso & 0.2H4.8L0.2H4.8L0.2H4.8L\\LD1 & 5H5L5H\\\end{tikztimingtable}
+\leyenda{Cada pulso invierte el LED.}
+\end{lamina}
+\begin{lamina}
+\begin{tikzpicture}[font=\small]
+\node[paso, minimum width=28mm] (b0) at (0.0,0) {reloj 100 MHz};
+\node[paso, minimum width=28mm] (b1) at (3.8,0) {divisor};
+\draw[->] (b0)--(b1);
+\node[paso, minimum width=28mm] (b2) at (7.6,0) {registro};
+\draw[->] (b1)--(b2);
+\node[paso, minimum width=28mm] (b3) at (11.4,0) {LD1};
+\draw[->] (b2)--(b3);
+\end{tikzpicture}
+\leyenda{Diagrama de bloques.}
+\end{lamina}
+\begin{lamina}
+\small \begin{tabular}[t]{ll}\toprule Señal & Pin\\\midrule \texttt{clk} & 6\\
+\texttt{led} & 9\\\bottomrule\end{tabular}
+\leyenda{Pines en la placa.}
+\end{lamina}
+\end{minipage}
+\end{document}

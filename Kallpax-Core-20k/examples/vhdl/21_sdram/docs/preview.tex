@@ -1,0 +1,31 @@
+\documentclass[border=10mm,varwidth=17cm]{standalone}
+\input{../../../previews/minimalista.tex}
+\begin{document}
+\begin{minipage}{16cm}
+\cabecera{21}{Prueba de la SDRAM}
+\begin{lamina}
+\begin{tikzpicture}[font=\small]\node[paso] (f) at (0,0) {FPGA}; \node[paso, minimum width=44mm] (m) at (7,0) {SDRAM\\4 bancos $\times$ 2048 filas\\$\times$ 256 columnas $\times$ 32 bits}; \draw[->] (f.10)-- node[above,font=\scriptsize]{orden, fila, columna} (m.west |- f.10); \draw[<->] (f.-10)-- node[below,font=\scriptsize]{32 bits} (m.west |- f.-10);\end{tikzpicture}
+\leyenda{La memoria se direcciona por banco, fila y columna.}
+\end{lamina}
+\begin{lamina}
+\begin{tikzpicture}[font=\small]
+\node[paso, minimum width=28mm] (b0) at (0.0,0) {probador};
+\node[paso, minimum width=28mm] (b1) at (3.8,0) {sdram};
+\draw[->] (b0)--(b1);
+\node[paso, minimum width=28mm] (b2) at (7.6,0) {SDRAM interna};
+\draw[->] (b1)--(b2);
+\node[paso, minimum width=28mm] (b3) at (11.4,0) {pantalla (OLED)};
+\draw[->] (b2)--(b3);
+\end{tikzpicture}
+\leyenda{Diagrama de bloques.}
+\end{lamina}
+\begin{lamina}
+\small \begin{tabular}[t]{ll}\toprule Señal & Pin\\\midrule \texttt{clk} & 6\\
+\texttt{rx} & 3\\
+\texttt{tx} & 4\\\bottomrule\end{tabular}\qquad \begin{tabular}[t]{ll}\toprule Señal & Pin\\\midrule \texttt{oled\_scl} & 43\\
+\texttt{oled\_sda} & 44\\
+\texttt{led[0..7]} & 9, 11, 15, 24, 26, 28, 30, 33\\\bottomrule\end{tabular}
+\leyenda{Pines en la placa.}
+\end{lamina}
+\end{minipage}
+\end{document}

@@ -1,0 +1,39 @@
+\documentclass[border=10mm,varwidth=17cm]{standalone}
+\input{../../../previews/minimalista.tex}
+\begin{document}
+\begin{minipage}{16cm}
+\cabecera{25}{Cámara en grises}
+\begin{lamina}
+\begin{tikzpicture}[font=\small]\node[paso] (c) at (-5,2) {OV7670}; \draw[->] (c)--(-1.1,2) node[midway,above,font=\scriptsize]{8 bits}; \monitor{0}{0}{6}{4.4}\fill[black!12] (0,0) rectangle (6,4.4);\begin{scope}[shift={(3,2)}]\colorlet{orange}{black!70}\colorlet{brown}{black!50}\mano\end{scope}\node[below] at (3,-0.8) {320$\times$240, cada punto ocupa 2$\times$2};\end{tikzpicture}
+\leyenda{De la cámara al monitor.}
+\end{lamina}
+\begin{lamina}
+\begin{tikzpicture}[font=\small]
+\node[paso, minimum width=28mm] (b0) at (0.0,0) {captura};
+\node[paso, minimum width=28mm] (b1) at (3.8,0) {filtro};
+\draw[->] (b0)--(b1);
+\node[paso, minimum width=28mm] (b2) at (7.6,0) {memoria (BSRAM)};
+\draw[->] (b1)--(b2);
+\node[paso, minimum width=28mm] (b3) at (11.4,0) {HDMI};
+\draw[->] (b2)--(b3);
+\end{tikzpicture}
+\leyenda{Diagrama de bloques.}
+\end{lamina}
+\begin{lamina}
+\small \begin{tabular}[t]{ll}\toprule Señal & Pin\\\midrule \texttt{clk} & 6\\
+\texttt{tmds\_clk\_p} & 134\\
+\texttt{tmds\_clk\_n} & 133\\
+\texttt{tmds\_data\_p[0..2]} & 136, 138, 140\\
+\texttt{tmds\_data\_n[0..2]} & 135, 137, 139\\
+\texttt{sw[0..1]} & 7, 10\\
+\texttt{led} & 9\\\bottomrule\end{tabular}\qquad \begin{tabular}[t]{ll}\toprule Señal & Pin\\\midrule \texttt{cam\_scl} & 131\\
+\texttt{cam\_sda} & 132\\
+\texttt{cam\_vsync} & 130\\
+\texttt{cam\_href} & 129\\
+\texttt{cam\_pclk} & 123\\
+\texttt{cam\_xclk} & 126\\
+\texttt{cam\_data[0..7]} & 121, 119, 118, 120, 122, 124, 125, 128\\\bottomrule\end{tabular}
+\leyenda{Pines en la placa.}
+\end{lamina}
+\end{minipage}
+\end{document}

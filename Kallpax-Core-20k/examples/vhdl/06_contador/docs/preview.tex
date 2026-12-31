@@ -1,0 +1,31 @@
+\documentclass[border=10mm,varwidth=17cm]{standalone}
+\input{../../../previews/minimalista.tex}
+\begin{document}
+\begin{minipage}{16cm}
+\cabecera{06}{Contador en la OLED}
+\begin{lamina}
+\begin{tikzpicture}\pantallita{0}{0}{CONTADOR}{0128}{SW1: SUBIENDO}\ledsb{4.2}{0}{0,0,0,1,0,1,0,0}\node at (5.8,-0.7) {28 en BCD (LD1 es el bit 0)};\end{tikzpicture}
+\leyenda{La cuenta en la OLED y sus dos últimas cifras en los LEDs.}
+\end{lamina}
+\begin{lamina}
+\begin{tikzpicture}[font=\small]
+\node[paso, minimum width=28mm] (b0) at (0.0,0) {divisor (0,1 s)};
+\node[paso, minimum width=28mm] (b1) at (3.8,0) {4 dígitos BCD};
+\draw[->] (b0)--(b1);
+\node[paso, minimum width=28mm] (b2) at (7.6,0) {textos y letras};
+\draw[->] (b1)--(b2);
+\node[paso, minimum width=28mm] (b3) at (11.4,0) {OLED (I2C)};
+\draw[->] (b2)--(b3);
+\end{tikzpicture}
+\leyenda{Diagrama de bloques.}
+\end{lamina}
+\begin{lamina}
+\small \begin{tabular}[t]{ll}\toprule Señal & Pin\\\midrule \texttt{clk} & 6\\
+\texttt{rst} & 38\\
+\texttt{sw} & 7\\\bottomrule\end{tabular}\qquad \begin{tabular}[t]{ll}\toprule Señal & Pin\\\midrule \texttt{oled\_scl} & 43\\
+\texttt{oled\_sda} & 44\\
+\texttt{led[0..7]} & 9, 11, 15, 24, 26, 28, 30, 33\\\bottomrule\end{tabular}
+\leyenda{Pines en la placa.}
+\end{lamina}
+\end{minipage}
+\end{document}

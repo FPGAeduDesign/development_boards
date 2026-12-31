@@ -1,0 +1,34 @@
+\documentclass[border=10mm,varwidth=17cm]{standalone}
+\input{../../../previews/minimalista.tex}
+\begin{document}
+\begin{minipage}{16cm}
+\cabecera{18}{Tarjeta microSD}
+\begin{lamina}
+\begin{tikzpicture}[font=\small]\foreach \t [count=\i from 0] in {80 pulsos,CMD0,CMD8,ACMD41,CMD58,CMD17} {\node[draw,rounded corners=2pt,minimum width=20mm,minimum height=8mm] (n\i) at (2.5*\i,0) {\t};}\foreach \i [evaluate=\i as \j using int(\i+1)] in {0,...,4} \draw[->] (n\i)--(n\j);\end{tikzpicture}
+\leyenda{Pasos para iniciar la tarjeta y leer el sector 0.}
+\end{lamina}
+\begin{lamina}
+\begin{tikzpicture}[font=\small]
+\node[paso, minimum width=28mm] (b0) at (0.0,0) {microSD};
+\node[paso, minimum width=28mm] (b1) at (3.8,0) {spi};
+\draw[->] (b0)--(b1);
+\node[paso, minimum width=28mm] (b2) at (7.6,0) {sd};
+\draw[->] (b1)--(b2);
+\node[paso, minimum width=28mm] (b3) at (11.4,0) {pantalla (OLED)};
+\draw[->] (b2)--(b3);
+\end{tikzpicture}
+\leyenda{Diagrama de bloques.}
+\end{lamina}
+\begin{lamina}
+\small \begin{tabular}[t]{ll}\toprule Señal & Pin\\\midrule \texttt{clk} & 6\\
+\texttt{s1} & 34\\
+\texttt{sd\_cs} & 41\\
+\texttt{sd\_mosi} & 40\\
+\texttt{sd\_clk} & 39\\\bottomrule\end{tabular}\qquad \begin{tabular}[t]{ll}\toprule Señal & Pin\\\midrule \texttt{sd\_miso} & 38\\
+\texttt{oled\_scl} & 43\\
+\texttt{oled\_sda} & 44\\
+\texttt{led[0..7]} & 9, 11, 15, 24, 26, 28, 30, 33\\\bottomrule\end{tabular}
+\leyenda{Pines en la placa.}
+\end{lamina}
+\end{minipage}
+\end{document}

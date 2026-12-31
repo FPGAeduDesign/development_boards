@@ -1,0 +1,34 @@
+\documentclass[border=10mm,varwidth=17cm]{standalone}
+\input{../../../previews/minimalista.tex}
+\begin{document}
+\begin{minipage}{16cm}
+\cabecera{13}{Voltímetro de 8 canales}
+\begin{lamina}
+\begin{tikztimingtable}[timing/wscale=1.4,timing/rowdist=2.4ex]cs\_n & 1H17L1H\\sclk & 1L17{0.5L0.5H}1L\\mosi & 1L2H3D{canal}13L\\miso & 7Z12D{12 bits del canal}\\\end{tikztimingtable}
+\leyenda{Una lectura del ADC: se pide un canal y llegan 12 bits.}
+\end{lamina}
+\begin{lamina}
+\begin{tikzpicture}[font=\small]
+\node[paso, minimum width=28mm] (b0) at (0.0,0) {MCP3208 (SPI)};
+\node[paso, minimum width=28mm] (b1) at (3.8,0) {bin\_bcd};
+\draw[->] (b0)--(b1);
+\node[paso, minimum width=28mm] (b2) at (7.6,0) {pantalla};
+\draw[->] (b1)--(b2);
+\node[paso, minimum width=28mm] (b3) at (11.4,0) {OLED (I2C)};
+\draw[->] (b2)--(b3);
+\end{tikzpicture}
+\leyenda{Diagrama de bloques.}
+\end{lamina}
+\begin{lamina}
+\small \begin{tabular}[t]{ll}\toprule Señal & Pin\\\midrule \texttt{clk} & 6\\
+\texttt{sw[0..7]} & 7, 10, 12, 23, 25, 27, 29, 32\\
+\texttt{led[0..7]} & 9, 11, 15, 24, 26, 28, 30, 33\\
+\texttt{adc\_sclk} & 67\\
+\texttt{adc\_mosi} & 65\\\bottomrule\end{tabular}\qquad \begin{tabular}[t]{ll}\toprule Señal & Pin\\\midrule \texttt{adc\_miso} & 66\\
+\texttt{adc\_cs} & 64\\
+\texttt{oled\_scl} & 43\\
+\texttt{oled\_sda} & 44\\\bottomrule\end{tabular}
+\leyenda{Pines en la placa.}
+\end{lamina}
+\end{minipage}
+\end{document}
