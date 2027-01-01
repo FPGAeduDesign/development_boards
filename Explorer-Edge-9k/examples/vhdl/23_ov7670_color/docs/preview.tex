@@ -1,0 +1,48 @@
+\documentclass[border=10mm,varwidth=17cm]{standalone}
+\input{../../../previews/minimalista.tex}
+\begin{document}
+\begin{minipage}{16cm}
+\cabecera{23}{Cámara OV7670 a color}
+\begin{lamina}
+\begin{tikzpicture}[font=\small]
+\monitor{0}{0}{6}{4.2}\fill[blue!12] (0,0) rectangle (6,4.2); \begin{scope}\clip (0,0) rectangle (6,4.2); \begin{scope}[shift={(3,2.1)}]\mano\end{scope}\end{scope}
+\end{tikzpicture}
+\leyenda{320$\times$240 a color, unos 34 cuadros por segundo.}
+\end{lamina}
+\begin{lamina}
+\begin{tikzpicture}[font=\small]
+\node[paso](y0) at (0,0) {$Y_0$}; \node[paso,fill=ac!12](cb) at (2.6,0) {$C_b$}; \node[paso](y1) at (5.2,0) {$Y_1$}; \node[paso,fill=rojo!12](cr) at (7.8,0) {$C_r$};
+\node[paso,minimum width=30mm](p0) at (1.3,-2) {píxel 0\\$Y_0, C_b, C_r$}; \node[paso,minimum width=30mm](p1) at (6.5,-2) {píxel 1\\$Y_1, C_b, C_r$};
+\draw[->](y0)--(p0); \draw[->](y1)--(p1); \draw[->](cb)--(p0); \draw[->](cb)--(p1); \draw[->](cr)--(p0); \draw[->](cr)--(p1);
+\end{tikzpicture}
+\leyenda{Cuatro bytes traen dos píxeles: cada uno con su brillo y los dos con el mismo color.}
+\end{lamina}
+\begin{lamina}
+\begin{tikzpicture}[font=\small]
+\node[paso, minimum width=28mm] (b0) at (0.0,0.0) {muestreo};
+\node[paso, minimum width=28mm] (b1) at (3.8,0.0) {captura\\YUV a RGB};
+\draw[->] (b0)--(b1);
+\node[paso, minimum width=28mm] (b2) at (7.6,0.0) {3 cuadros\\PSRAM};
+\draw[->] (b1)--(b2);
+\node[paso, minimum width=28mm] (b3) at (11.4,0.0) {HDMI};
+\draw[->] (b2)--(b3);
+\end{tikzpicture}
+\leyenda{Diagrama de bloques.}
+\end{lamina}
+\begin{lamina}
+\small \begin{tabular}[t]{ll}\toprule Señal & Pin\\\midrule
+\texttt{clk} & 52\\
+\texttt{tmds\_clk\_p} & 69\\
+\texttt{tmds\_data\_p[0..2]} & 71, 73, 75\\
+\texttt{sw} & 11\\
+\texttt{cam\_xclk} & 33\\
+\texttt{cam\_pclk} & 30\\\bottomrule\end{tabular}\qquad \begin{tabular}[t]{ll}\toprule Señal & Pin\\\midrule
+\texttt{cam\_vsync} & 36\\
+\texttt{cam\_href} & 35\\
+\texttt{cam\_scl} & 37\\
+\texttt{cam\_sda} & 38\\
+\texttt{cam\_data[0..7]} & 28, 26, 25, 27, 29, 31, 32, 34\\\bottomrule\end{tabular}
+\leyenda{Pines del diseño (\texttt{pins.cst}).}
+\end{lamina}
+\end{minipage}
+\end{document}

@@ -79,7 +79,7 @@ The examples are in `ejemplos-edge-9k/Explorer-Edge-9k/examples/vhdl`. To update
 <tr>
 <td width="33%" valign="top"><a href="vhdl/18_bsram_vs_psram/README.md"><img src="vhdl/18_bsram_vs_psram/docs/portada.png" alt="BSRAM vs PSRAM"></a><br><b><a href="vhdl/18_bsram_vs_psram/README.md">18 · BSRAM vs PSRAM</a></b><br><sub>Comparing memories</sub></td>
 <td width="33%" valign="top"><a href="vhdl/20_camara_720p/README.md"><img src="vhdl/20_camara_720p/docs/portada.png" alt="720p camera"></a><br><b><a href="vhdl/20_camara_720p/README.md">20 · 720p camera</a></b><br><sub>High-resolution video</sub></td>
-<td width="33%"></td>
+<td width="33%" valign="top"><a href="vhdl/23_ov7670_color/README.md"><img src="vhdl/23_ov7670_color/docs/portada.png" alt="OV7670 color camera"></a><br><b><a href="vhdl/23_ov7670_color/README.md">23 · OV7670 color camera</a></b><br><sub>From YUV to RGB</sub></td>
 </tr>
 </table>
 
@@ -88,7 +88,7 @@ The examples are in `ejemplos-edge-9k/Explorer-Edge-9k/examples/vhdl`. To update
 | Peripheral | Examples |
 |---|---|
 | LEDs | [01](vhdl/01_interruptores/README.md "Switches → LEDs") · [02](vhdl/02_compuertas/README.md "Logic gates") · [04](vhdl/04_parpadeo/README.md "Blinking an LED") · [05](vhdl/05_barrido/README.md "8-LED sweep") · [16](vhdl/16_psram/README.md "PSRAM test") |
-| DIP switches | [01](vhdl/01_interruptores/README.md "Switches → LEDs") · [02](vhdl/02_compuertas/README.md "Logic gates") · [03](vhdl/03_binario_display/README.md "Binary to display") · [06](vhdl/06_contador/README.md "Counter on the display") · [13](vhdl/13_flash_spi/README.md "SPI flash") · [15](vhdl/15_camara_hdmi/README.md "Camera on the monitor") · [16](vhdl/16_psram/README.md "PSRAM test") · [17](vhdl/17_camara_psram/README.md "Camera without tearing") · [18](vhdl/18_bsram_vs_psram/README.md "BSRAM vs PSRAM") · [19](vhdl/19_microsd/README.md "microSD card") · [20](vhdl/20_camara_720p/README.md "720p camera") |
+| DIP switches | [01](vhdl/01_interruptores/README.md "Switches → LEDs") · [02](vhdl/02_compuertas/README.md "Logic gates") · [03](vhdl/03_binario_display/README.md "Binary to display") · [06](vhdl/06_contador/README.md "Counter on the display") · [13](vhdl/13_flash_spi/README.md "SPI flash") · [15](vhdl/15_camara_hdmi/README.md "Camera on the monitor") · [16](vhdl/16_psram/README.md "PSRAM test") · [17](vhdl/17_camara_psram/README.md "Camera without tearing") · [18](vhdl/18_bsram_vs_psram/README.md "BSRAM vs PSRAM") · [19](vhdl/19_microsd/README.md "microSD card") · [20](vhdl/20_camara_720p/README.md "720p camera") · [23](vhdl/23_ov7670_color/README.md "OV7670 color camera") |
 | Push buttons | [06](vhdl/06_contador/README.md "Counter on the display") · [07](vhdl/07_pulsadores/README.md "Manual counter") · [08](vhdl/08_rgb_pwm/README.md "RGB LED with PWM") · [09](vhdl/09_semaforo/README.md "Traffic light") · [19](vhdl/19_microsd/README.md "microSD card") |
 | 7-segment display | [03](vhdl/03_binario_display/README.md "Binary to display") · [06](vhdl/06_contador/README.md "Counter on the display") · [07](vhdl/07_pulsadores/README.md "Manual counter") · [09](vhdl/09_semaforo/README.md "Traffic light") · [11](vhdl/11_uart_rx/README.md "UART: receive") · [12](vhdl/12_adc_oled/README.md "ADC on the OLED") · [13](vhdl/13_flash_spi/README.md "SPI flash") · [16](vhdl/16_psram/README.md "PSRAM test") · [19](vhdl/19_microsd/README.md "microSD card") · [22](vhdl/22_escaner_i2c/README.md "I2C scanner") |
 | RGB LED | [08](vhdl/08_rgb_pwm/README.md "RGB LED with PWM") · [09](vhdl/09_semaforo/README.md "Traffic light") |
@@ -96,7 +96,8 @@ The examples are in `ejemplos-edge-9k/Explorer-Edge-9k/examples/vhdl`. To update
 | OLED | [12](vhdl/12_adc_oled/README.md "ADC on the OLED") · [22](vhdl/22_escaner_i2c/README.md "I2C scanner") |
 | ADC | [12](vhdl/12_adc_oled/README.md "ADC on the OLED") · [22](vhdl/22_escaner_i2c/README.md "I2C scanner") |
 | SPI flash | [13](vhdl/13_flash_spi/README.md "SPI flash") |
-| PSRAM | [16](vhdl/16_psram/README.md "PSRAM test") · [17](vhdl/17_camara_psram/README.md "Camera without tearing") · [18](vhdl/18_bsram_vs_psram/README.md "BSRAM vs PSRAM") · [20](vhdl/20_camara_720p/README.md "720p camera") |
+| PSRAM | [16](vhdl/16_psram/README.md "PSRAM test") · [17](vhdl/17_camara_psram/README.md "Camera without tearing") · [18](vhdl/18_bsram_vs_psram/README.md "BSRAM vs PSRAM") · [20](vhdl/20_camara_720p/README.md "720p camera") · [23](vhdl/23_ov7670_color/README.md "OV7670 color camera") |
 | microSD | [19](vhdl/19_microsd/README.md "microSD card") |
-| HDMI | [14](vhdl/14_hdmi_barras/README.md "HDMI: color bars") · [15](vhdl/15_camara_hdmi/README.md "Camera on the monitor") · [17](vhdl/17_camara_psram/README.md "Camera without tearing") · [18](vhdl/18_bsram_vs_psram/README.md "BSRAM vs PSRAM") · [20](vhdl/20_camara_720p/README.md "720p camera") |
+| HDMI | [14](vhdl/14_hdmi_barras/README.md "HDMI: color bars") · [15](vhdl/15_camara_hdmi/README.md "Camera on the monitor") · [17](vhdl/17_camara_psram/README.md "Camera without tearing") · [18](vhdl/18_bsram_vs_psram/README.md "BSRAM vs PSRAM") · [20](vhdl/20_camara_720p/README.md "720p camera") · [23](vhdl/23_ov7670_color/README.md "OV7670 color camera") |
 | OV2640 camera | [15](vhdl/15_camara_hdmi/README.md "Camera on the monitor") · [17](vhdl/17_camara_psram/README.md "Camera without tearing") · [18](vhdl/18_bsram_vs_psram/README.md "BSRAM vs PSRAM") · [20](vhdl/20_camara_720p/README.md "720p camera") |
+| OV7670 camera | [23](vhdl/23_ov7670_color/README.md "OV7670 color camera") |

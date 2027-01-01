@@ -1,6 +1,6 @@
 # 22 · I2C scanner
 
-[Español](README.es.md) · [← 20](../20_camara_720p/README.md) · [All examples](../../README.md)
+[Español](README.es.md) · [← 20](../20_camara_720p/README.md) · [All examples](../../README.md) · [23 →](../23_ov7670_color/README.md)
 
 <img src="docs/portada.png" width="600" alt="I2C scanner">
 

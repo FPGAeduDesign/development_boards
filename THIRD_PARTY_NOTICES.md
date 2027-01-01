@@ -39,12 +39,12 @@ those values are not covered by this repository's license.*
 
 ## Registros de la OV7670 — esp32-camera / OpenMV y Linux
 
-Los valores de los registros de la cámara (`ov7670_tabla.vhd`, ejemplos 25 a 28 de la Kallpax Core-20k) se basan en
+Los valores de los registros de la cámara (`ov7670_tabla.vhd`, ejemplos 25 a 28 de la Kallpax Core-20k y 23 de la Explorer Edge-9k) se basan en
 `sensors/ov7670.c` de [esp32-camera](https://github.com/espressif/esp32-camera), que procede del proyecto OpenMV
 (autor: Juan Schiavoni, licencia MIT). El balance de blancos y la matriz de color siguen los valores del controlador
 `ov7670` de [Linux](https://github.com/torvalds/linux) (GPL-2.0); no se copió su código.
 
-*The OV7670 register values in Kallpax Core-20k examples 25 to 28 are based on `sensors/ov7670.c` from esp32-camera
+*The OV7670 register values in Kallpax Core-20k examples 25 to 28 and Explorer Edge-9k example 23 are based on `sensors/ov7670.c` from esp32-camera
 (OpenMV project, author Juan Schiavoni, MIT). White balance and color matrix values follow the Linux `ov7670` driver
 (GPL-2.0); none of its code was copied.*
 
