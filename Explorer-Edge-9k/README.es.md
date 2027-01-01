@@ -29,7 +29,7 @@ Placa para aprender diseño digital con una FPGA **Gowin GW1NR-9**: desde encend
 </tr>
 </table>
 
-**[Ver los 21 ejemplos →](examples/README.es.md)**
+**[Ver los 21 ejemplos →](examples/README.es.md)** · [Bitstreams listos para cargar](prebuilt/README.es.md)
 
 Los ejemplos en **Verilog** y **SystemVerilog** están en desarrollo.
 

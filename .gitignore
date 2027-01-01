@@ -76,7 +76,6 @@ Thumbs.db
 !catalog.json
 !**/sim/tb_*.vhd
 
-# Generados por la extensión FPGAeduDesign (los .fs de prebuilt/ sí se publican)
+# Generados por la extensión FPGAeduDesign (los bitstreams se publican en Releases)
 .fpgaedu_hdl/
 *.fs
-!**/prebuilt/*.fs

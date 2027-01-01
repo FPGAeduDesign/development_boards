@@ -29,7 +29,7 @@ A board to learn digital design with a **Gowin GW1NR-9** FPGA: from lighting an 
 </tr>
 </table>
 
-**[See all 21 examples →](examples/README.md)**
+**[See all 21 examples →](examples/README.md)** · [Ready-to-load bitstreams](prebuilt/README.md)
 
 **Verilog** and **SystemVerilog** examples are in development.
 
