@@ -8,6 +8,18 @@ Install the [FPGAeduDesign HDL Workbench](https://github.com/FPGAeduDesign/FPGAe
 
 26 are tested on the board. 18 (microSD) is checked in simulation and still needs a test with a card.
 
+## Download only these examples
+
+Without the whole repository (about 15 MB). You need [Git](https://git-scm.com/downloads); the commands are the same on Linux and Windows:
+
+```bash
+git clone --depth 1 --filter=blob:none --sparse https://github.com/FPGAeduDesign/development_boards.git ejemplos-kallpax-20k
+cd ejemplos-kallpax-20k
+git sparse-checkout set Kallpax-Core-20k/examples
+```
+
+The examples are in `ejemplos-kallpax-20k/Kallpax-Core-20k/examples/vhdl`. To update them later, run `git pull` in that folder.
+
 ## Level 1 · Logic and first timing
 
 <table>

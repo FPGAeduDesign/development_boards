@@ -6,6 +6,18 @@
 
 Instala la extensión [FPGAeduDesign HDL Workbench](https://github.com/FPGAeduDesign/FPGAeduDesign_VSCode), abre la carpeta de un ejemplo y pulsa **Build and Program**.
 
+## Descargar solo estos ejemplos
+
+Sin bajar todo el repositorio (unos 7 MB). Necesitas [Git](https://git-scm.com/downloads); los comandos son los mismos en Linux y en Windows:
+
+```bash
+git clone --depth 1 --filter=blob:none --sparse https://github.com/FPGAeduDesign/development_boards.git ejemplos-lite-1k
+cd ejemplos-lite-1k
+git sparse-checkout set Explorer-Lite-1k/examples
+```
+
+Los ejemplos quedan en `ejemplos-lite-1k/Explorer-Lite-1k/examples/vhdl`. Para actualizarlos después, usa `git pull` en esa carpeta.
+
 ## Nivel 1 · Lógica y primeros tiempos
 
 <table>
