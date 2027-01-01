@@ -1,0 +1,43 @@
+{
+    "name": "ov7670_vga",
+    "language": "vhdl",
+    "board": "explorer-edge-9k-v1",
+    "top": "ov7670_vga",
+    "includedFiles": [
+        "src/placa.vhd",
+        "src/ov7670_tabla.vhd",
+        "src/i2c.vhd",
+        "src/ov7670.vhd",
+        "src/psram.vhd",
+        "src/linea.vhd",
+        "src/muestreo.vhd",
+        "src/yuv_rgb.vhd",
+        "src/captura.vhd",
+        "src/cuadros.vhd",
+        "src/tmds.vhd",
+        "src/video.vhd",
+        "src/reloj.vhd",
+        "src/reloj_mem.vhd",
+        "src/serial.vhd",
+        "src/ov7670_vga.vhd"
+    ],
+    "constraintsFile": "pins.cst",
+    "programMode": "ram",
+    "testBenches": [
+        "sim/modelo_psram.vhd",
+        "sim/tb_ov7670_vga.vhd",
+        "sim/tb_yuv_rgb.vhd"
+    ],
+    "ghdlOptions": [
+        "--std=08"
+    ],
+    "vhdlFrontend": "auto",
+    "simulation": {
+        "top": "tb_ov7670_vga",
+        "stopTime": "20ms"
+    },
+    "nextPnrGowinOptions": [
+        "--sdc",
+        "clocks.sdc"
+    ]
+}

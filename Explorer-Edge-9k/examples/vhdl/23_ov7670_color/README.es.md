@@ -1,6 +1,6 @@
 # 23 · Cámara OV7670 a color
 
-[English](README.md) · [← 22](../22_escaner_i2c/README.es.md) · [Todos los ejemplos](../../README.es.md)
+[English](README.md) · [← 22](../22_escaner_i2c/README.es.md) · [Todos los ejemplos](../../README.es.md) · [24 →](../24_ov7670_vga/README.es.md)
 
 <img src="docs/portada.png" width="600" alt="Cámara OV7670 a color">
 
