@@ -57,7 +57,7 @@ The entry board of the Explorer series, with a **Gowin GW1NZ-1** FPGA, for first
 
 <a href="docs/UserManualExplorerLite1k.pdf"><img src="docs/img/manual.png" alt="Manual pages"></a>
 
-**[Open the manual (PDF, v1.4, in Spanish)](docs/UserManualExplorerLite1k.pdf)**: schematics, location of each peripheral and pin assignment.
+**[Open the manual (PDF, v1.5, in Spanish)](docs/UserManualExplorerLite1k.pdf)**: schematics, location of each peripheral and pin assignment.
 
 ## Specifications
 

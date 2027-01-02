@@ -57,7 +57,7 @@ Los ejemplos en **Verilog** y **SystemVerilog** están en desarrollo.
 
 <a href="docs/UserManualExplorerLite1k.pdf"><img src="docs/img/manual.png" alt="Páginas del manual"></a>
 
-**[Abrir el manual (PDF, v1.4)](docs/UserManualExplorerLite1k.pdf)**: esquemáticos, ubicación de cada periférico y asignación de pines.
+**[Abrir el manual (PDF, v1.5)](docs/UserManualExplorerLite1k.pdf)**: esquemáticos, ubicación de cada periférico y asignación de pines.
 
 ## Especificaciones
 
