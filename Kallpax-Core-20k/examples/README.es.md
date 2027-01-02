@@ -4,7 +4,7 @@
 
 **27 proyectos en VHDL**, de la primera compuerta a una cámara a 640×480. Se compilan y cargan con herramientas libres desde VS Code.
 
-Instala la extensión [FPGAeduDesign HDL Workbench](https://github.com/FPGAeduDesign/FPGAeduDesign_VSCode) (0.26.0 o posterior), abre la carpeta de un ejemplo y pulsa **Build and Program**.
+Instala la extensión [FPGAeduDesign HDL Workbench](https://marketplace.visualstudio.com/items?itemName=fpgaedudesign.fpgaedudesign) (0.26.0 o posterior), abre la carpeta de un ejemplo y pulsa **Build and Program**.
 
 26 están probados en la placa. El 18 (microSD) está comprobado en simulación y falta probarlo con una tarjeta.
 

@@ -8,7 +8,7 @@ Placa para aprender diseño digital con una FPGA **Gowin GW1NR-9**: desde encend
 
 ## Empieza en 3 pasos
 
-1. Instala la extensión **[FPGAeduDesign HDL Workbench](https://github.com/FPGAeduDesign/FPGAeduDesign_VSCode/releases/latest)** (archivo `.vsix`) y, desde ella, las herramientas.
+1. Instala la extensión **[FPGAeduDesign HDL Workbench](https://marketplace.visualstudio.com/items?itemName=fpgaedudesign.fpgaedudesign)** desde el Marketplace de VS Code y, desde ella, las herramientas.
 2. Conecta la placa por USB-C.
 3. Abre la carpeta de un ejemplo y pulsa **Build and Program**.
 

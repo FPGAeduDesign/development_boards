@@ -4,7 +4,7 @@
 
 **21 VHDL projects**, from the first gate to a camera over HDMI. Build and program them with open-source tools from VS Code.
 
-Install the extension [FPGAeduDesign HDL Workbench](https://github.com/FPGAeduDesign/FPGAeduDesign_VSCode), open an example folder and press **Build and Program**.
+Install the extension [FPGAeduDesign HDL Workbench](https://marketplace.visualstudio.com/items?itemName=fpgaedudesign.fpgaedudesign), open an example folder and press **Build and Program**.
 
 ## Download only these examples
 

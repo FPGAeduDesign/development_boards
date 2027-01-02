@@ -8,7 +8,7 @@ The entry board of the Explorer series, with a **Gowin GW1NZ-1** FPGA, for first
 
 ## Start in 3 steps
 
-1. Install the extension **[FPGAeduDesign HDL Workbench](https://github.com/FPGAeduDesign/FPGAeduDesign_VSCode/releases/latest)** (`.vsix` file) and, from it, the tools.
+1. Install the extension **[FPGAeduDesign HDL Workbench](https://marketplace.visualstudio.com/items?itemName=fpgaedudesign.fpgaedudesign)** from the VS Code Marketplace and, from it, the tools.
 2. Connect the USB-C marked **JTAG**.
 3. Open an example folder and press **Build and Program**.
 

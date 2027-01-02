@@ -8,7 +8,7 @@ La placa de entrada de la serie Explorer, con una FPGA **Gowin GW1NZ-1**, para d
 
 ## Empieza en 3 pasos
 
-1. Instala la extensión **[FPGAeduDesign HDL Workbench](https://github.com/FPGAeduDesign/FPGAeduDesign_VSCode/releases/latest)** (archivo `.vsix`) y, desde ella, las herramientas.
+1. Instala la extensión **[FPGAeduDesign HDL Workbench](https://marketplace.visualstudio.com/items?itemName=fpgaedudesign.fpgaedudesign)** desde el Marketplace de VS Code y, desde ella, las herramientas.
 2. Conecta el USB-C marcado **JTAG**.
 3. Abre la carpeta de un ejemplo y pulsa **Build and Program**.
 

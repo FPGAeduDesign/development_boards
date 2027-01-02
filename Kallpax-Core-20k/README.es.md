@@ -8,7 +8,7 @@ Placa con FPGA **Gowin GW2AR-18** para proyectos de video, audio, red y sistemas
 
 ## Empieza en 3 pasos
 
-1. Instala la extensión **[FPGAeduDesign HDL Workbench](https://github.com/FPGAeduDesign/FPGAeduDesign_VSCode/releases/latest)** 0.26.0 o posterior (archivo `.vsix`) y, desde ella, las herramientas.
+1. Instala la extensión **[FPGAeduDesign HDL Workbench](https://marketplace.visualstudio.com/items?itemName=fpgaedudesign.fpgaedudesign)** 0.26.0 o posterior desde el Marketplace de VS Code y, desde ella, las herramientas.
 2. Conecta el USB-C.
 3. Abre la carpeta de un ejemplo y pulsa **Build and Program**.
 

@@ -4,7 +4,7 @@
 
 **18 proyectos en VHDL**, de la primera compuerta a las pantallas por I2C. Se compilan y cargan con herramientas libres desde VS Code.
 
-Instala la extensión [FPGAeduDesign HDL Workbench](https://github.com/FPGAeduDesign/FPGAeduDesign_VSCode), abre la carpeta de un ejemplo y pulsa **Build and Program**.
+Instala la extensión [FPGAeduDesign HDL Workbench](https://marketplace.visualstudio.com/items?itemName=fpgaedudesign.fpgaedudesign), abre la carpeta de un ejemplo y pulsa **Build and Program**.
 
 ## Descargar solo estos ejemplos
 

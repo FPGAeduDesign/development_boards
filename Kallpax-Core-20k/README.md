@@ -8,7 +8,7 @@ A board with a **Gowin GW2AR-18** FPGA for video, audio, networking and full-sys
 
 ## Get started in 3 steps
 
-1. Install the **[FPGAeduDesign HDL Workbench](https://github.com/FPGAeduDesign/FPGAeduDesign_VSCode/releases/latest)** extension 0.26.0 or later (`.vsix` file) and, from it, the tools.
+1. Install the **[FPGAeduDesign HDL Workbench](https://marketplace.visualstudio.com/items?itemName=fpgaedudesign.fpgaedudesign)** extension 0.26.0 or later from the VS Code Marketplace and, from it, the tools.
 2. Connect the USB-C cable.
 3. Open an example folder and press **Build and Program**.
 
