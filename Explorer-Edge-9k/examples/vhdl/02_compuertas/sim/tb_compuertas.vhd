@@ -24,6 +24,9 @@ begin
             wait for 10 ns;
             assert led = esperado(i) report "Falla la fila " & integer'image(i) severity failure;
         end loop;
+        a <= '0';  -- vuelve a la primera fila: así la última también se ve en las ondas
+        b <= '0';
+        wait for 10 ns;
         report "Prueba terminada";
         wait;
     end process;

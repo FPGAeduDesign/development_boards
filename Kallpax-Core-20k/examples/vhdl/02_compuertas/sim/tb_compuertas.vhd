@@ -26,6 +26,8 @@ begin
             wait for 10 ns;
             assert led = ESPERADO(i) report "falla con SW = " & to_string(ENTRADAS(i)) & ": " & to_string(led) severity failure;
         end loop;
+        sw <= "00";  -- vuelve a la primera fila: así la última también se ve en las ondas
+        wait for 10 ns;
         report "Prueba terminada";
         wait;
     end process;
